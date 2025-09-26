@@ -806,7 +806,7 @@ function p.makeExperimentBlurb(args, env)
 `   -- 'template-testcases-preload' --> 'Template:Documentation/preload-testcases'`  
 `   -- 'experiment-blurb-module' --> 'Editors can experiment in this module's $1 and $2 pages.'`  
 `   -- 'experiment-blurb-template' --> 'Editors can experiment in this template's $1 and $2 pages.'`  
-`   --](RendersthetextEditorscanexperimentinthistemplatessandboxedit.md)`  
+`   --](RendersthetextEditorscanexperimentinthistemplatessandboxedit)`  
 `   local subjectSpace = env.subjectSpace`  
 `   local templateTitle = env.templateTitle`  
 `   local sandboxTitle = env.sandboxTitle`  

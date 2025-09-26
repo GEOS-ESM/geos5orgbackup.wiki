@@ -22,7 +22,7 @@ and similar for ImageMagick, tkcvs, and more. If a utility is not available, con
 
 You might see issues on logging into SLES 12 that modules cannot be found. The reason for this is often that you are loading modules in your `.bashrc` or `.tcshrc` files. A workaround while we are still in mixed SLES 11/SLES 12 mode is to do something like this for bash:
 
-`if [-e /etc/os-release](e-etc-os-release.md)`  
+`if [-e /etc/os-release](e-etc-os-release)`  
 `then`  
 `   module load <modules-available-on-sles12>`  
 `else`  
@@ -43,7 +43,7 @@ Here we are using the fact that `/etc/os-release` only exists on the SLES 12 sys
 
 This also applies to `module use` statements. If, for convenience, you have been loading `GEOSenv` at startup in interactive shells, something like:
 
-`if [-e /etc/os-release](e-etc-os-release.md)`  
+`if [-e /etc/os-release](e-etc-os-release)`  
 `then`  
 `   module use -a /discover/swdev/gmao_SIteam/modulefiles-SLES12`  
 `else`  
