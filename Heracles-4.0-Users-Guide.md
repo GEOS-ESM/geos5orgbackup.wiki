@@ -189,7 +189,7 @@ Then the executable `GEOSgcm.x` is run in the `scratch` directory, starting with
 The processing that the various batch jobs perform is illustrated below:
 
 <figure>
-<img src="F2.5-job-diagram002.png" title="F2.5-job-diagram002.png" />
+<img src="images/F2.5-job-diagram002.png" title="F2.5-job-diagram002.png" />
 <figcaption>F2.5-job-diagram002.png</figcaption>
 </figure>
 

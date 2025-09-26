@@ -305,7 +305,7 @@ function p.sandboxNotice(args, env)
 `   -- @env - environment table containing title objects, etc., generated with p.getEnvironment`  
 `   -- `  
 `   -- Messages:`  
-`   -- 'sandbox-notice-image' --> '`<img src="Sandbox.png" title="Sandbox.png" width="50" alt="Sandbox.png" />`'`  
+`   -- 'sandbox-notice-image' --> '`<img src="images/Sandbox.png" title="Sandbox.png" width="50" alt="Sandbox.png" />`'`  
 `   -- 'sandbox-notice-blurb' --> 'This is the $1 for $2.'`  
 `   -- 'sandbox-notice-diff-blurb' --> 'This is the $1 for $2 ($3).'`  
 `   -- 'sandbox-notice-pagetype-template' --> '`<a href="Wikipedia:Template_test_cases" class="wikilink" title="template sandbox"><code>template sandbox</code></a>` page'`  
@@ -537,7 +537,7 @@ function p.makeStartBoxData(args, env, links)
 `   -- @links - a string containing the [view][edit][history][purge] links - could be nil if there's an error.`  
 `   --`  
 `   -- Messages:`  
-`   -- 'documentation-icon-wikitext' --> '`<img src="Template-info.png" title="Template-info.png" width="50" alt="Template-info.png" />`'`  
+`   -- 'documentation-icon-wikitext' --> '`<img src="images/Template-info.png" title="Template-info.png" width="50" alt="Template-info.png" />`'`  
 `   -- 'template-namespace-heading' --> 'Template documentation'`  
 `   -- 'module-namespace-heading' --> 'Module documentation'`  
 `   -- 'file-namespace-heading' --> 'Summary'`  

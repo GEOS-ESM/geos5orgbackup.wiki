@@ -54,7 +54,7 @@ To download a file for a specific time, say 0900z, we can use
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
 
 ## No Warranty
 

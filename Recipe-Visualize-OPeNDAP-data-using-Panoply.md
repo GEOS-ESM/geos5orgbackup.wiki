@@ -27,7 +27,7 @@ assuming that the shell script `panoply.sh` is in the user's path.
 Once launched, the following window is presented
 
 <figure>
-<img src="Panoply_main.png" title="Panoply_main.png" width="500" />
+<img src="images/Panoply_main.png" title="Panoply_main.png" width="500" />
 <figcaption>Panoply_main.png</figcaption>
 </figure>
 
@@ -38,14 +38,14 @@ To access the collection `inst01hr_3d_T_Cv` from the OPeNDAP server, we click on
 in the input box and click on 'Load'. This leads to the display
 
 <figure>
-<img src="Panoply_data_dap.png" title="Panoply_data_dap.png" width="500" />
+<img src="images/Panoply_data_dap.png" title="Panoply_data_dap.png" width="500" />
 <figcaption>Panoply_data_dap.png</figcaption>
 </figure>
 
 Here, we select our variable, `t`, from the 'Datasets' tab and click on 'Create Plot'. To plot the surface air temperature for 2006-09-18, 9z, we select that date and Altitude 72 from the 'Array(s)' tab and check the box 'Always fit to data' box in the 'Scale' tab resulting in
 
 <figure>
-<img src="Panoply_temperature.png" title="Panoply_temperature.png" width="500" />
+<img src="images/Panoply_temperature.png" title="Panoply_temperature.png" width="500" />
 <figcaption>Panoply_temperature.png</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ Here, we select our variable, `t`, from the 'Datasets' tab and click on 'Create 
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
 2.  <a href="Recipe:_Fortran_program_to_read_data_from_downloaded_file" class="wikilink" title="Recipe: Fortran program to read data from downloaded file">Recipe: Fortran program to read data from downloaded file</a>
 
 ## No Warranty

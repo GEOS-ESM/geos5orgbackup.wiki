@@ -29,14 +29,14 @@ last_updated: 2013-03-27T14:13:53+00:00
 - `use ESMF_Mod` -\> `use ESMF`
 
 <figure>
-<img src="ESMF_Mod.png" title="ESMF_Mod.png" />
+<img src="images/ESMF_Mod.png" title="ESMF_Mod.png" />
 <figcaption>ESMF_Mod.png</figcaption>
 </figure>
 
 - keyword arguments are now required for all optional arguments
 
 <figure>
-<img src="ESMF_Keywords.png" title="ESMF_Keywords.png" />
+<img src="images/ESMF_Keywords.png" title="ESMF_Keywords.png" />
 <figcaption>ESMF_Keywords.png</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ last_updated: 2013-03-27T14:13:53+00:00
   - Add `logKindFlag=ESMF_LOGKIND_NONE`
 
 <figure>
-<img src="ESMF_Logging.png" title="ESMF_Logging.png" />
+<img src="images/ESMF_Logging.png" title="ESMF_Logging.png" />
 <figcaption>ESMF_Logging.png</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ last_updated: 2013-03-27T14:13:53+00:00
   - `ESMF_SETFINAL` -\> `ESMF_METHOD_FINALIZE`
 
 <figure>
-<img src="ESMF_SETRUN.png" title="ESMF_SETRUN.png" />
+<img src="images/ESMF_SETRUN.png" title="ESMF_SETRUN.png" />
 <figcaption>ESMF_SETRUN.png</figcaption>
 </figure>
 
@@ -71,7 +71,7 @@ last_updated: 2013-03-27T14:13:53+00:00
   - Both calls now require a list (vector!) of fields, or fieldBundles.
 
 <figure>
-<img src="ESMF_StateAdd.png" title="ESMF_StateAdd.png" />
+<img src="images/ESMF_StateAdd.png" title="ESMF_StateAdd.png" />
 <figcaption>ESMF_StateAdd.png</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ We suggest to use MAPL wrappers:
 - `MAPL_FieldBundleAdd`
 
 <figure>
-<img src="FieldBundleAdd.png" title="FieldBundleAdd.png" />
+<img src="images/FieldBundleAdd.png" title="FieldBundleAdd.png" />
 <figcaption>FieldBundleAdd.png</figcaption>
 </figure>
 

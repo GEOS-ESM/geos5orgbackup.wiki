@@ -30,7 +30,7 @@ local cfg = {} -- Do not edit this line.
 
 --\]\]
 
--- cfg\['sandbox-notice-image'\] -- The image displayed in the sandbox notice. cfg\['sandbox-notice-image'\] = '<img src="Sandbox.png" title="Sandbox.png" width="50" alt="Sandbox.png" />'
+-- cfg\['sandbox-notice-image'\] -- The image displayed in the sandbox notice. cfg\['sandbox-notice-image'\] = '<img src="images/Sandbox.png" title="Sandbox.png" width="50" alt="Sandbox.png" />'
 
 --\[\[ -- cfg\['sandbox-notice-pagetype-template'\] -- cfg\['sandbox-notice-pagetype-module'\] -- cfg\['sandbox-notice-pagetype-other'\] -- The page type of the sandbox page. The message that is displayed depends on the current subject -- namespace. This message is used in either cfg\['sandbox-notice-blurb'\] or -- cfg\['sandbox-notice-diff-blurb'\]. --\]\] cfg\['sandbox-notice-pagetype-template'\] = '<a href="Wikipedia:Template_test_cases" class="wikilink" title="template sandbox">template sandbox</a> page' cfg\['sandbox-notice-pagetype-module'\] = '<a href="Wikipedia:Template_test_cases" class="wikilink" title="module sandbox">module sandbox</a> page' cfg\['sandbox-notice-pagetype-other'\] = 'sandbox page'
 
@@ -46,7 +46,7 @@ local cfg = {} -- Do not edit this line.
 
 ------------------------------------------------------------------------
 
--- cfg\['documentation-icon-wikitext'\] -- The wikitext for the icon shown at the top of the template. cfg\['documentation-icon-wikitext'\] = '<img src="Template-info.png" title="Template-info.png" width="50" alt="Template-info.png" />'
+-- cfg\['documentation-icon-wikitext'\] -- The wikitext for the icon shown at the top of the template. cfg\['documentation-icon-wikitext'\] = '<img src="images/Template-info.png" title="Template-info.png" width="50" alt="Template-info.png" />'
 
 -- cfg\['template-namespace-heading'\] -- The heading shown in the template namespace. cfg\['template-namespace-heading'\] = 'Template documentation'
 

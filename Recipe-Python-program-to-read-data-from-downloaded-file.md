@@ -78,7 +78,7 @@ Running this python script, we get the text output
 and the plot
 
 <figure>
-<img src="SurfaceTemp.png" title="SurfaceTemp.png" width="500" />
+<img src="images/SurfaceTemp.png" title="SurfaceTemp.png" width="500" />
 <figcaption>SurfaceTemp.png</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ Running the modified script, produces the text output
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
 2.  <a href="Recipe:_Retrieve_(global)_data_from_FTP_server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
 
 ## No Warranty

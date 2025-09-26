@@ -35,4 +35,4 @@ and download the resulting data in a format of choice (compressed NetCDF-4, litt
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")

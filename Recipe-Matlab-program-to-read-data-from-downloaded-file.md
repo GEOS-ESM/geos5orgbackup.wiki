@@ -91,7 +91,7 @@ produces the output
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
 2.  <a href="Recipe:_Retrieve_(global)_data_from_FTP_server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
 3.  <a href="Recipe:_Fortran_program_as_OPeNDAP_client" class="wikilink" title="Recipe: Fortran program as OPeNDAP client">Recipe: Fortran program as OPeNDAP client</a>
 

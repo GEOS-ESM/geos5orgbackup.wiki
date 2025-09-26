@@ -24,7 +24,7 @@ At this location, the data is organized by resolution (0.5000_deg/0.0625_deg), t
 `|   |   |   |   |---month`  
 `|   |   |   |   |   |---day`
 
-For a discussion about the available resolutions, types and collections, please see ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf").
+For a discussion about the available resolutions, types and collections, please see ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf").
 
 #### Download using a web browser
 
@@ -44,7 +44,7 @@ The command line tool `wget` can be used to retrieve the same files. To download
 
 ## See Also
 
-1.  File Spec: ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
+1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
 
 ## No Warranty
 

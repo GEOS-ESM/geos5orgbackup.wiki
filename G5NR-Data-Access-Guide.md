@@ -12,9 +12,9 @@ GEOS-5 files are generated with the Network Common Data Form (NetCDF-4) library,
 
 Each GEOS-5 file contains a **collection** of geophysical quantities that we will refer to as "fields" or "variables" as well as a set of coordinate variables that contain information about the grid coordinates. The variables as well as the complete structure of the file can be quickly listed using common utilities like `ncdump` or `h5dump`.
 
-For more details about File Spec, please see ![](G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf "G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf").
+For more details about File Spec, please see ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf").
 
-For model configuration, please see ![](GMAO-OfficeNote-5-V1-22Oct2014.pdf "GMAO-OfficeNote-5-V1-22Oct2014.pdf").
+For model configuration, please see ![](images/GMAO-OfficeNote-5-V1-22Oct2014.pdf_"GMAO-OfficeNote-5-V1-22Oct2014.pdf").
 
 ## Download data files
 

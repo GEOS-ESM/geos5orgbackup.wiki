@@ -9,7 +9,7 @@ At present, this is a working document defining the main attributes of the GEOS-
 ## The Baseline System
 
 <figure>
-<img src="Bc_north_atlantic.png" title="Bc_north_atlantic.png" />
+<img src="images/Bc_north_atlantic.png" title="Bc_north_atlantic.png" />
 <figcaption>Bc_north_atlantic.png</figcaption>
 </figure>
 

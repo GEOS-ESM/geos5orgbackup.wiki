@@ -23,7 +23,7 @@ Global 2005 emission totals (Tg/yr):
 ### NOx sources
 
 <figure>
-<img src="NOff_emiss.png" title="2005 fossil fuel NO emissions" />
+<img src="images/NOff_emiss.png" title="2005 fossil fuel NO emissions" />
 <figcaption>2005 fossil fuel NO emissions</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ Global 2005 emission totals (Tg/yr):
 
 ### CO sources
 
-![2005 fossil fuel CO emissions](COff_emiss.png "2005 fossil fuel CO emissions") ![2005 biomass burning CO emissions](CObb_emiss.png "2005 biomass burning CO emissions")
+![2005 fossil fuel CO emissions](images/COff_emiss.png_"2005_fossil_fuel_CO_emissions") ![2005 biomass burning CO emissions](images/CObb_emiss.png_"2005_biomass_burning_CO_emissions")
 
 - Global CO emissions from fossil fuels are from the EDGAR inventory for 2000. We impose a seasonal cycle north of 36 degrees N (except over China, where the inventory is already monthly), with emissions 10% higher during winter and 10% lower during summer, following Duncan et al. (2007).
 - The following regional inventories overwrite the global inventory for fossil fuel CO:
@@ -54,7 +54,7 @@ Global 2005 emission totals (Tg/yr):
 ### VOC sources
 
 <figure>
-<img src="PRPEemis.png" title="2005 PRPE emissions" />
+<img src="images/PRPEemis.png" title="2005 PRPE emissions" />
 <figcaption>2005 PRPE emissions</figcaption>
 </figure>
 

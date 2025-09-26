@@ -398,7 +398,7 @@ function box:setBoxParameters(cfg, args)
 `           local imageSize = self.isSmall`  
 `               and (cfg.imageSmallSize or '30x30px')`  
 `               or '40x40px'`  
-`           self.imageLeft = format('`![`%s|link=|alt=`](%s "%s|link=|alt=")`', self.typeImage`  
+`           self.imageLeft = format('`![`%s|link=|alt=`](images/%s_"%s|link=|alt=")`', self.typeImage`  
 `               or 'Imbox notice.png', imageSize)`  
 `       end`  
 `   end`
