@@ -1,7 +1,3 @@
----
-title: Jason 1.1 states sorted by short name
-last_updated: 2019-05-20T18:31:28+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1329)

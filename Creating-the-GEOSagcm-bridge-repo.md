@@ -1,7 +1,3 @@
----
-title: Creating the GEOSagcm bridge repo
-last_updated: 2015-09-28T15:22:08+00:00
----
 This page will detail the process of making the GEOSagcm bridge repo. To use the bridge repo, visit <a href="Cloning_a_Git_Bridge_Repo" class="wikilink" title=" this page"> this page</a>.
 
 Following <http://www.gitguys.com/topics/creating-a-shared-repository-users-sharing-the-repository/>

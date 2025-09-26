@@ -1,7 +1,3 @@
----
-title: Building topography files for GEOS-5 with the NCAR Topography Tool
-last_updated: 2017-02-15T15:46:27+00:00
----
 This procedure will require script files describing the GMAO cubed sphere grid (or whatever grid you are going to).
 
 First obtain the NCAR topography package from Here:

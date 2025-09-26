@@ -1,7 +1,3 @@
----
-title: Debugging the GEOS-5 GCM
-last_updated: 2013-03-11T19:42:03+00:00
----
 This page describes the process of building the GEOS-5 GCM at NCCS discover for debugging purposes.
 
 It is assumed that you are able to build and run the model. One place this is described is on the <a href="Ganymed_1.0_Quick_Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page. Indeed, if you couldn't, you wouldn't know that you had an issue worth debugging.

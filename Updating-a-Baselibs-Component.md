@@ -1,7 +1,3 @@
----
-title: Updating a Baselibs Component
-last_updated: 2014-08-20T11:45:56+00:00
----
 ## Process of Updating A New Component to Baselibs
 
 This example document will detail the process that was used updating netCDF 4.3.2 into GMAO Baselibs.

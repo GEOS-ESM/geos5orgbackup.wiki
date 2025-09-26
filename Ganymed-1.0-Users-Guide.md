@@ -1,7 +1,3 @@
----
-title: Ganymed 1.0 User's Guide
-last_updated: 2013-09-18T17:55:13+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Ganymed 1.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Ganymed_1.0_Quick_Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Ganymed_1.0" class="wikilink" title="GEOS-5 Documentation for Ganymed 1.0">GEOS-5 Documentation for Ganymed 1.0</a>**

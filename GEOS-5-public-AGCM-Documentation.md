@@ -1,7 +1,3 @@
----
-title: GEOS-5 public AGCM Documentation
-last_updated: 2016-04-15T18:26:19+00:00
----
 This page describes the minimum steps required to checkout GEOS-5 AGCM.
 
 ## Checking Out GEOS-5 AGCM using subversion

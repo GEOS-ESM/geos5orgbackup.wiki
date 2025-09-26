@@ -1,7 +1,3 @@
----
-title: Setting up Environment for AGCM Sandbox
-last_updated: 2013-01-07T15:33:10+00:00
----
 Given the large number of directories in the GEOS5 agcm model it can be useful to set up your environment to make navigating your sandbox easier. This page will document one way of doing this. This is especially useful if you have multiple copies of the GEOS5 model that you might have checked out (a stable release and your development sandbox for example). This method assumes you have checked out a copy of the model previously and you are running c shell. This method also assumes that all of your models are kept in the same parent directory and that the GEOSagcm directory is itself inside another folder. For example you if you have 2 models on discover at NCCS they would need to be organized as:
 
 `/discover/nobackup/username/models/model1/GEOSagcm`  

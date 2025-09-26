@@ -1,7 +1,3 @@
----
-title: GEOS-5 Checkout and Build Instructions (Fortuna)
-last_updated: 2012-10-11T21:13:44+00:00
----
 These instructions presume checking out the PIESA group tag: **AeroChem-Fortuna-2_5-b23**.
 
 ## How to Check Out and Build the Code

@@ -1,7 +1,3 @@
----
-title: Using the ESMF regridding tools
-last_updated: 2016-07-20T13:28:12+00:00
----
 ## Using ESMF regridding through the Netcdf Operators (NCO) utility
 
 The NCO software package has a function ncremap that can be linked to ESMF_RegridWeightGen, a binary distributed with the ESMF library. This utility can generate interpolation weights. The ncremap function determines the grid type from the input, makes the appropriate call to ESMF_RegridWeightGen, and performs the regridding with the computed weights. Currently to support the cubed-sphere (cs) used by GEOS-5 the cs-grid must be described by SCRIP file descriptor. The tools to compute these files can be obtained from the SI team. Another repercussion of this is that data on the cs-grid must have the horizontal dimensions collapsed to one dimension, where the grid boxes are in the same 1-D order as the corresponding SCRIP file. The SI team can provide scripts do perform this collapse.

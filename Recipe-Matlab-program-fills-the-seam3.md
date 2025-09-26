@@ -1,7 +1,3 @@
----
-title: Recipe: Matlab program fills the seam3
-last_updated: 2017-03-06T16:29:10+00:00
----
 ``` matlab
 function [lons3 lats3 data3]=exendFace3(lons,lats,cubed_data)
 % This side faces north, it includes extra four southern neighbors

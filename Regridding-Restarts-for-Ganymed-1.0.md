@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for Ganymed 1.0
-last_updated: 2013-01-11T21:53:42+00:00
----
 Here are basic instructions on how to create restart files for Ganymed 1.0. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
 **Back to <a href="GEOS-5_Documentation_for_Ganymed_1.0" class="wikilink" title="GEOS-5 Documentation for Ganymed 1.0">GEOS-5 Documentation for Ganymed 1.0</a>**

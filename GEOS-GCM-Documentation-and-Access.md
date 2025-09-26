@@ -1,7 +1,3 @@
----
-title: GEOS GCM Documentation and Access
-last_updated: 2019-12-06T13:37:54+00:00
----
 This page describes the minimum steps required to checkout GEOS GCM.
 
 **NOTE NOTE NOTE:** This is only to get the **code** for the GEOS GCM. If you wish to use the production output from GEOS as run at the GMAO, please refer to the [GMAO page on GEOS products](https://gmao.gsfc.nasa.gov/GMAO_products/).

@@ -1,7 +1,3 @@
----
-title: Run GEOS-5 on NCCS Haswells
-last_updated: 2015-03-09T18:25:22+00:00
----
 <span style="color:red">NOTE: This page is fluid. As various code bases and compilers are updated, this information could change.</span>
 
 The introduction of the Haswells at NCCS have led to some [interesting times](https://en.wikipedia.org/wiki/May_you_live_in_interesting_times) with GEOS-5. This page will help users to transition to using this hardware as code bases adjust to this new paradigm.

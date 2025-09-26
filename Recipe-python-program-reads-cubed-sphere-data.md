@@ -1,7 +1,3 @@
----
-title: Recipe: python program reads cubed-sphere data
-last_updated: 2017-03-06T18:29:59+00:00
----
 ``` python
 import sys
 from netCDF4 import Dataset

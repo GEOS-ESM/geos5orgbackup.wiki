@@ -1,7 +1,3 @@
----
-title: Setting up S2Sv3 model
-last_updated: 2024-03-06T21:19:56+00:00
----
 # Coupled Model Build Instructions
 
 This document describes the basic step to obtain, compile and execute the GEOS couple Ocean model.

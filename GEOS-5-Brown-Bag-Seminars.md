@@ -1,7 +1,3 @@
----
-title: GEOS-5 Brown Bag Seminars
-last_updated: 2013-12-17T18:55:09+00:00
----
 ## Seminars from Software Infrastructure Team
 
 <a href="Transition_to_ESMF-5" class="wikilink" title="Transition to ESMF-5">Transition to ESMF-5</a>

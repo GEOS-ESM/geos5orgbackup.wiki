@@ -1,7 +1,3 @@
----
-title: GEOS-5 Timings
-last_updated: 2017-01-09T18:14:12+00:00
----
 All timings are for a one day run setup by running the gcm_setup script, with the Merra 2 ocean and Merra 2 gocart. The compiler, mpi stack etc ... and baselibs are the default for the particular model tag.
 
 ## Heracles-4_0

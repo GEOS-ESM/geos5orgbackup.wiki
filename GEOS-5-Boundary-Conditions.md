@@ -1,7 +1,3 @@
----
-title: GEOS-5 Boundary Conditions
-last_updated: 2014-12-30T20:08:41+00:00
----
 ## Boundary Conditions for GEOS-5
 
 This page will describe the available boundary conditions for the GEOS-5 GCM

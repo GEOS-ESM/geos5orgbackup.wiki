@@ -1,7 +1,3 @@
----
-title: Running a Suite of Forecasts
-last_updated: 2014-09-18T18:55:01+00:00
----
     I. Instructions for running a suite of forecasts for Dec 2011 (Ganymed-4_0):
     -------------------------------------------------------------------------
 

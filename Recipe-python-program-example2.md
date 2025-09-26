@@ -1,7 +1,3 @@
----
-title: Recipe: python program example2
-last_updated: 2017-03-29T12:38:52+00:00
----
 ``` python
 from mpl_toolkits.basemap import Basemap
 import matplotlib.pyplot as plt

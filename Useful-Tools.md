@@ -1,7 +1,3 @@
----
-title: Useful Tools
-last_updated: 2017-02-02T14:58:08+00:00
----
 ## Climate Data Operators (CDO)
 
 As stated by their creators, the [Climate Data Operators](https://code.zmaw.de/projects/cdo) (CDO) are:

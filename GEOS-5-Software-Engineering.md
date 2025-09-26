@@ -1,7 +1,3 @@
----
-title: GEOS-5 Software Engineering
-last_updated: 2013-03-30T00:39:30+00:00
----
 ## Overall Configuration Management
 
 ## Source Code Configuration Management

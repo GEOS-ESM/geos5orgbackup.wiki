@@ -1,7 +1,3 @@
----
-title: Icarus 3.4 User's Guide
-last_updated: 2018-08-22T13:57:06+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Icarus 3.4 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Icarus_3.4_Quick_Start" class="wikilink" title="Icarus 3.4 Quick Start">Icarus 3.4 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Icarus_3.4" class="wikilink" title="GEOS-5 Documentation for Icarus 3.4">GEOS-5 Documentation for Icarus 3.4</a>**

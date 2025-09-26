@@ -1,7 +1,3 @@
----
-title: Icarus Single Column Model
-last_updated: 2018-06-01T18:21:01+00:00
----
 This page describes the steps necessary to set up and run the Single Column Model (SCM) under Icarus on discover. It assumes that you have successfully run the model as described in the Quick Start guide.
 
 ## Setting Up and Running Existing SCM Experiments

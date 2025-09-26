@@ -1,7 +1,3 @@
----
-title: Recipe: File naming conventions
-last_updated: 2014-10-28T16:00:29+00:00
----
 ## Problem
 
 We want to understand the file naming conventions of G5NR products

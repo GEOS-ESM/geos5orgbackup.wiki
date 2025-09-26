@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository From Ganymed-1 0 p4 To Ganymed-1 0 p4-FV3GPU
-last_updated: 2013-01-30T14:39:45+00:00
----
 This page will detail information about the SVN repository
 
 ## Creating new branch

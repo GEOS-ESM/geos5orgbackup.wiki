@@ -1,7 +1,3 @@
----
-title: Heracles Single Column Model
-last_updated: 2016-06-22T19:33:05+00:00
----
 This page describes the steps necessary to set up and run the Single Column Model (SCM) under Heracles on discover. It assumes that you have successfully run the model as described in the Quick Start guide.
 
 ## Setting Up and Running Existing SCM Experiments

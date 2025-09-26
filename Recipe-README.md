@@ -1,7 +1,3 @@
----
-title: Recipe: README
-last_updated: 2017-03-06T19:23:28+00:00
----
 This directory will use IDL to convert native cubed-sphere into lat-lon. This README file will apply to both the 12KM and 6KM directories. One just needs to change the "12" to a "6" in the scriptnames below. Also, the data directories are different.
 
 ## SETUP

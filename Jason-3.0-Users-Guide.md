@@ -1,7 +1,3 @@
----
-title: Jason 3.0 User's Guide
-last_updated: 2019-05-20T18:20:43+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Jason 3.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Jason_3.0_Quick_Start" class="wikilink" title="Jason 3.0 Quick Start">Jason 3.0 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Jason_3.0" class="wikilink" title="GEOS-5 Documentation for Jason 3.0">GEOS-5 Documentation for Jason 3.0</a>**

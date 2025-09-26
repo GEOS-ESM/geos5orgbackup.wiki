@@ -1,7 +1,3 @@
----
-title: GEOS-5 Configuration for AR5
-last_updated: 2012-06-27T14:26:16+00:00
----
 ## GOCART Aerosol and CO Emissions
 
 - CMIP5 anthropogenic and biomass burning emissions of CO, BC, OC, and SO<sub>2</sub>

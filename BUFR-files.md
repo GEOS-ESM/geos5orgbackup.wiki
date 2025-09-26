@@ -1,7 +1,3 @@
----
-title: BUFR files
-last_updated: 2014-07-23T21:15:02+00:00
----
 The GEOS-5 software uses [NCEP's bufrlib](http://www.nco.ncep.noaa.gov/sib/decoders/BUFRLIB/) software. Since the BUFR library software handles 'endian' conversion internally, it needs to read the BUFR files in native mode (without endian conversion). Versions of the BUFR library prior to 10.2.0 use Fortran routines to carry out I/O and so the BUFR files were required to have Fortran file markers in native format. The most recent versions of the BUFR library (implemented in DAS versions after GEOSadas-5_12) use C routines for I/O and ignore any file markers if present.
 
 ## Determining file marker type

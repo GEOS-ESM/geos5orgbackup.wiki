@@ -1,7 +1,3 @@
----
-title: Module:Namespace detect/config
-last_updated: 2014-04-14T16:21:19+00:00
----
 ------------------------------------------------------------------------
 
 -- Namespace detect configuration data -- -- -- -- This module stores configuration data for Module:Namespace detect. Here -- -- you can localise the module to your wiki's language. -- -- -- -- To activate a configuration item, you need to uncomment it. This means -- -- that you need to remove the text "-- " at the start of the line. --

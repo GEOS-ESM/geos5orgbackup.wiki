@@ -1,7 +1,3 @@
----
-title: GEOS Structure Diagrams
-last_updated: 2017-12-07T17:53:51+00:00
----
 # GEOS Structure Animations
 
 ## GEOS for Atmospheric NWP

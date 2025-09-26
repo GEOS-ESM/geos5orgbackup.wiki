@@ -1,7 +1,3 @@
----
-title: Workflow meeting
-last_updated: 2011-03-04T22:38:14+00:00
----
 ## March 3rd 2011 meeting
 
 ### Requirements

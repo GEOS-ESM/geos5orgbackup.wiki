@@ -1,7 +1,3 @@
----
-title: Module:Arguments
-last_updated: 2014-04-14T16:21:15+00:00
----
 -- This module provides easy processing of arguments passed to Scribunto from \#invoke. -- It is intended for use by other Lua modules, and should not be called from \#invoke directly.
 
 local libraryUtil = require('libraryUtil') local checkType = libraryUtil.checkType

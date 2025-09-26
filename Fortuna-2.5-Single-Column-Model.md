@@ -1,7 +1,3 @@
----
-title: Fortuna 2.5 Single Column Model
-last_updated: 2012-01-30T15:21:57+00:00
----
 This page describes the steps and modifications necessary to build and run the Single Column Model (SCM) under Fortuna 2.5 on discover. It assumes that you have successfully run the model as described in <a href="Fortuna_2.5_Quick_Start" class="wikilink" title="Fortuna 2.5 Quick Start">Fortuna 2.5 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**

@@ -1,7 +1,3 @@
----
-title: CVS Best Practices
-last_updated: 2013-01-03T15:43:00+00:00
----
 ## Branch Name Style
 
 We recommend using

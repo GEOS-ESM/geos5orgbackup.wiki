@@ -1,7 +1,3 @@
----
-title: Icarus 3.4 states sorted by short name
-last_updated: 2018-06-01T18:21:52+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1219)

@@ -1,7 +1,3 @@
----
-title: Heracles 4.0 Boundary Conditions
-last_updated: 2015-08-19T18:16:28+00:00
----
 ## Boundary Conditions for GEOS-5
 
 This page will describe the available boundary conditions for the GEOS-5 GCM

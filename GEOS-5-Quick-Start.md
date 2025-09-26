@@ -1,7 +1,3 @@
----
-title: GEOS-5 Quick Start
-last_updated: 2010-10-13T15:23:52+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Fortuna 2.0 on discover. You should successfully complete the steps in these instructions before doing anything more complicated. **FORTUNA 2.0 IS NOW DEPRECATED AND MINIMALLY SUPPORTED, AS IS THIS DOCUMENTATION. PLEASE SEE THE DOCUMENTATION FOR THE LATEST VERSION**.
 
 ## Checking Out and Compiling GEOS-5

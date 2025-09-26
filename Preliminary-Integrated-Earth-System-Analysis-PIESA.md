@@ -1,7 +1,3 @@
----
-title: Preliminary Integrated Earth System Analysis (PIESA)
-last_updated: 2011-01-12T16:40:12+00:00
----
 Experiments based on PIESA tag: piesa-Fortuna-2_1_p2-m16
 
 Restarts from:

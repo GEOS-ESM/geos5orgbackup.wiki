@@ -1,7 +1,3 @@
----
-title: Running Coupled Ocean
-last_updated: 2013-01-16T14:10:01+00:00
----
 Steps to run AOGCM
 
 ## Checkout

@@ -1,7 +1,3 @@
----
-title: Recipe: python program example1
-last_updated: 2017-03-07T01:51:11+00:00
----
 ``` python
 import matplotlib.pyplot as plt
 

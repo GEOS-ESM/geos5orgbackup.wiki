@@ -1,7 +1,3 @@
----
-title: Ganymed 4.1 Boundary Conditions
-last_updated: 2014-12-31T12:02:33+00:00
----
 ## Boundary Conditions for GEOS-5
 
 This page will describe the available boundary conditions for the GEOS-5 GCM

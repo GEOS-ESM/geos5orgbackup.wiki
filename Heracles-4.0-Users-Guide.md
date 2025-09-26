@@ -1,7 +1,3 @@
----
-title: Heracles 4.0 User's Guide
-last_updated: 2015-08-25T13:44:14+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Heracles 4.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Heracles_4.0_Quick_Start" class="wikilink" title="Heracles 4.0 Quick Start">Heracles 4.0 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Heracles_4.0" class="wikilink" title="GEOS-5 Documentation for Heracles 4.0">GEOS-5 Documentation for Heracles 4.0</a>**

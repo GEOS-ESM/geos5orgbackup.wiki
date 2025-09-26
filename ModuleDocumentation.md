@@ -1,7 +1,3 @@
----
-title: Module:Documentation
-last_updated: 2014-04-14T16:21:16+00:00
----
 -- This module implements .
 
 -- Get required modules. local getArgs = require('Module:Arguments').getArgs local htmlBuilder = require('Module:HtmlBuilder') local messageBox = require('Module:Message box')

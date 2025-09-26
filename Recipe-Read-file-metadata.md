@@ -1,7 +1,3 @@
----
-title: Recipe: Read file metadata
-last_updated: 2014-10-28T18:47:59+00:00
----
 ## Problem
 
 We want to read metadata of downloaded file.

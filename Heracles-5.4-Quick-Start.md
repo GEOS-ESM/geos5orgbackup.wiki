@@ -1,7 +1,3 @@
----
-title: Heracles 5.4 Quick Start
-last_updated: 2016-12-01T13:24:38+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Heracles 5.4 on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
 **Back to <a href="GEOS-5_Documentation_for_Heracles_5.4" class="wikilink" title="GEOS-5 Documentation for Heracles 5.4">GEOS-5 Documentation for Heracles 5.4</a>**

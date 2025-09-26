@@ -1,7 +1,3 @@
----
-title: Using the ExtData/History tool
-last_updated: 2019-01-07T22:25:00+00:00
----
 This page describes how to use the ExtData/History tool. This application allows the user to run either or both ExtData and History at predefined times, with multiple configurations in one execution. The application has a simple gridded component to make a grid and create either imports or exports for ExtData and History respectively and perform some functions that will be detailed below. The main application for this will be to test ExtData as we refactor it.
 
 The application has the following modes that affect what the application gridded component does:

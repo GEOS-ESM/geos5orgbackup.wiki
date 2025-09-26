@@ -1,7 +1,3 @@
----
-title: Regridding with ESMF and the stand alone utility
-last_updated: 2020-02-06T20:48:12+00:00
----
 I have created a simple utility that can regrid between cubed-sphere, latlon, and a tripolar grid using the ESMF integrated regridding. The utility supports both bilinear, conservative, higher order patch, and 2nd order conservative regridding. It should be able to read any Lat-Lon, tripolar, or Cubed-Sphere file produced by GEOS-5 and regrid to another Lat-Lon or Cubed-Sphere grid and requires no tile files to do the conservative regridding for example and should scale well to handle very large grids. For example I was able to regrid a 1 degree lat-lon file to a c3000 cube in about 25 seconds on 216 processors. Just to generate the tile file for the old regridding layer would take hours. Note that to use the tripolar grid you must supply the corresponding grid_spec file
 
 Limitations:

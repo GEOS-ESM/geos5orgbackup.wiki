@@ -1,7 +1,3 @@
----
-title: Adding a Git Baselibs Component
-last_updated: 2018-01-24T17:15:32+00:00
----
 ## Adding a Git Baselibs Component Steps
 
 This will use gFTL as an example.

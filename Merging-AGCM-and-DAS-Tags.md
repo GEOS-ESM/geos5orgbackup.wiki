@@ -1,7 +1,3 @@
----
-title: Merging AGCM and DAS Tags
-last_updated: 2015-12-08T16:28:10+00:00
----
 ## Steps in Merging AGCM and DAS Tags
 
 This is an attempt at documenting how to merge a GCM tag with a DAS tag.

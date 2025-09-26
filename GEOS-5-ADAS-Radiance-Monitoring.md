@@ -1,7 +1,3 @@
----
-title: GEOS-5 ADAS Radiance Monitoring
-last_updated: 2025-05-28T16:04:17+00:00
----
 The GEOS-5 Forward Processing system routinely assimilates both conventional and remotely-sensed observations. This page is to act as a portal for the radiance monitoring activities and tools. The <a href="Talk:GEOS-5_ADAS_Radiance_Monitoring" class="wikilink" title=" discussion tab"> discussion tab</a> contains ongoing observation system notes.
 
 ## Local Monitoring Links

@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository From Fortuna to Ganymed
-last_updated: 2013-02-01T12:15:15+00:00
----
 This page will detail information about the SVN repository
 
 ## Creating new branch

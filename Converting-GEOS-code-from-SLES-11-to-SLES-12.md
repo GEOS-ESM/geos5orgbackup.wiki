@@ -1,7 +1,3 @@
----
-title: Converting GEOS code from SLES 11 to SLES 12
-last_updated: 2020-10-06T15:04:34+00:00
----
 This page will try and detail the changes needed to move a code base from SLES 11 to SLES 12.
 
 If you have questions, please [contact the SI Team](mailto:siteam@gmao.gsfc.nasa.gov).

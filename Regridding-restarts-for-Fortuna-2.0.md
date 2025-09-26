@@ -1,7 +1,3 @@
----
-title: Regridding restarts for Fortuna 2.0
-last_updated: 2010-02-15T18:44:10+00:00
----
 Here are basic instructions on how to regrid restarts, based on a README by Larry Takacs.
 
 ## Where to get MERRA Restarts

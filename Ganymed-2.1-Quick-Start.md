@@ -1,7 +1,3 @@
----
-title: Ganymed 2.1 Quick Start
-last_updated: 2013-07-11T20:48:19+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Ganymed 2.1 on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
 **Back to <a href="GEOS-5_Documentation_for_Ganymed_2.1" class="wikilink" title="GEOS-5 Documentation for Ganymed 2.1">GEOS-5 Documentation for Ganymed 2.1</a>**

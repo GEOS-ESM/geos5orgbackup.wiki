@@ -1,7 +1,3 @@
----
-title: Icarus 3.0 User's Guide
-last_updated: 2017-11-28T17:38:10+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Icarus 3.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Icarus_3.0_Quick_Start" class="wikilink" title="Icarus 3.0 Quick Start">Icarus 3.0 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Icarus_3.0" class="wikilink" title="GEOS-5 Documentation for Icarus 3.0">GEOS-5 Documentation for Icarus 3.0</a>**

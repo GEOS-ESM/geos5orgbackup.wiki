@@ -1,7 +1,3 @@
----
-title: RadApp
-last_updated: 2013-10-22T02:06:13+00:00
----
 These instructions pertain to checking out, building, and using the RadApp tool, and offline instance of the GEOS-5 radiative transfer module written by Ben Auer.
 
 ## How to Check Out and Build the Code

@@ -1,7 +1,3 @@
----
-title: G21 states - sorted by component name
-last_updated: 2013-01-29T18:56:40+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States

@@ -1,7 +1,3 @@
----
-title: Configuration for GEOS-5.12 Nature Run (Non-hydrostatic, 7km)
-last_updated: 2014-02-06T22:27:13+00:00
----
 This is a working document defining the main attributes of the GEOS-5 system used for the 2014 GEOS-5.12 Nature Run (Non-hydostatic 7 km Global Mesoscale Simulation)
 
 ## To Do List

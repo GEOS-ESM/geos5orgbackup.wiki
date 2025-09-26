@@ -1,7 +1,3 @@
----
-title: Checking Out and Running a One-Day Run
-last_updated: 2015-10-05T16:32:56+00:00
----
 ## Method for Checking Out GEOS-5 GCM
 
 ### Set up CVSROOT

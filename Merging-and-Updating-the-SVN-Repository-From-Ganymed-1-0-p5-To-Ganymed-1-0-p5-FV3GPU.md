@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository From Ganymed-1 0 p5 To Ganymed-1 0 p5-FV3GPU
-last_updated: 2013-02-01T19:11:56+00:00
----
 This page will detail information about the merge and update from Ganymed-1_0_p5 to Ganymed-1_0_p5-FV3GPU
 
 ## Creating new branch

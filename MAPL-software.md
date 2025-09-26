@@ -1,7 +1,3 @@
----
-title: MAPL software
-last_updated: 2014-03-25T17:22:18+00:00
----
 Welcome to MAPL, the fastest route to ESMF integration.
 
 MAPL is a software toolkit that allows developers to quickly create componentized software modules that adhere to a common set of standards. It is built on top of the Earth System Modeling Framework ([ESMF](http://earthsystemmodeling.org/)). MAPL is being developed as part of the NASA Modeling, Analysis and Prediciton Program ([MAP](http://map.nasa.gov/)).

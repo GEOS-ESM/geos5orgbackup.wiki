@@ -1,7 +1,3 @@
----
-title: MERRA2 Preparations
-last_updated: 2013-11-26T17:04:37+00:00
----
 This is a page to keep tabs on MERRA2 tasks that need to be performed.
 
 ## GSI Updates

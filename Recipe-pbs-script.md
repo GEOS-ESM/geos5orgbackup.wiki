@@ -1,7 +1,3 @@
----
-title: Recipe: pbs script
-last_updated: 2017-03-06T19:31:39+00:00
----
 ``` csh
 #!/bin/csh -f
 #SBATCH --job-name=12km_CS_to_LatLon

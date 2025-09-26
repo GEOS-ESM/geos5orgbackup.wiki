@@ -1,7 +1,3 @@
----
-title: GEOS-5 Documentation for Icarus 3.1
-last_updated: 2017-11-28T16:21:49+00:00
----
 \_\_FORCETOC\_\_ This page lists pages with information on setting up and running GEOS-5 Icarus 3.1. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
 **Back to <a href="GEOS-5_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>** ----

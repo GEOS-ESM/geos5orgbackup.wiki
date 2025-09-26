@@ -1,7 +1,3 @@
----
-title: GEOS Git Transition
-last_updated: 2018-02-07T13:55:34+00:00
----
 This page will detail the transition of GEOS from CVS to Git.
 
 ## Assignments

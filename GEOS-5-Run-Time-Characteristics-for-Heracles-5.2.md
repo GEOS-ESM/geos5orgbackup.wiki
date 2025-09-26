@@ -1,7 +1,3 @@
----
-title: GEOS-5 Run-Time Characteristics for Heracles 5.2
-last_updated: 2016-06-08T12:56:34+00:00
----
 ## AGCM Performance at various resolutions
 
 Results for a **10-day** AMIP-style simulations at 72 levels using MERRA2 GOCART aerosols, MERRA-2 ocean, and running on Haswell CPUs. In this table, all were run with the same HISTORY collections, though at varying output resolutions.

@@ -1,7 +1,3 @@
----
-title: Running GEOS 5 on a GMAO Desktop
-last_updated: 2014-12-03T15:19:50+00:00
----
 This page will detail how to run the GEOS 5 model on a GMAO desktop. Both the single column model and the full model at 2 degrees (144x91 or c48) can be run starting with Ganymed-4_0
 
 ## Prerequisites

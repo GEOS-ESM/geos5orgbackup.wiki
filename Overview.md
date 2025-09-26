@@ -1,7 +1,3 @@
----
-title: Overview
-last_updated: 2012-10-11T21:04:43+00:00
----
 The Aerosol Group is responsible for implementing and evaluating aerosol modules within GEOS-5.
 
 <table>

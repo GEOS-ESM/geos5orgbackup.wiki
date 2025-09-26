@@ -1,7 +1,3 @@
----
-title: Module:Category handler
-last_updated: 2014-04-14T16:21:16+00:00
----
 ------------------------------------------------------------------------
 
 -- -- -- CATEGORY HANDLER -- -- -- -- This module implements the template in Lua, with a few improvements: all -- -- namespaces and all namespace aliases are supported, and namespace names are detected -- -- automatically for the local wiki. This module requires <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a> and -- -- <a href="Module:Yesno" class="wikilink" title="Module:Yesno">Module:Yesno</a> to be available on the local wiki. It can be configured for different wikis -- -- by altering the values in the "cfg" table. -- -- --

@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for GEOS GCM
-last_updated: 2022-10-13T15:51:50+00:00
----
 Here are basic instructions on how to create restart files for GEOS GCM. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov

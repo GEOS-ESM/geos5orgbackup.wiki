@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for Icarus 3.4
-last_updated: 2019-05-02T15:06:40+00:00
----
 Here are basic instructions on how to create restart files for Icarus 3.4. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
 **Back to <a href="GEOS-5_Documentation_for_Icarus_3.4" class="wikilink" title="GEOS-5 Documentation for Icarus 3.4">GEOS-5 Documentation for Icarus 3.4</a>**

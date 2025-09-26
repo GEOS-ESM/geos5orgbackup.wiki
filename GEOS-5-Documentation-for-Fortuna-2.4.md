@@ -1,7 +1,3 @@
----
-title: GEOS-5 Documentation for Fortuna 2.4
-last_updated: 2011-07-18T15:16:09+00:00
----
 This page lists pages with information on setting up and running GEOS-5 Fortuna 2.4. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
 ----

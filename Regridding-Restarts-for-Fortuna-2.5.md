@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for Fortuna 2.5
-last_updated: 2011-10-04T18:32:05+00:00
----
 Here are basic instructions on how to regrid restart (initial condition) files, based on a README by Larry Takacs.
 
 **Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**

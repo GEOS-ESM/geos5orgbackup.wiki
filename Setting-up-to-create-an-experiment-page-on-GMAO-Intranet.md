@@ -1,7 +1,3 @@
----
-title: Setting up to create an experiment page on GMAO Intranet
-last_updated: 2022-10-13T15:52:32+00:00
----
 On this page, the steps necessary to create an experiment on the GMAO Intranet will be detailed.
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov

@@ -1,7 +1,3 @@
----
-title: Fortuna 2.0 User's Guide
-last_updated: 2010-04-14T18:11:33+00:00
----
 This page explains various aspects of running GEOS-5 Fortuna 2.0.
 
 ## Getting the Names of Exports

@@ -1,7 +1,3 @@
----
-title: Fortuna 2.1 Quick Start
-last_updated: 2010-10-13T19:28:39+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Fortuna 2.1 on discover. You should successfully complete the steps in these instructions before doing anything more complicated.
 
 ## Checking Out and Compiling GEOS-5

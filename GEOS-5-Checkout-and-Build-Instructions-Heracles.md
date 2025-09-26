@@ -1,7 +1,3 @@
----
-title: GEOS-5 Checkout and Build Instructions (Heracles)
-last_updated: 2016-06-29T16:59:54+00:00
----
 These instructions presume checking out the current AeroChem group tag: **AeroChem-Heracles-5-2_b5**.
 
 ## How to Check Out and Build the Code

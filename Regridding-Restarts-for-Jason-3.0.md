@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for Jason 3.0
-last_updated: 2020-06-01T14:46:29+00:00
----
 Here are basic instructions on how to create restart files for Jason 3.0. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
 **Back to <a href="GEOS_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**

@@ -1,7 +1,3 @@
----
-title: Recipe: IDL program to convert cubed-sphere data to lat-lon data
-last_updated: 2016-06-22T14:22:26+00:00
----
 ``` idl
 ; cube_to_latlon.pro
 pro cube_to_latlon

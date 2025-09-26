@@ -1,7 +1,3 @@
----
-title: Regridding from Ganymed-3 0 p1 UNSTABLE to Ganymed-4 0 UNSTABLE
-last_updated: 2013-05-21T13:27:24+00:00
----
 This page will detail how I'm generating restarts for Ganymed-3_0_p1 and Ganymed-4_0. These are needed because of the change from Ganymed-1_0_M/D boundary conditions to the new Ganymed-1_0_Reynolds/Ostia BCs.
 
 --<a href="User:Mathomp4" class="wikilink" title="Matt Thompson">Matt Thompson</a> 04:35, 21 May 2013 (PDT)

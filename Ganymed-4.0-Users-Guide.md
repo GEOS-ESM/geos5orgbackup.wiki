@@ -1,7 +1,3 @@
----
-title: Ganymed 4.0 User's Guide
-last_updated: 2014-07-07T14:23:42+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Ganymed 4.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Ganymed_4.0_Quick_Start" class="wikilink" title="Ganymed 4.0 Quick Start">Ganymed 4.0 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Ganymed_4.0" class="wikilink" title="GEOS-5 Documentation for Ganymed 4.0">GEOS-5 Documentation for Ganymed 4.0</a>**

@@ -1,7 +1,3 @@
----
-title: Recipe: Fortran program as OPeNDAP client
-last_updated: 2019-04-09T17:24:32+00:00
----
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem

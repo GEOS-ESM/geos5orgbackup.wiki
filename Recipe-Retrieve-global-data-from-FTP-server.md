@@ -1,7 +1,3 @@
----
-title: Recipe: Retrieve (global) data from FTP server
-last_updated: 2019-04-10T18:23:09+00:00
----
 <span style="color:red"><font size=40>NOTE: NCCS has disabled the FTP option. It no longer works!</font></span>
 
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.

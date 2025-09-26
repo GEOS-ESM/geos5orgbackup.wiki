@@ -1,7 +1,3 @@
----
-title: ESMA Git Policy
-last_updated: 2018-01-04T14:26:52+00:00
----
 ## Management Policy for the ESMA Git Repository
 
 This document is to establish firm policies for the management of the ESMA repository under Git. For now we are just collecting various thoughts/opinions about existing practice that must be addressed by the document. After some accumulation, I’ll attempt to provide some structure for further refinement.

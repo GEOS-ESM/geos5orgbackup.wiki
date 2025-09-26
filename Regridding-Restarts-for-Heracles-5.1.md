@@ -1,7 +1,3 @@
----
-title: Regridding Restarts for Heracles 5.1
-last_updated: 2016-04-13T12:40:37+00:00
----
 Here are basic instructions on how to create restart files for Heracles 5.1. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
 **Back to <a href="GEOS-5_Documentation_for_Heracles_5.1" class="wikilink" title="GEOS-5 Documentation for Heracles 5.1">GEOS-5 Documentation for Heracles 5.1</a>**

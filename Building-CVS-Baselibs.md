@@ -1,7 +1,3 @@
----
-title: Building CVS Baselibs
-last_updated: 2021-07-07T12:51:49+00:00
----
 This page will detail the process of building Baselibs. For the purposes of this page, `GMAO-Baselibs-4_0_7` as an example tag, but this process should work with any tag after `GMAO-Baselibs-3_3_0`.
 
 NOTE: This is now outdated as Baselibs has moved to GitHub.

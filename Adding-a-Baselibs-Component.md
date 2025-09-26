@@ -1,7 +1,3 @@
----
-title: Adding a Baselibs Component
-last_updated: 2013-01-11T17:57:03+00:00
----
 ## Process of Adding A New Component to Baselibs
 
 This example document will detail the process that was used importing CDO 1.5.9 into GMAO Baselibs.

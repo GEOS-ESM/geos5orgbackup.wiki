@@ -1,7 +1,3 @@
----
-title: Converting a binary restart to NetCDF (so you can regrid)
-last_updated: 2018-05-31T17:31:59+00:00
----
 I have created a simple utility to regrid upper air binary, cubed-sphere restarts to netcdf files. It will not work for any of the surface restarts or the fv restart. If I update the program I will adjust this accordingly
 
 My executable will be located here:

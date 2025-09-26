@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository For Icarus
-last_updated: 2018-08-22T12:55:13+00:00
----
 This page will detail information about the updating SVN repository for Icarus
 
 ## Creating new branch

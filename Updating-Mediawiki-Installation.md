@@ -1,7 +1,3 @@
----
-title: Updating Mediawiki Installation
-last_updated: 2017-12-19T12:59:13+00:00
----
 ## Good Links
 
 Most of what is presented here is synthesized from:

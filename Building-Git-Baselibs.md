@@ -1,7 +1,3 @@
----
-title: Building Git Baselibs
-last_updated: 2019-03-13T13:20:10+00:00
----
 This page will detail the process of building ESMA Baselibs from git. For the purposes of this page, `ESMA-Baselibs-5.2.2` is an example tag.
 
 ## Obtaining Baselibs

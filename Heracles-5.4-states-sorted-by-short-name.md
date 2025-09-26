@@ -1,7 +1,3 @@
----
-title: Heracles 5.4 states sorted by short name
-last_updated: 2016-12-01T13:33:09+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1081)

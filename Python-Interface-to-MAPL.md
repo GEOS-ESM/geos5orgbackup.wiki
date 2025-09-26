@@ -1,7 +1,3 @@
----
-title: Python Interface to MAPL
-last_updated: 2008-08-18T19:58:25+00:00
----
 This document presents a very high level description of a python interface to MAPL.
 
 # GEOS-5 Use Cases

@@ -1,7 +1,3 @@
----
-title: GEOS-5 Checkout and Build Instructions (pre-Fortuna)
-last_updated: 2009-11-05T19:50:58+00:00
----
 These instructions presume checking out the older DAS tag: GEOSadas-5_3_0_p3-piesa_0r7 module: GEOSadas-5_3
 
 ## How to Check Out and Build the Code

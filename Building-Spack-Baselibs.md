@@ -1,7 +1,3 @@
----
-title: Building Spack Baselibs
-last_updated: 2019-01-02T20:30:15+00:00
----
 ## Get Spack
 
 `$ git clone `[`https://github.com/spack/spack.git`](https://github.com/spack/spack.git)  

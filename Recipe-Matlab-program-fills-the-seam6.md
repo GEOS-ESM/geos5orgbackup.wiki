@@ -1,7 +1,3 @@
----
-title: Recipe: Matlab program fills the seam6
-last_updated: 2017-03-06T16:34:02+00:00
----
 ``` matlab
 function [lons6 lats6 data6]=exendFace6(lons,lats,cubed_data)
 % this southern face includes its four-side northern neighbors

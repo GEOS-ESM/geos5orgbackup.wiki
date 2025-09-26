@@ -1,7 +1,3 @@
----
-title: GEOS-5 GMI Configuration for PIESA
-last_updated: 2010-01-26T21:39:13+00:00
----
 ## Chemical Boundary Condition Data Sets
 
 Trace gas emissions from fossil fuels, biofuels, and biomass burning are based on inventories and routines provided by the Harvard University GEOS-Chem group. Individual sources are described below. The general approach for fossil fuel and biofuel emissions is to begin with a global inventory and overwrite particular regions where regional inventory data is available. Fossil fuel emissions are scaled from the inventory base year to the simulation year using scaling factors from the Harvard University GEOS-Chem group (*van Donkelaar et al.*, 2008). Biomass burning emissions use emission factors for boreal forest, tropical forest, and savanna/herb/other vegetation types, to convert Global Fire Emissions Database version 2 (GFEDv2) (Randerson, 2007; Van der Werf, 2006) carbon emissions to emissions of NOx, CO, or VOCs, using a carbon to dry matter ratio of 0.45.

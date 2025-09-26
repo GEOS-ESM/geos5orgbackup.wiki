@@ -1,7 +1,3 @@
----
-title: GEOS-5 Documentation for Ganymed 3.0
-last_updated: 2013-09-13T19:15:32+00:00
----
 This page lists pages with information on setting up and running GEOS-5 Ganymed 3.0. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
 ----

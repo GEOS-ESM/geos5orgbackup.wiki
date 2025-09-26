@@ -1,7 +1,3 @@
----
-title: GMAO Software Infrastructure
-last_updated: 2023-01-05T20:27:13+00:00
----
 This page will serve as a "holding place" for links to GMAO SI Team wiki pages.
 
 ## Pages in General

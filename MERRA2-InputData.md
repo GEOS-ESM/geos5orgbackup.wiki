@@ -1,7 +1,3 @@
----
-title: MERRA2 InputData
-last_updated: 2022-01-28T22:13:27+00:00
----
 **Input Data Information** This is a page to keep information about input data (source, processing, gaps and known issues).
 
 ## Conventional data pre-QC

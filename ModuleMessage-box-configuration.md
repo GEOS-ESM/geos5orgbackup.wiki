@@ -1,7 +1,3 @@
----
-title: Module:Message box/configuration
-last_updated: 2014-04-14T16:21:18+00:00
----
 local ambox = {
 
 `   types = {`  

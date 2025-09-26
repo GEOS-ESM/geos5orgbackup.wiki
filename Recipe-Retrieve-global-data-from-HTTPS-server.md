@@ -1,7 +1,3 @@
----
-title: Recipe: Retrieve (global) data from HTTPS server
-last_updated: 2019-04-09T17:20:16+00:00
----
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem

@@ -1,7 +1,3 @@
----
-title: Icarus 2.0 Quick Start
-last_updated: 2017-09-11T12:20:23+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Icarus 2.0 on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
 **Back to <a href="GEOS-5_Documentation_for_Icarus_2.0" class="wikilink" title="GEOS-5 Documentation for Icarus 2.0">GEOS-5 Documentation for Icarus 2.0</a>**

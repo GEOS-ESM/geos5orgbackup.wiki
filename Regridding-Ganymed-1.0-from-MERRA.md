@@ -1,7 +1,3 @@
----
-title: Regridding Ganymed 1.0 from MERRA
-last_updated: 2013-02-06T14:36:27+00:00
----
 To create a set of either Ganymed-1_0_M or Ganymed-1_0_D restarts from MERRA using the regrid script a three step sequence must be done so that the CATCH restarts are properly scaled.
 
 Once you have the the MERRA restarts proceed as follows:

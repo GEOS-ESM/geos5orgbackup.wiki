@@ -1,7 +1,3 @@
----
-title: Icarus 2.0 states sorted by short name
-last_updated: 2017-07-26T12:29:37+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1099)

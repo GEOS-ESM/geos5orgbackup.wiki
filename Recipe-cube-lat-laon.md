@@ -1,7 +1,3 @@
----
-title: Recipe: cube lat laon
-last_updated: 2017-03-06T19:33:28+00:00
----
 ``` IDL
 pro cube_to_latlon, myfile, outfile, myvar, varname
 

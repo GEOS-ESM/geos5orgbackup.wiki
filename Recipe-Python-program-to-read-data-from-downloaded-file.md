@@ -1,7 +1,3 @@
----
-title: Recipe: Python program to read data from downloaded file
-last_updated: 2014-11-19T21:40:48+00:00
----
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem

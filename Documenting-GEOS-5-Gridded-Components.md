@@ -1,7 +1,3 @@
----
-title: Documenting GEOS-5 Gridded Components
-last_updated: 2013-02-11T19:54:57+00:00
----
 Steps to update GEOS-5 documentation. As an example, we consider the GridComp FVdycore_GridComp.
 
 ## Update ProTeX

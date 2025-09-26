@@ -1,7 +1,3 @@
----
-title: Heracles 5.2 User's Guide
-last_updated: 2016-06-09T13:35:21+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Heracles 5.2 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Heracles_5.2_Quick_Start" class="wikilink" title="Heracles 5.2 Quick Start">Heracles 5.2 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Heracles_5.2" class="wikilink" title="GEOS-5 Documentation for Heracles 5.2">GEOS-5 Documentation for Heracles 5.2</a>**

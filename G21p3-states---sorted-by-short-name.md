@@ -1,7 +1,3 @@
----
-title: G21p3 states - sorted by short name
-last_updated: 2013-03-04T16:04:02+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States

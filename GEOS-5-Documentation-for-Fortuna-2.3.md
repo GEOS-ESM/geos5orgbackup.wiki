@@ -1,7 +1,3 @@
----
-title: GEOS-5 Documentation for Fortuna 2.3
-last_updated: 2011-04-14T15:31:31+00:00
----
 This page lists pages with information on setting up and running GEOS-5 Fortuna 2.3. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*. **New users are advised to build and run the latest version of the model available to you before trying any deprecated versions, as the instructions for the newer versions will alert you to changes in the run environment, checkout procedures, etc.**
 
 ----

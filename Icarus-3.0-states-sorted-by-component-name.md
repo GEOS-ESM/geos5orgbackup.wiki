@@ -1,7 +1,3 @@
----
-title: Icarus 3.0 states sorted by component name
-last_updated: 2017-11-28T17:28:08+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1099)

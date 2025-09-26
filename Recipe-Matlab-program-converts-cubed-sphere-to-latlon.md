@@ -1,7 +1,3 @@
----
-title: Recipe: Matlab program converts cubed-sphere to latlon
-last_updated: 2017-03-30T14:23:59+00:00
----
 ``` matlab
 function [lons lats T]= CSnative(fname,varname,time,level)
    ncid=netcdf.open(fname,'NOWRITE');

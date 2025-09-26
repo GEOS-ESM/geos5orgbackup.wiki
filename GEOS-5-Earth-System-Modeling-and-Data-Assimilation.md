@@ -1,7 +1,3 @@
----
-title: GEOS-5 Earth System Modeling and Data Assimilation
-last_updated: 2021-03-19T14:47:01+00:00
----
 The Goddard Earth Observing System Model, Version 5 (GEOS-5) is a system of models integrated using the Earth System Modeling Framework (ESMF). The GEOS-5 Data Assimilation System (GEOS-5 DAS) integrates the GEOS-5 Atmospheric Global Climate Model (GEOS-5 AGCM) with the Gridpoint Statistical Interpolation (GSI) atmospheric analysis developed jointly with NOAA/NCEP/EMC. The GEOS-5 systems are being developed in the GMAO to support NASA's earth science research in data analysis, observing system modeling and design, climate and weather prediction, and basic research.
 
 *GEOS-5 is supported by NASA's Modeling Analysis and Prediction (MAP) Program.*

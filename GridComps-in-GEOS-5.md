@@ -1,7 +1,3 @@
----
-title: GridComps in GEOS-5
-last_updated: 2012-12-26T19:20:31+00:00
----
 Tree structure of GEOS-5 gridded components.
 
 ` GEOSgcs`  

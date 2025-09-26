@@ -1,7 +1,3 @@
----
-title: F25p6 states - sorted by short name
-last_updated: 2013-01-29T19:05:18+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States

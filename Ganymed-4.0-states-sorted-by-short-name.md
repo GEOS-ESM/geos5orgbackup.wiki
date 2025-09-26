@@ -1,7 +1,3 @@
----
-title: Ganymed 4.0 states sorted by short name
-last_updated: 2014-03-14T19:03:37+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (581)

@@ -1,7 +1,3 @@
----
-title: Regridding restarts for Fortuna 2.2
-last_updated: 2010-11-29T16:00:31+00:00
----
 Here are basic instructions on how to regrid restarts, based on a README by Larry Takacs.
 
 ## Creating restarts from scratch

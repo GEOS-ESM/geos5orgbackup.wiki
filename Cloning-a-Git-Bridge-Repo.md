@@ -1,7 +1,3 @@
----
-title: Cloning a Git Bridge Repo
-last_updated: 2015-03-12T19:12:16+00:00
----
 This page will detail the processing of cloning a git bridge repo.
 
 ## Locations of Bridge Repos

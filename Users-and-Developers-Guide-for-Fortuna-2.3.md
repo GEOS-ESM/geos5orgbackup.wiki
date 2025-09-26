@@ -1,7 +1,3 @@
----
-title: User's and Developer's Guide for Fortuna 2.3
-last_updated: 2011-02-09T15:51:54+00:00
----
 # Saving State (restart files)
 
 Normally the model saves a set of restart files at the end of each run segment to have a record of the state when it starts the next segment. The model can also save restarts during a segment. The parameters for this function are set in the following fields in AGCM.rc:

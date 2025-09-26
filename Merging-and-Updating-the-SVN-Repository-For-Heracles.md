@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository For Heracles
-last_updated: 2017-05-01T13:03:21+00:00
----
 This page will detail information about the updating SVN repository for Heracles
 
 ## Creating new branch

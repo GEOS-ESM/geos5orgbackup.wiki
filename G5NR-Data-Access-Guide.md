@@ -1,7 +1,3 @@
----
-title: G5NR Data Access Guide
-last_updated: 2019-04-10T18:17:49+00:00
----
 For questions or comments please send an email to g5nr at lists dot nasa dot gov.
 
 ## G5NR background

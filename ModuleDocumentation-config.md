@@ -1,7 +1,3 @@
----
-title: Module:Documentation/config
-last_updated: 2014-04-14T16:21:17+00:00
----
 ------------------------------------------------------------------------
 
 -- -- Configuration for Module:Documentation -- -- Here you can set the values of the parameters and messages used in Module:Documentation to -- localise it to your wiki and your language. Unless specified otherwise, values given here -- should be string values.

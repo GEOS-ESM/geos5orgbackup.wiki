@@ -1,7 +1,3 @@
----
-title: Recipe: Matlab program fills the seam
-last_updated: 2017-03-06T16:23:48+00:00
----
 ``` matlab
 function [lons1 lats1 data1]=exendFace1(lons,lats,cubed_data)
 %face 1 includes extra east and west neighbors

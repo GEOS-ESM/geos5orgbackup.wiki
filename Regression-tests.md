@@ -1,7 +1,3 @@
----
-title: Regression tests
-last_updated: 2013-01-04T19:23:26+00:00
----
 **For questions contact Purnendu at purnendu.chakraborty@nasa.gov**
 
 There are essentially 3 steps in system testing of GEOS-5:

@@ -1,7 +1,3 @@
----
-title: Jason 2.2 User's Guide
-last_updated: 2019-05-20T18:20:34+00:00
----
 This page describes in detail how to set up and optimize a global model run of GEOS-5 Jason 2.2 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Jason_2.2_Quick_Start" class="wikilink" title="Jason 2.2 Quick Start">Jason 2.2 Quick Start</a>.
 
 **Back to <a href="GEOS-5_Documentation_for_Jason_2.2" class="wikilink" title="GEOS-5 Documentation for Jason 2.2">GEOS-5 Documentation for Jason 2.2</a>**

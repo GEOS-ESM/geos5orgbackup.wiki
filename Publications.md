@@ -1,7 +1,3 @@
----
-title: Publications
-last_updated: 2012-10-11T21:24:45+00:00
----
 Current documentation paper
 
 - Colarco, Peter, Arlindo Da Silva, Mian Chin, and Thomas Diehl. 2010. “Online Simulations of Global Aerosol Distributions in the NASA GEOS-4 Model and Comparisons to Satellite and Ground-Based Aerosol Optical Depth.” Journal of Geophysical Research-Atmospheres 115. <doi:10.1029/2009JD012820>. <a href="http://www.agu.org/pubs/crossref/2010/2009JD012820.shtml_link" class="wikilink" title="http://www.agu.org/pubs/crossref/2010/2009JD012820.shtml link">http://www.agu.org/pubs/crossref/2010/2009JD012820.shtml link</a>

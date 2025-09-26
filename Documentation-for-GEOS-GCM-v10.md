@@ -1,7 +1,3 @@
----
-title: Documentation for GEOS GCM v10
-last_updated: 2022-10-13T15:50:02+00:00
----
 \_\_FORCETOC\_\_ This page lists pages with information on setting up and running GEOS GCM version 10. Earlier and later versions of GEOS may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov

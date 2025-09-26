@@ -1,7 +1,3 @@
----
-title: Recipe: winds
-last_updated: 2017-03-06T19:35:11+00:00
----
 ``` IDL
 pro winds_cube_to_latlon, myfile, outfile, myvar, varname
 

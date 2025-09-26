@@ -1,7 +1,3 @@
----
-title: Fortuna 2.4 Quick Start
-last_updated: 2011-06-30T15:10:20+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Fortuna 2.4 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
 
 **Back to <a href="GEOS-5_Documentation_for_Fortuna_2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**

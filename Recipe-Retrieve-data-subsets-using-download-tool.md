@@ -1,7 +1,3 @@
----
-title: Recipe: Retrieve data subsets using download tool
-last_updated: 2019-04-09T17:23:07+00:00
----
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem

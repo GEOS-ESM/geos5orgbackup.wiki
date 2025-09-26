@@ -1,7 +1,3 @@
----
-title: User talk:Msienkie
-last_updated: 2011-11-22T22:10:55+00:00
----
 ## Misc examples
 
 After this point, **the rest of the sentence is bold**, *except here, where it is italicized instead*.

@@ -1,7 +1,3 @@
----
-title: Talk:GEOS-5 ADAS Radiance Monitoring
-last_updated: 2025-08-19T19:01:48+00:00
----
 Please add notes to this section, including anything noteworthy to radiance monitoring, using the + sign above. Examples below show the header (i.e. NPP Launched) and the comment below. It is helpful if you include the date in your comment, following the format:
 
     *'''DD Month Year''' - Now my comments

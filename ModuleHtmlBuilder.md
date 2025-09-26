@@ -1,7 +1,3 @@
----
-title: Module:HtmlBuilder
-last_updated: 2014-04-14T16:21:17+00:00
----
 -- Module for building complex HTML (e.g. infoboxes, navboxes) using a fluent interface.
 
 local HtmlBuilder = {}

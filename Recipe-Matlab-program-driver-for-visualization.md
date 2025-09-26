@@ -1,7 +1,3 @@
----
-title: Recipe: Matlab program driver for visualization
-last_updated: 2017-03-06T16:19:58+00:00
----
 ``` matlab
 close all;
 clear all;

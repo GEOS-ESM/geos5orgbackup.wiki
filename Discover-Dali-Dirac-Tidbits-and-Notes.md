@@ -1,7 +1,3 @@
----
-title: Discover/Dali/Dirac Tidbits and Notes
-last_updated: 2016-01-21T21:10:41+00:00
----
 - GMAO Model Resolution Nomenclature:
   - b: 2 deg, c: 1 deg, d: 0.5 deg, e: 0.25 deg, f: 0.125 deg
   - C90: 1 deg, C180: 0.5 deg, C360: 0.25 deg, C720: 0.125 deg

@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository From Ganymed-1 0 p4 To Ganymed-1 0 p5
-last_updated: 2013-02-01T19:01:15+00:00
----
 This page will detail information about the merge and update from Ganymed-1_0_p4 to Ganymed-1_0_p5
 
 ## Creating new branch

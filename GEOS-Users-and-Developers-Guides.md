@@ -1,7 +1,3 @@
----
-title: GEOS User's and Developer's Guides
-last_updated: 2019-12-06T13:42:03+00:00
----
 ## GitHub-based GEOS
 
 1.  <a href="Documentation_for_GEOS_GCM_v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>

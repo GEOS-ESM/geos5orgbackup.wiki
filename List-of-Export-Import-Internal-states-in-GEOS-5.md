@@ -1,7 +1,3 @@
----
-title: List of Export/Import/Internal states in GEOS-5
-last_updated: 2017-04-19T13:49:08+00:00
----
 ### Heracles 5.4
 
 - <a href="Heracles_5.4_states_sorted_by_short_name" class="wikilink" title=" Sorted by short name"> Sorted by short name</a>

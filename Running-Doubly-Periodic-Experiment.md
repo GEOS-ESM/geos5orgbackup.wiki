@@ -1,7 +1,3 @@
----
-title: Running Doubly-Periodic Experiment
-last_updated: 2016-01-15T21:44:36+00:00
----
 ## Data files for doubly periodic experiment
 
 You will need an appropriate tile file named DPXXX.til where XXX is the resolution you are running. In addition since the OGCM_IM and OGCM_JM must be 1 you will need appropriately modified kpar.data, sst.data, and fraci.data files.

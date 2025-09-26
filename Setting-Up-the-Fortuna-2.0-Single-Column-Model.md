@@ -1,7 +1,3 @@
----
-title: Setting Up the Fortuna 2.0 Single Column Model
-last_updated: 2011-09-29T16:58:25+00:00
----
 This page describes the steps and modifications necessary to build and run the Single Column Model (SCM) under Fortuna 2.0 on discover. It assumes that you have successfully run the model as described in <a href="GEOS-5_Quick_Start" class="wikilink" title="GEOS-5 Quick Start">GEOS-5 Quick Start</a>.
 
 ## Checking Out and Modifying GEOS-5 for SCM

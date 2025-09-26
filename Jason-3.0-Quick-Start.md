@@ -1,7 +1,3 @@
----
-title: Jason 3.0 Quick Start
-last_updated: 2019-05-20T18:18:27+00:00
----
 This page describes the minimum steps required to build and run GEOS-5 Jason 3.0 on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
 **Back to <a href="GEOS-5_Documentation_for_Jason_3.0" class="wikilink" title="GEOS-5 Documentation for Jason 3.0">GEOS-5 Documentation for Jason 3.0</a>**

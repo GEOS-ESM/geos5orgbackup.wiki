@@ -1,7 +1,3 @@
----
-title: Module:Yesno
-last_updated: 2014-04-14T16:21:19+00:00
----
 -- Function allowing for consistent treatment of boolean-like wikitext input. -- It works similarly to the template . return function (val, default)
 
 `   val = type(val) == 'string' and mw.ustring.lower(val) or val -- put in lower case`  

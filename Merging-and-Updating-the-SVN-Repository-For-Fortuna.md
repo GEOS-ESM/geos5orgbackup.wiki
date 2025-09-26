@@ -1,7 +1,3 @@
----
-title: Merging and Updating the SVN Repository For Fortuna
-last_updated: 2013-01-29T14:18:08+00:00
----
 This page will detail information about the SVN repository
 
 ## Creating new branch

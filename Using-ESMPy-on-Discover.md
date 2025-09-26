@@ -1,7 +1,3 @@
----
-title: Using ESMPy on Discover
-last_updated: 2017-04-12T15:42:10+00:00
----
 ## Load Modules
 
 ### Base Modules

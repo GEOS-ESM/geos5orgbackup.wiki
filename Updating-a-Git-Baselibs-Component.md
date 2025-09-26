@@ -1,7 +1,3 @@
----
-title: Updating a Git Baselibs Component
-last_updated: 2018-05-18T12:19:33+00:00
----
 ## Updating a Git Baselibs Component Steps
 
 This will use cURL as an example.

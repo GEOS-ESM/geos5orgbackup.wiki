@@ -1,7 +1,3 @@
----
-title: Module:Namespace detect/data
-last_updated: 2014-04-14T16:21:19+00:00
----
 ------------------------------------------------------------------------
 
 -- Namespace detect data -- -- This module holds data for <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a> to be loaded per -- -- page, rather than per \#invoke, for performance reasons. --

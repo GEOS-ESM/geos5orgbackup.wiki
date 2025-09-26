@@ -1,7 +1,3 @@
----
-title: Using the datatank
-last_updated: 2014-09-12T19:31:01+00:00
----
 Tutorial for datank and fln utilities
 
 `                   ==================`  

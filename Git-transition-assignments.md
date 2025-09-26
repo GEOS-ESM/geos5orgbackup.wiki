@@ -1,7 +1,3 @@
----
-title: Git transition assignments
-last_updated: 2018-01-31T19:17:52+00:00
----
 | Assignee | Status | Description |
 |----|----|----|
 | Ben | partial | Create and test CVS superDAS module |

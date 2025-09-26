@@ -1,7 +1,3 @@
----
-title: Using the RadApp tool
-last_updated: 2014-09-17T17:48:37+00:00
----
 ## Overview
 
 The RadApp tool is a lightweight application running thru MAPL_Cap that runs the Radiation gridded component as well as the PCHEM gridded component to provide aerosols to the radiation. Since it is run through MAPL_Cap the application can be run for multiple time steps and output any export of the Radiation components through the History, just as in the full GEOS5 model. The application uses ExtData to drive the tool with external data on disc. The user should consult with the documentation on ExtData for details in how this component works. Like any MAPL application it requires a CAP.rc, HISTORY.rc, and ExtData.rc file.

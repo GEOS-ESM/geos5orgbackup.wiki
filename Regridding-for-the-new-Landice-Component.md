@@ -1,7 +1,3 @@
----
-title: Regridding for the new Landice Component
-last_updated: 2012-12-28T17:31:52+00:00
----
 This page will lay out how I am creating my new Ganymed-2_0_UNSTABLE restarts for the new Landice component
 
 --<a href="User:Mathomp4" class="wikilink" title="Matt Thompson">Matt Thompson</a> 06:30, 28 December 2012 (PST)

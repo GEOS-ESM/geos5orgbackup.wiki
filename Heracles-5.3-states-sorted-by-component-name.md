@@ -1,7 +1,3 @@
----
-title: Heracles 5.3 states sorted by component name
-last_updated: 2016-08-23T12:05:54+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1006)

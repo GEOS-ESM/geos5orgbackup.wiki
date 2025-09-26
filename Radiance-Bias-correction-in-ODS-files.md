@@ -1,7 +1,3 @@
----
-title: Radiance Bias correction in ODS files
-last_updated: 2011-11-22T22:43:05+00:00
----
 *Pawson, Steven (GSFC-6101) wrote:*
 
 *Hi Meta,*

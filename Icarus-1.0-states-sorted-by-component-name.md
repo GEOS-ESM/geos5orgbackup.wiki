@@ -1,7 +1,3 @@
----
-title: Icarus 1.0 states sorted by component name
-last_updated: 2017-04-28T17:49:07+00:00
----
 \_\_FORCETOC\_\_
 
 ### Import States (1098)

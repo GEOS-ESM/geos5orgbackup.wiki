@@ -1,7 +1,3 @@
----
-title: GEOS-5 GrADS Data Server (GDS)
-last_updated: 2010-07-23T09:54:43+00:00
----
 ## Data Access
 
 - GEOS-5 YOTC data:

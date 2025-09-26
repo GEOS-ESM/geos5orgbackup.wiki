@@ -1,7 +1,3 @@
----
-title: GEOS-5 Aerosol Observations (AeroObs)
-last_updated: 2010-05-20T13:23:43+00:00
----
 Locations and collections of data we are acquiring for aerosol simulation validation and aerosol assimilation.
 
 ## Data Philosophy

@@ -1,7 +1,3 @@
----
-title: Recipe: Fortran program to read data from downloaded file
-last_updated: 2014-11-18T16:22:56+00:00
----
 Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem

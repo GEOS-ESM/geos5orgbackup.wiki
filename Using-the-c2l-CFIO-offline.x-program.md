@@ -1,7 +1,3 @@
----
-title: Using the c2l CFIO offline.x program
-last_updated: 2017-11-20T21:11:48+00:00
----
 The c2l_CFIO_offline.x program is a simple program in the fv3 direcotry (GEOSgcs_GridComp/GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSsuperdyn_GridComp/FVdycoreCubed_GridComp) that uses the I/O layer that MAPL_History uses to read in a file and regrid it to a different resolution using our built in transformations to convert cubed-sphere files to lat-lon files. It also handles both bilinear and conservative regridding. The program is driven through a resource file. It must be run on at least 6 processors via the correct mpirun command for your build. It is normally built when you build GEOS-5 and copied to \$ESMADIR/Linux/bin
 
 The name of resource file is c2l_CFIO_offline.rc

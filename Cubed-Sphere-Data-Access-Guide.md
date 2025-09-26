@@ -1,7 +1,3 @@
----
-title: Cubed-Sphere Data Access Guide
-last_updated: 2016-05-31T15:04:04+00:00
----
 #### in progress
 
 =

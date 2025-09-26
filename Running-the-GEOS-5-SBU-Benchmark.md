@@ -1,7 +1,3 @@
----
-title: Running the GEOS-5 SBU Benchmark
-last_updated: 2017-04-06T12:25:23+00:00
----
 ## Build and install the model
 
 First, untar the model tarball in `nobackup` or `swdev`; the model alone will break the `home` quota:

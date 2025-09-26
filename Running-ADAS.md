@@ -1,7 +1,3 @@
----
-title: Running ADAS
-last_updated: 2013-03-29T16:38:23+00:00
----
 ## ADAS run
 
 ### Build model

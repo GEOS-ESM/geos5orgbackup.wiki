@@ -1,7 +1,3 @@
----
-title: GEOS GCM Quick Start
-last_updated: 2022-10-13T15:51:01+00:00
----
 This page describes the minimum steps required to build and run GEOS GCM on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov

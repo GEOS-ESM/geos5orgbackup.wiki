@@ -1,7 +1,3 @@
----
-title: Using svn with the trac Repository
-last_updated: 2011-07-18T15:17:57+00:00
----
 The following is a sample session using the `svn` code repository management application on the public GEOS-5 repository, prepared by Dan Kokron.
 
     # All testing was performed using

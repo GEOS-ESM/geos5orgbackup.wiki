@@ -1,7 +1,3 @@
----
-title: Module:Message box
-last_updated: 2014-04-14T16:21:18+00:00
----
 -- This is a meta-module for producing message box templates, including -- , , , , , and .
 
 -- Require necessary modules. local getArgs = require('Module:Arguments').getArgs local htmlBuilder = require('Module:HtmlBuilder') local categoryHandler = require('Module:Category handler').main local yesno = require('Module:Yesno')

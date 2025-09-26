@@ -1,7 +1,3 @@
----
-title: Transition to ESMF-5
-last_updated: 2013-03-27T14:13:53+00:00
----
 ## Why ESMF-5?
 
 - Version 5.2.0rp2 is the last public release from the [ESMF](http://www.earthsystemmodeling.org/) core team
