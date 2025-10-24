@@ -66,7 +66,7 @@ This page will serve as a "holding place" for links to GMAO SI Team wiki pages.
 - <a href="Regridding-from-Ganymed-3-0-p1-UNSTABLE-to-Ganymed-4-0-UNSTABLE" class="wikilink" title="Regridding from Ganymed-3_0_p1_UNSTABLE to Ganymed-4_0_UNSTABLE">Regridding from Ganymed-3_0_p1_UNSTABLE to Ganymed-4_0_UNSTABLE</a>
 - <a href="Using-the-ESMF-regridding-tools" class="wikilink" title="Using the ESMF regridding tools">Using the ESMF regridding tools</a>
 - <a href="Regridding-with-ESMF-and-the-stand-alone-utility" class="wikilink" title="Regridding with ESMF and the stand alone utility">Regridding with ESMF and the stand alone utility</a>
-- <a href="Converting-a-binary-restart-to-NetCDF-(so-you-can-regrid)" class="wikilink" title="Converting a binary restart to NetCDF (so you can regrid)">Converting a binary restart to NetCDF (so you can regrid)</a>
+- <a href="Converting-a-binary-restart-to-NetCDF-so-you-can-regrid" class="wikilink" title="Converting a binary restart to NetCDF (so you can regrid)">Converting a binary restart to NetCDF (so you can regrid)</a>
 
 ## Bridge Repos
 

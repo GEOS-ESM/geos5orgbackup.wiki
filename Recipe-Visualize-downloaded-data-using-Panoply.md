@@ -44,8 +44,8 @@ Here, we select our variable, `T`, from the 'Datasets' tab and click on 'Create 
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:-Retrieve-(global)-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
-3.  <a href="Recipe:-Retrieve-(global)-data-from-HTTPS-server" class="wikilink" title="Recipe: Retrieve (global) data from HTTPS server">Recipe: Retrieve (global) data from HTTPS server</a>
+2.  <a href="Recipe:-Retrieve-global-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+3.  <a href="Recipe:-Retrieve-global-data-from-HTTPS-server" class="wikilink" title="Recipe: Retrieve (global) data from HTTPS server">Recipe: Retrieve (global) data from HTTPS server</a>
 
 ## No Warranty
 

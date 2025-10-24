@@ -88,7 +88,7 @@ produces the output
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:-Retrieve-(global)-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+2.  <a href="Recipe:-Retrieve-global-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
 3.  <a href="Recipe:-Fortran-program-as-OPeNDAP-client" class="wikilink" title="Recipe: Fortran program as OPeNDAP client">Recipe: Fortran program as OPeNDAP client</a>
 
 ## No Warranty

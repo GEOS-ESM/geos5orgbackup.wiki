@@ -8,7 +8,7 @@ Can not regrid vectors properly, i.e. the U and V components of the wind must be
 
 This is now built with the model. A standard build from GitHub of the model will produce the Regrid_Util.x. You should see it in your install/bin directory.
 
-To run: <a href="This-program-does-require-at-least-6-cores-if-you-are-going-to-or-from-a-cubed-sphere-grid(and-uses-that-by-default),-so-you-will-need-to-get-an-interactive-job-or-run-via-a-batch-job." class="wikilink" title="This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.">This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.</a>
+To run: <a href="This-program-does-require-at-least-6-cores-if-you-are-going-to-or-from-a-cubed-sphere-gridand-uses-that-by-default,-so-you-will-need-to-get-an-interactive-job-or-run-via-a-batch-job." class="wikilink" title="This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.">This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.</a>
 
 the run command is
 

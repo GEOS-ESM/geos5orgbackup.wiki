@@ -41,4 +41,4 @@ OSTIA is a 1/8-degree ocean SST boundary condition.
 
 ### Chemical Boundary Conditions
 
-Here is a description of the <a href="Configuration-for-GEOS-5.12-Nature-Run-(Non-hydrostatic,-7km)#Chemical-Boundary-Condition-Datasets" class="wikilink" title="boundary conditions">boundary conditions</a> from the Nature Run.
+Here is a description of the <a href="Configuration-for-GEOS-5.12-Nature-Run-Non-hydrostatic,-7km#Chemical-Boundary-Condition-Datasets" class="wikilink" title="boundary conditions">boundary conditions</a> from the Nature Run.

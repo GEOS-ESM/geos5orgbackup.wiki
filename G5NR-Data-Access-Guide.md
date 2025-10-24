@@ -16,7 +16,7 @@ For model configuration, please see ![](images/GMAO-OfficeNote-5-V1-22Oct2014.pd
 
 #### Global data
 
-##### <a href="Recipe:-Retrieve-(global)-data-from-HTTPS-server" class="wikilink" title="HTTPS">HTTPS</a>
+##### <a href="Recipe:-Retrieve-global-data-from-HTTPS-server" class="wikilink" title="HTTPS">HTTPS</a>
 
 #### Data subsets
 

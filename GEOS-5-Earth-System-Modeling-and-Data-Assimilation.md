@@ -55,19 +55,19 @@ Further details on the GMAO atmospheric DAS can be found below:
     - <a href="GEOS-5-Configuration-for-PIESA" class="wikilink" title="GEOS-5 Configuration for PIESA">GEOS-5 Configuration for PIESA</a>
     - <a href="GEOS-5-Configuration-for-AR5" class="wikilink" title="GEOS-5 Configuration for AR5">GEOS-5 Configuration for AR5</a>
 3.  **GEOS-5 Configuration for Nature Runs**
-    - <a href="Configuration-for-GEOS-5.12-Nature-Run-(Non-hydrostatic,-7km)" class="wikilink" title="Configuration for GEOS-5.12 Nature Run (Non-hydrostatic, 7km)">Configuration for GEOS-5.12 Nature Run (Non-hydrostatic, 7km)</a>
+    - <a href="Configuration-for-GEOS-5.12-Nature-Run-Non-hydrostatic,-7km" class="wikilink" title="Configuration for GEOS-5.12 Nature Run (Non-hydrostatic, 7km)">Configuration for GEOS-5.12 Nature Run (Non-hydrostatic, 7km)</a>
 4.  **GEOS-5 Web Services**
-    - <a href="GEOS-5-GrADS-Data-Server-(GDS)" class="wikilink" title="GEOS-5 GrADS Data Server (GDS)">GEOS-5 GrADS Data Server (GDS)</a>
+    - <a href="GEOS-5-GrADS-Data-Server-GDS" class="wikilink" title="GEOS-5 GrADS Data Server (GDS)">GEOS-5 GrADS Data Server (GDS)</a>
 5.  **GEOS-5 Validation/Assimilation Data**
-    - <a href="GEOS-5-Aerosol-Observations-(AeroObs)" class="wikilink" title="GEOS-5 Aerosol Observations (AeroObs)">GEOS-5 Aerosol Observations (AeroObs)</a>
+    - <a href="GEOS-5-Aerosol-Observations-AeroObs" class="wikilink" title="GEOS-5 Aerosol Observations (AeroObs)">GEOS-5 Aerosol Observations (AeroObs)</a>
 6.  **GEOS-5 Aerosol Group**
     - <a href="Overview" class="wikilink" title="Overview">Overview</a>
-    - <a href="Preliminary-Integrated-Earth-System-Analysis-(PIESA)" class="wikilink" title="Preliminary Integrated Earth System Analysis (PIESA)">Preliminary Integrated Earth System Analysis (PIESA)</a>
+    - <a href="Preliminary-Integrated-Earth-System-Analysis-PIESA" class="wikilink" title="Preliminary Integrated Earth System Analysis (PIESA)">Preliminary Integrated Earth System Analysis (PIESA)</a>
     - <a href="GEOS-5-Checkout-and-Build-Instructions" class="wikilink" title="GEOS-5 Checkout and Build Instructions">GEOS-5 Checkout and Build Instructions</a> for PIESA
 
-\#\* <a href="Quick-Fire-Emission-Dataset-(QFED)" class="wikilink" title="Quick Fire Emission Dataset (QFED)">Quick Fire Emission Dataset (QFED)</a>
+\#\* <a href="Quick-Fire-Emission-Dataset-QFED" class="wikilink" title="Quick Fire Emission Dataset (QFED)">Quick Fire Emission Dataset (QFED)</a>
 
-\#\* <a href="GEOS-5-Modal-Aerosol-Model-(MAM)" class="wikilink" title="GEOS-5 Modal Aerosol Model (MAM)">GEOS-5 Modal Aerosol Model (MAM)</a>
+\#\* <a href="GEOS-5-Modal-Aerosol-Model-MAM" class="wikilink" title="GEOS-5 Modal Aerosol Model (MAM)">GEOS-5 Modal Aerosol Model (MAM)</a>
 
 \#\* <a href="Publications" class="wikilink" title="Publications">Publications</a>
 
