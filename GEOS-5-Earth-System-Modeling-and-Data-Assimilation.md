@@ -4,7 +4,7 @@ The Goddard Earth Observing System Model, Version 5 (GEOS-5) is a system of mode
 
 ## News
 
-- **7 October 2010**. GEOS5 AGCM can now be downloaded through geos5.org subversion repository. <a href="GEOS-5_public_AGCM_Documentation_and_Access" class="wikilink" title="GEOS-5 public AGCM Documentation and Access">GEOS-5 public AGCM Documentation and Access</a>.
+- **7 October 2010**. GEOS5 AGCM can now be downloaded through geos5.org subversion repository. <a href="GEOS-5-public-AGCM-Documentation-and-Access" class="wikilink" title="GEOS-5 public AGCM Documentation and Access">GEOS-5 public AGCM Documentation and Access</a>.
 
 <!-- -->
 
