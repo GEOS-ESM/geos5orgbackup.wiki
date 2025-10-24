@@ -2,7 +2,7 @@
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov
 
-**Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>** ----
+**Back to <a href="GEOS-Users-and-Developers-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>** ----
 
 # Running GEOS GCM
 
@@ -545,4 +545,4 @@ Major changes include: 1. The way the model is build has changed. Manage externa
 
 For previous changes please see the [CHANGELOG.md](https://github.com/GEOS-ESM/GEOSgcm/blob/main/CHANGELOG.md) on the GitHub repository
 
----- **Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**
+---- **Back to <a href="GEOS-Users-and-Developers-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**

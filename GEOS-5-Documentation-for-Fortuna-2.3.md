@@ -10,8 +10,8 @@ This page lists pages with information on setting up and running GEOS-5 Fortuna 
 
 <!-- -->
 
-- <a href="User&#39;s-and-Developer&#39;s-Guide-for-Fortuna-2.3" class="wikilink" title="User&#39;s and Developer&#39;s Guide for Fortuna 2.3">User's and Developer's Guide for Fortuna 2.3</a>: Assorted tips and tools
+- <a href="Users-and-Developers-Guide-for-Fortuna-2.3" class="wikilink" title="User&#39;s and Developer&#39;s Guide for Fortuna 2.3">User's and Developer's Guide for Fortuna 2.3</a>: Assorted tips and tools
 
 <!-- -->
 
-- Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>
+- Back to <a href="GEOS-5-Users-and-Developers-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>

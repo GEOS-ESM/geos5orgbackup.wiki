@@ -22,7 +22,7 @@ This page will serve as a "holding place" for links to GMAO SI Team wiki pages.
 
 <!-- -->
 
-- <a href="Ganymed-1.0-User&#39;s-Guide#Outputting-Derived-Fields" class="wikilink" title="Using the History parser">Using the History parser</a>
+- <a href="Ganymed-1.0-Users-Guide#Outputting-Derived-Fields" class="wikilink" title="Using the History parser">Using the History parser</a>
 - <a href="Using-the-ExtData-component" class="wikilink" title="Using the ExtData component">Using the ExtData component</a>
 - <a href="Running-GEOS-5-on-a-GMAO-Desktop" class="wikilink" title="Running GEOS 5 on a GMAO Desktop">Running GEOS 5 on a GMAO Desktop</a>
 - <a href="Building-topography-files-for-GEOS-5-with-the-NCAR-Topography-Tool" class="wikilink" title="Building topography files for GEOS-5 with the NCAR Topography Tool">Building topography files for GEOS-5 with the NCAR Topography Tool</a>

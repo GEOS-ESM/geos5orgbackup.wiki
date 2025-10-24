@@ -8,7 +8,7 @@ This page lists pages with information on setting up and running GEOS-5 Ganymed 
 
 <!-- -->
 
-- <a href="Ganymed-4.0-User&#39;s-Guide" class="wikilink" title="Ganymed 4.0 User&#39;s Guide">Ganymed 4.0 User's Guide</a>
+- <a href="Ganymed-4.0-Users-Guide" class="wikilink" title="Ganymed 4.0 User&#39;s Guide">Ganymed 4.0 User's Guide</a>
 
 <!-- -->
 

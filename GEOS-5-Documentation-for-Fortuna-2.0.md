@@ -6,7 +6,7 @@ This page lists pages with information on setting up and running GEOS-5 Fortuna 
 
 <!-- -->
 
-- <a href="Fortuna-2.0-User&#39;s-Guide" class="wikilink" title="Fortuna 2.0 User&#39;s Guide">Fortuna 2.0 User's Guide</a>: Assorted wisdom
+- <a href="Fortuna-2.0-Users-Guide" class="wikilink" title="Fortuna 2.0 User&#39;s Guide">Fortuna 2.0 User's Guide</a>: Assorted wisdom
 
 <!-- -->
 
@@ -18,4 +18,4 @@ This page lists pages with information on setting up and running GEOS-5 Fortuna 
 
 <!-- -->
 
-- Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>
+- Back to <a href="GEOS-5-Users-and-Developers-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>

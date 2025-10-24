@@ -32,7 +32,7 @@ Further details on the GMAO atmospheric DAS can be found below:
 ## Documentation for Users and Developers
 
 1.  <a href="GEOS-GCM-Documentation-and-Access" class="wikilink" title="GEOS GCM Documentation and Access">GEOS GCM Documentation and Access</a>
-2.  <a href="GEOS-User's-and-Developer's-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a> for GEOS GCM
+2.  <a href="GEOS-Users-and-Developers-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a> for GEOS GCM
     - *Current Version*: <a href="Documentation-for-GEOS-GCM-v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>
 3.  <a href="MAPL-software" class="wikilink" title="MAPL software">MAPL software</a>
 4.  <a href="GEOS-5-AGCM-Overview" class="wikilink" title="GEOS-5 AGCM Overview">GEOS-5 AGCM Overview</a>

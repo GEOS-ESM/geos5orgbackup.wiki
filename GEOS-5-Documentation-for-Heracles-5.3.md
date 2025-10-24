@@ -1,6 +1,6 @@
 \_\_FORCETOC\_\_ This page lists pages with information on setting up and running GEOS-5 Heracles 5.3. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
-**Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>** ----
+**Back to <a href="GEOS-5-Users-and-Developers-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>** ----
 
 ## ChangeLog Entry
 
@@ -112,7 +112,7 @@ In `src/Applications/GEOSgcm_App/ChangeLog`:
 
 <!-- -->
 
-- <a href="Heracles-5.3-User&#39;s-Guide" class="wikilink" title="Heracles 5.3 User&#39;s Guide">Heracles 5.3 User's Guide</a>
+- <a href="Heracles-5.3-Users-Guide" class="wikilink" title="Heracles 5.3 User&#39;s Guide">Heracles 5.3 User's Guide</a>
 
 <!-- -->
 
@@ -155,4 +155,4 @@ In `src/Applications/GEOSgcm_App/ChangeLog`:
 
 <mm><a href="h53-tree.mm" class="wikilink" title="flash|500px|parameters startCollapsedToLevel=4">flash|500px|parameters startCollapsedToLevel=4</a></mm>
 
----- **Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>**
+---- **Back to <a href="GEOS-5-Users-and-Developers-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>**
