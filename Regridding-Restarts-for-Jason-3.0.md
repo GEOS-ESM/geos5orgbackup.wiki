@@ -1,6 +1,6 @@
 Here are basic instructions on how to create restart files for Jason 3.0. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
-**Back to <a href="GEOS_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**
+**Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**
 
 ## Using the `regrid.pl` Script
 
@@ -217,4 +217,4 @@ Note: if the grid dimensions are the same SOME restarts from earlier model versi
 - `catch_internal_rst`, `lake_internal_rst`, `landice_internal_rst`, and `saltwater_internal_rst` must be re-gridded due to new land surface tile data
 - All other restarts from earlier versions should be boot-strapped.
 
-**Back to <a href="GEOS_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**
+**Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**

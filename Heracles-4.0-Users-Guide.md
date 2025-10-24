@@ -1,6 +1,6 @@
-This page describes in detail how to set up and optimize a global model run of GEOS-5 Heracles 4.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Heracles_4.0_Quick_Start" class="wikilink" title="Heracles 4.0 Quick Start">Heracles 4.0 Quick Start</a>.
+This page describes in detail how to set up and optimize a global model run of GEOS-5 Heracles 4.0 on NCCS discover and NAS pleiades and generally make the model do what you want. It assumes that you have already run the model as described in <a href="Heracles-4.0-Quick-Start" class="wikilink" title="Heracles 4.0 Quick Start">Heracles 4.0 Quick Start</a>.
 
-**Back to <a href="GEOS-5_Documentation_for_Heracles_4.0" class="wikilink" title="GEOS-5 Documentation for Heracles 4.0">GEOS-5 Documentation for Heracles 4.0</a>**
+**Back to <a href="GEOS-5-Documentation-for-Heracles-4.0" class="wikilink" title="GEOS-5 Documentation for Heracles 4.0">GEOS-5 Documentation for Heracles 4.0</a>**
 
 ## Compiling the Model
 
@@ -20,7 +20,7 @@ Once the checkout from the repository is completed, you are ready to compile. `c
 
 ## Setting up a Global Model Run
 
-The following describes how to set up a global model run. The procedure to set up a single column model run is described in <a href="Heracles_4.0_Single_Column_Model" class="wikilink" title="Heracles 4.0 Single Column Model">Heracles 4.0 Single Column Model</a>.
+The following describes how to set up a global model run. The procedure to set up a single column model run is described in <a href="Heracles-4.0-Single-Column-Model" class="wikilink" title="Heracles 4.0 Single Column Model">Heracles 4.0 Single Column Model</a>.
 
 ### Using `gcm_setup`
 
@@ -174,7 +174,7 @@ Restart files provide the initial conditions for a run, and a set needs to be co
 
 A cleanly completed model run will leave a set of restarts and the corresponding `cap_restart` in its experiment directory. Another source is `/archive/u/aeichman/restarts`. Restarts are also left during runs in date-labeled tarballs in the `restarts` directory under the experiment directory before being transferred to the user's `/archive` space. You may have to create the `cap_restart`, which is simply one line of text with the date of the restart files in the format *YYYYMMDD HHMMSS* (with a space).
 
-Failing the above sources, you can convert restarts from different resolutions and model versions, including MERRA, as described in <a href="Regridding_Restarts_for_Heracles_4.0" class="wikilink" title="Regridding Restarts for Heracles 4.0">Regridding Restarts for Heracles 4.0</a>.
+Failing the above sources, you can convert restarts from different resolutions and model versions, including MERRA, as described in <a href="Regridding-Restarts-for-Heracles-4.0" class="wikilink" title="Regridding Restarts for Heracles 4.0">Regridding Restarts for Heracles 4.0</a>.
 
 ## What Happens During a Run
 
@@ -250,7 +250,7 @@ To add export fields to the `HISTORY.rc` you will need to know what fields the m
 
 Setting `PRINTSPEC` to 3 will make the model send to standard output a list of exports available to `HISTORY.rc` in the model's current configuration, and then exit without integrating. The list includes each export's gridded component and short name (both necessary to include in `HISTORY.rc`), long (descriptive) name, units, and number of dimensions. Note that run-time options can affect the exports available, so see to it that you have those set as you intend. The other `PRINTSPEC` values are useful for debugging.
 
-While you can set `PRINTSPEC`, submit `sbatch gcm_run.j`, and get the export list as part of PBS standard output, there are quicker ways of obtaining the list. One way is to run it as a single column model on a single processor, as explained in <a href="Heracles_4.0_Single_Column_Model" class="wikilink" title="Heracles 4.0 Single Column Model">Heracles 4.0 Single Column Model</a>. Another way is to run it in an existing experiment. In the `scratch` directory of an experiment that has already run, change `PRINTSPEC` in `CAP.rc` as above. Then, in the file `AGCM.rc`, change the values of `NX` and `NY` (near the beginning of the file) to 1. Then, from an interactive job (one processor will suffice), run the executable `GEOSgcm.x` in `scratch`. You will need to run `source src/g5_modules` in the model's build tree to set up the environment. The model executable will simply output the export list to `stdout`.
+While you can set `PRINTSPEC`, submit `sbatch gcm_run.j`, and get the export list as part of PBS standard output, there are quicker ways of obtaining the list. One way is to run it as a single column model on a single processor, as explained in <a href="Heracles-4.0-Single-Column-Model" class="wikilink" title="Heracles 4.0 Single Column Model">Heracles 4.0 Single Column Model</a>. Another way is to run it in an existing experiment. In the `scratch` directory of an experiment that has already run, change `PRINTSPEC` in `CAP.rc` as above. Then, in the file `AGCM.rc`, change the values of `NX` and `NY` (near the beginning of the file) to 1. Then, from an interactive job (one processor will suffice), run the executable `GEOSgcm.x` in `scratch`. You will need to run `source src/g5_modules` in the model's build tree to set up the environment. The model executable will simply output the export list to `stdout`.
 
 ### Outputting Derived Fields
 

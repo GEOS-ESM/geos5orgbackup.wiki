@@ -622,4 +622,4 @@ This is due to the newer version of Python on SLES 12. A solution is to do:
 
 With SLES 12, NCCS has removed support for using `#PBS` pragmas in SLURM `sbatch` scripts. You will need to convert them to the appropriate `#SBATCH` pragmas. You can find various pages about this on the web, such as [this one](https://hpc.nih.gov/docs/pbs2slurm.html).
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

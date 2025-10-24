@@ -1,2 +1,2 @@
-- Some thoughts for a <a href="Python_Interface_to_MAPL" class="wikilink" title="Python Interface to MAPL">Python Interface to MAPL</a>
-- <a href="Workflow_meeting" class="wikilink" title="Workflow meeting">Workflow meeting</a>
+- Some thoughts for a <a href="Python-Interface-to-MAPL" class="wikilink" title="Python Interface to MAPL">Python Interface to MAPL</a>
+- <a href="Workflow-meeting" class="wikilink" title="Workflow meeting">Workflow meeting</a>

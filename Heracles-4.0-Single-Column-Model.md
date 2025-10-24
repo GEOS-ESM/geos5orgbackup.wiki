@@ -1,6 +1,6 @@
-This page describes the steps necessary to set up and run the Single Column Model (SCM) under Heracles 4.0 on discover. It assumes that you have successfully run the model as described in <a href="Heracles_4.0_Quick_Start" class="wikilink" title="Heracles 4.0 Quick Start">Heracles 4.0 Quick Start</a>.
+This page describes the steps necessary to set up and run the Single Column Model (SCM) under Heracles 4.0 on discover. It assumes that you have successfully run the model as described in <a href="Heracles-4.0-Quick-Start" class="wikilink" title="Heracles 4.0 Quick Start">Heracles 4.0 Quick Start</a>.
 
-**Back to <a href="GEOS-5_Documentation_for_Heracles_4.0" class="wikilink" title="GEOS-5 Documentation for Heracles 4.0">GEOS-5 Documentation for Heracles 4.0</a>**
+**Back to <a href="GEOS-5-Documentation-for-Heracles-4.0" class="wikilink" title="GEOS-5 Documentation for Heracles 4.0">GEOS-5 Documentation for Heracles 4.0</a>**
 
 ## Setting Up and Running Existing SCM Experiments
 
@@ -249,4 +249,4 @@ The following is a list of parameters for `progno_cloud` that can be in the `AGC
      42   'MINRHCRIT:',      0.8     minrhcrit      Min Rh in tanh profile
      43   'MAXRHCRIT:',      1.0     maxrhcrit      Max Rh in tanh profile
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**

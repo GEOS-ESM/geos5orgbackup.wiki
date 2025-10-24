@@ -4,7 +4,7 @@ We want to read metadata of downloaded file.
 
 ## Solution
 
-For the purpose of this example, we assume that we have already downloaded the file c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4 from the ftp server. For more information about file naming conventions, and how to download a file from the ftp server, please follow the links in the <a href="#See_Also" class="wikilink" title="#See Also">#See Also</a> section.
+For the purpose of this example, we assume that we have already downloaded the file c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4 from the ftp server. For more information about file naming conventions, and how to download a file from the ftp server, please follow the links in the <a href="#See-Also" class="wikilink" title="#See Also">#See Also</a> section.
 
 The easiest way to read metadata of a G5NR data file is to use the utility `ncdump` that comes with the NetCDF-4 installation.
 
@@ -68,8 +68,8 @@ resulting in
 
 ## See Also
 
-1.  <a href="Recipe:_File_naming_conventions" class="wikilink" title="Recipe: File naming conventions">Recipe: File naming conventions</a>
-2.  <a href="Recipe:_Retrieve_(global)_data_from_FTP_server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+1.  <a href="Recipe:-File-naming-conventions" class="wikilink" title="Recipe: File naming conventions">Recipe: File naming conventions</a>
+2.  <a href="Recipe:-Retrieve-(global)-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
 
 ## No Warranty
 

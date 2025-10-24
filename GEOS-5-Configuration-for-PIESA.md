@@ -16,5 +16,5 @@ The starting point is the GEOS-5 Atmospheric Data Assimilation System (GEOS-5 AD
 
 The aerosol/chemistry specific configuration are described in these pages:
 
-- <a href="GEOS-5_GOCART_Configuration_for_PIESA" class="wikilink" title="GEOS-5 GOCART Configuration for PIESA">GEOS-5 GOCART Configuration for PIESA</a>
-- <a href="GEOS-5_GMI_Configuration_for_PIESA" class="wikilink" title="GEOS-5 GMI Configuration for PIESA">GEOS-5 GMI Configuration for PIESA</a>
+- <a href="GEOS-5-GOCART-Configuration-for-PIESA" class="wikilink" title="GEOS-5 GOCART Configuration for PIESA">GEOS-5 GOCART Configuration for PIESA</a>
+- <a href="GEOS-5-GMI-Configuration-for-PIESA" class="wikilink" title="GEOS-5 GMI Configuration for PIESA">GEOS-5 GMI Configuration for PIESA</a>

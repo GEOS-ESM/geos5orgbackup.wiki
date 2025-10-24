@@ -1,4 +1,4 @@
-Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
+Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem
 

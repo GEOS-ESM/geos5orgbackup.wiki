@@ -11,35 +11,35 @@ To map the cubed-sphere grid data to lat-lon gird data, the program c2l_CFIO_off
 Users can find a “GridUtils” package in MATLAB ( R2015b and R2016a or above) at <http://wiki.seas.harvard.edu/geos-chem/index.php/GEOS-Chem_HP_Output_Data#MATLAB_.28Cubed-sphere_and_regular_data.29> . The instructions are straight forward. Although it is intended for GCHP, it can be used for all the other outputs that use the same formats as that of GCHP. For the new format of the output, users can use the matlab codes here to transform the data to lat-lon grid and visualize the products.
 
 1.  Download source codes and save them as driver.m, CSnative.m, extendFace1.m,extendFace3.m, extendFace4.m, extendFace6.m, and the example data file respectively to the same folder. The extendFace(1-6).m are used to fill the seam between cubed-sphere faces. Face2 and Face5 are not necessary to be extended because they are redundant.
-2.  Users should specify the time, level , variable’s name and file name in driver.m. The test data file can be downloaded <a href="Media:TEST7.geosgcm_prog.20000415_0000z.nc4" class="wikilink" title="Media:TEST7.geosgcm_prog.20000415_0000z.nc4">Media:TEST7.geosgcm_prog.20000415_0000z.nc4</a>
+2.  Users should specify the time, level , variable’s name and file name in driver.m. The test data file can be downloaded <a href="Media:TEST7.geosgcm-prog.20000415-0000z.nc4" class="wikilink" title="Media:TEST7.geosgcm_prog.20000415_0000z.nc4">Media:TEST7.geosgcm_prog.20000415_0000z.nc4</a>
 3.  Run with Matlab: % driver
 
-#### <a href="Recipe:_Matlab_program_driver_for_visualization" class="wikilink" title=" driver.m"> driver.m</a>
+#### <a href="Recipe:-Matlab-program-driver-for-visualization" class="wikilink" title=" driver.m"> driver.m</a>
 
-#### <a href="Recipe:_Matlab_program_converts_cubed-sphere_to_latlon" class="wikilink" title=" CSnative.m"> CSnative.m</a>
+#### <a href="Recipe:-Matlab-program-converts-cubed-sphere-to-latlon" class="wikilink" title=" CSnative.m"> CSnative.m</a>
 
-#### <a href="Recipe:_Matlab_program_fills_the_seam" class="wikilink" title=" extendFace1.m"> extendFace1.m</a>
+#### <a href="Recipe:-Matlab-program-fills-the-seam" class="wikilink" title=" extendFace1.m"> extendFace1.m</a>
 
-#### <a href="Recipe:_Matlab_program_fills_the_seam3" class="wikilink" title=" extendFace3.m"> extendFace3.m</a>
+#### <a href="Recipe:-Matlab-program-fills-the-seam3" class="wikilink" title=" extendFace3.m"> extendFace3.m</a>
 
-#### <a href="Recipe:_Matlab_program_fills_the_seam4" class="wikilink" title=" extendFace4.m"> extendFace4.m</a>
+#### <a href="Recipe:-Matlab-program-fills-the-seam4" class="wikilink" title=" extendFace4.m"> extendFace4.m</a>
 
-#### <a href="Recipe:_Matlab_program_fills_the_seam6" class="wikilink" title=" extendFace6.m"> extendFace6.m</a>
+#### <a href="Recipe:-Matlab-program-fills-the-seam6" class="wikilink" title=" extendFace6.m"> extendFace6.m</a>
 
 ## Python
 
 For the new format of the output, users can use the python codes here to transform the data to lat-lon grid and visualize the products:
 
 1.  Install python 3 (or above) and the modules numpy, netcdf4, matplotlib and mpl_toolkits on your computer.
-2.  Download source codes CSnative.py, example1.py, example2.py and the example data file <a href="Media:TEST7.geosgcm_prog.20000415_0000z.nc4" class="wikilink" title="Media:TEST7.geosgcm_prog.20000415_0000z.nc4">Media:TEST7.geosgcm_prog.20000415_0000z.nc4</a> the same folder.
+2.  Download source codes CSnative.py, example1.py, example2.py and the example data file <a href="Media:TEST7.geosgcm-prog.20000415-0000z.nc4" class="wikilink" title="Media:TEST7.geosgcm_prog.20000415_0000z.nc4">Media:TEST7.geosgcm_prog.20000415_0000z.nc4</a> the same folder.
 3.  To show example 1, \$python example1.py
 4.  To show example 2, \$python example2.py
 
-#### <a href="Recipe:_python_program_reads_cubed-sphere_data" class="wikilink" title=" CSnative.py"> CSnative.py</a>
+#### <a href="Recipe:-python-program-reads-cubed-sphere-data" class="wikilink" title=" CSnative.py"> CSnative.py</a>
 
-#### <a href="Recipe:_python_program_example1" class="wikilink" title=" example1.py"> example1.py</a>
+#### <a href="Recipe:-python-program-example1" class="wikilink" title=" example1.py"> example1.py</a>
 
-#### <a href="Recipe:_python_program_example2" class="wikilink" title=" example2.py"> example2.py</a>
+#### <a href="Recipe:-python-program-example2" class="wikilink" title=" example2.py"> example2.py</a>
 
 ## IDL
 
@@ -48,15 +48,15 @@ To use IDL codes and the pbs scripts to visualize a large number of GEOS-5 cubed
 1.  Download the codes and save them as cube_to_latlon.pro, winds_cube_to_latlon.pro, convert_latlon.j (pbs script) , idlstart ( environment ) and README.
 2.  The README file explains all the scripts and the steps visualizing the data. Although all the examples and data are on discover, it is not difficult for users to make changes to run the programs on the other systems.
 
-#### <a href="Recipe:_README" class="wikilink" title=" README"> README</a>
+#### <a href="Recipe:-README" class="wikilink" title=" README"> README</a>
 
-#### <a href="Recipe:_environment" class="wikilink" title=" idlstart"> idlstart</a>
+#### <a href="Recipe:-environment" class="wikilink" title=" idlstart"> idlstart</a>
 
-#### <a href="Recipe:_pbs_script" class="wikilink" title=" Ops12KM_R_to_latlon.j"> Ops12KM_R_to_latlon.j</a>
+#### <a href="Recipe:-pbs-script" class="wikilink" title=" Ops12KM_R_to_latlon.j"> Ops12KM_R_to_latlon.j</a>
 
-#### <a href="Recipe:_cube_lat_laon" class="wikilink" title="cube_to_latlon.pro">cube_to_latlon.pro</a>
+#### <a href="Recipe:-cube-lat-laon" class="wikilink" title="cube_to_latlon.pro">cube_to_latlon.pro</a>
 
-#### <a href="Recipe:_winds" class="wikilink" title=" winds_cube_to_latlon.pro"> winds_cube_to_latlon.pro</a>
+#### <a href="Recipe:-winds" class="wikilink" title=" winds_cube_to_latlon.pro"> winds_cube_to_latlon.pro</a>
 
 ## GrADS
 

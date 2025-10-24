@@ -488,4 +488,4 @@ If you'd like to try ack out, you can run:
 
 and it will install ack for you in your local bin directory.
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Brown_Bags" class="wikilink" title="Category:Brown Bags">Category:Brown Bags</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Brown-Bags" class="wikilink" title="Category:Brown Bags">Category:Brown Bags</a>

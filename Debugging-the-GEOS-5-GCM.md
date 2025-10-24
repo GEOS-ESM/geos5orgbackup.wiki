@@ -1,10 +1,10 @@
 This page describes the process of building the GEOS-5 GCM at NCCS discover for debugging purposes.
 
-It is assumed that you are able to build and run the model. One place this is described is on the <a href="Ganymed_1.0_Quick_Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page. Indeed, if you couldn't, you wouldn't know that you had an issue worth debugging.
+It is assumed that you are able to build and run the model. One place this is described is on the <a href="Ganymed-1.0-Quick-Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page. Indeed, if you couldn't, you wouldn't know that you had an issue worth debugging.
 
 ## Obtaining the model (optional)
 
-If you need to, <a href="Ganymed_1.0_Quick_Start#How_to_Obtain_GEOS-5_and_Compile_Source_Code" class="wikilink" title="obtain the model">obtain the model</a> doing so as described in the <a href="Ganymed_1.0_Quick_Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page.
+If you need to, <a href="Ganymed-1.0-Quick-Start#How-to-Obtain-GEOS-5-and-Compile-Source-Code" class="wikilink" title="obtain the model">obtain the model</a> doing so as described in the <a href="Ganymed-1.0-Quick-Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page.
 
 ## Compiling the model for debugging
 
@@ -70,7 +70,7 @@ As the output states, you can monitor the progress of the job in the `BUILD_LOG_
 
 ## Set up a GCM run
 
-Following the <a href="Ganymed_1.0_Quick_Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page, <a href="Ganymed_1.0_Quick_Start#Setting_up_a_Run" class="wikilink" title="set up a run">set up a run</a> using the `gcm_setup` script.
+Following the <a href="Ganymed-1.0-Quick-Start" class="wikilink" title="Ganymed 1.0 Quick Start">Ganymed 1.0 Quick Start</a> page, <a href="Ganymed-1.0-Quick-Start#Setting-up-a-Run" class="wikilink" title="set up a run">set up a run</a> using the `gcm_setup` script.
 
 By now you probably have a similar run that crashed (which is why you are debugging). What you'll want to do is to copy the same restarts (and `cap_restart`) you used in the run that crashed into your new job. The best restarts to use are ones that are as close in time to the crash as possible. Because running the model in debugging mode is so expensive,
 
@@ -117,7 +117,7 @@ Next, submit an [interactive job](http://www.nccs.nasa.gov/primer/computing.html
 
 ### Reload modules for model
 
-Now that you are in a new shell, you should once again <a href="#Setup_modules_for_compiling" class="wikilink" title="source g5_modules">source <code>g5_modules</code></a> so that you have the correct setup.
+Now that you are in a new shell, you should once again <a href="#Setup-modules-for-compiling" class="wikilink" title="source g5_modules">source <code>g5_modules</code></a> so that you have the correct setup.
 
 ### Edit `gcm_run.j` to use Totalview
 

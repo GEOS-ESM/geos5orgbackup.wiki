@@ -209,4 +209,4 @@ Now the trunk and branches/Icarus-2_0 should be identical.
 
 `diff -r --exclude=".svn" sub/dir/one sub/dir/two`
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:SVN" class="wikilink" title="Category:SVN">Category:SVN</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:SVN" class="wikilink" title="Category:SVN">Category:SVN</a>

@@ -1,6 +1,6 @@
 Here are basic instructions on how to regrid restart (initial condition) files, based on a README by Larry Takacs.
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
 
 ## The Easiest Way: Using Restarts from Earlier Versions of Fortuna
 
@@ -268,4 +268,4 @@ In `AGCM.rc`, using `turb_import_rst` as an example, add a "-" to the beginning 
 
 This will have the effect that when the model starts, it will look for that restart file and use it if it finds it, and will otherwise bootstrap the restart file. Running the model for a model day using this modified `AGCM.rc` will produce a full set of restart files, which can be used with the default model configuration.
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**

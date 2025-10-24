@@ -2,7 +2,7 @@ This page describes the minimum steps required to build and run GEOS GCM on NCCS
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov
 
-**Back to <a href="Documentation_for_GEOS_GCM_v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>**
+**Back to <a href="Documentation-for-GEOS-GCM-v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>**
 
 # How to build GEOS GCM
 
@@ -379,7 +379,7 @@ To add export fields to the `HISTORY.rc` you will need to know what fields the m
 
 Setting `PRINTSPEC` to 3 will make the model send to standard output a list of exports available to `HISTORY.rc` in the model's current configuration, and then exit without integrating. The list includes each export's gridded component and short name (both necessary to include in `HISTORY.rc`), long (descriptive) name, units, and number of dimensions. Note that run-time options can affect the exports available, so see to it that you have those set as you intend. The other `PRINTSPEC` values are useful for debugging.
 
-While you can set `PRINTSPEC`, submit `sbatch gcm_run.j`, and get the export list as part of PBS standard output, there are quicker ways of obtaining the list. One way is to run it as a single column model on a single processor, as explained in <a href="Jason_Single_Column_Model" class="wikilink" title="Jason Single Column Model">Jason Single Column Model</a>. Another way is to run it in an existing experiment. In the `scratch` directory of an experiment that has already run, change `PRINTSPEC` in `CAP.rc` as above. Then, in the file `AGCM.rc`, change the values of `NX` and `NY` (near the beginning of the file) to 1. Then, from an interactive job (one processor will suffice), run the executable `GEOSgcm.x` in `scratch`. You will need to run `source src/g5_modules` in the model's build tree to set up the environment. The model executable will simply output the export list to `stdout`.
+While you can set `PRINTSPEC`, submit `sbatch gcm_run.j`, and get the export list as part of PBS standard output, there are quicker ways of obtaining the list. One way is to run it as a single column model on a single processor, as explained in <a href="Jason-Single-Column-Model" class="wikilink" title="Jason Single Column Model">Jason Single Column Model</a>. Another way is to run it in an existing experiment. In the `scratch` directory of an experiment that has already run, change `PRINTSPEC` in `CAP.rc` as above. Then, in the file `AGCM.rc`, change the values of `NX` and `NY` (near the beginning of the file) to 1. Then, from an interactive job (one processor will suffice), run the executable `GEOSgcm.x` in `scratch`. You will need to run `source src/g5_modules` in the model's build tree to set up the environment. The model executable will simply output the export list to `stdout`.
 
 ### Outputting Derived Fields
 
@@ -423,6 +423,6 @@ In the following example we create a collection that has three derived fields, t
 
 ------------------------------------------------------------------------
 
-**Back to <a href="Documentation_for_GEOS_GCM_v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>**
+**Back to <a href="Documentation-for-GEOS-GCM-v10" class="wikilink" title="Documentation for GEOS GCM v10">Documentation for GEOS GCM v10</a>**
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov

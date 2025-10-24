@@ -4,11 +4,11 @@ Limitations:
 
 Can not regrid vectors properly, i.e. the U and V components of the wind must be done as scalars.
 
-<a href="Output_files_should_end_in_.nc4,_if_not_seems_to_break_the_cube-sphere_output" class="wikilink" title="Output files should end in .nc4, if not seems to break the cube-sphere output">Output files should end in .nc4, if not seems to break the cube-sphere output</a>
+<a href="Output-files-should-end-in-.nc4,-if-not-seems-to-break-the-cube-sphere-output" class="wikilink" title="Output files should end in .nc4, if not seems to break the cube-sphere output">Output files should end in .nc4, if not seems to break the cube-sphere output</a>
 
 This is now built with the model. A standard build from GitHub of the model will produce the Regrid_Util.x. You should see it in your install/bin directory.
 
-To run: <a href="This_program_does_require_at_least_6_cores_if_you_are_going_to_or_from_a_cubed-sphere_grid(and_uses_that_by_default),_so_you_will_need_to_get_an_interactive_job_or_run_via_a_batch_job." class="wikilink" title="This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.">This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.</a>
+To run: <a href="This-program-does-require-at-least-6-cores-if-you-are-going-to-or-from-a-cubed-sphere-grid(and-uses-that-by-default),-so-you-will-need-to-get-an-interactive-job-or-run-via-a-batch-job." class="wikilink" title="This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.">This program does require at least 6 cores if you are going to or from a cubed-sphere grid(and uses that by default), so you will need to get an interactive job or run via a batch job.</a>
 
 the run command is
 

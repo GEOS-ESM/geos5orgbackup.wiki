@@ -1,6 +1,6 @@
 This page explains various aspects of running GEOS-5 Fortuna 2.4.
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**
 
 ## Saving Restarts During a Run
 

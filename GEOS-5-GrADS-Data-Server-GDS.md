@@ -12,5 +12,5 @@
 ## GDS Examples
 
 - Retrieve latest vertical_pressure_velocity (omega) forecast from inst3_3d_asm_Np.latest at 1000mb, scale data from -0.1 to 0.1
-  - <a href="Media:Matlab_GEOS5_GDS.m" class="wikilink" title="Matlab (Matlab_GEOS5_GDS.m)">Matlab (Matlab_GEOS5_GDS.m)</a>
+  - <a href="Media:Matlab-GEOS5-GDS.m" class="wikilink" title="Matlab (Matlab_GEOS5_GDS.m)">Matlab (Matlab_GEOS5_GDS.m)</a>
   - <a href="Media:Idlgds.pro" class="wikilink" title="IDL (idlgds.pro)">IDL (idlgds.pro)</a>

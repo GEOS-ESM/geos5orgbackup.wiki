@@ -1,4 +1,4 @@
-Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
+Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem
 
@@ -132,7 +132,7 @@ The new `start` argument to `nc_get_vara_float` defining the first indices of th
  size_t start[4] = {0, 0, jmin, imin};
 ```
 
-The modified version of the code is <a href="Media:g5nr_reader_subset.c.txt" class="wikilink" title="g5nr_reader_subset.c.txt">g5nr_reader_subset.c.txt</a>.
+The modified version of the code is <a href="Media:g5nr-reader-subset.c.txt" class="wikilink" title="g5nr_reader_subset.c.txt">g5nr_reader_subset.c.txt</a>.
 
 Running the modified version
 
@@ -147,8 +147,8 @@ produces the output
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:_Retrieve_(global)_data_from_FTP_server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
-3.  <a href="Recipe:_C_program_as_OPeNDAP_client" class="wikilink" title="Recipe: C program as OPeNDAP client">Recipe: C program as OPeNDAP client</a>
+2.  <a href="Recipe:-Retrieve-(global)-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+3.  <a href="Recipe:-C-program-as-OPeNDAP-client" class="wikilink" title="Recipe: C program as OPeNDAP client">Recipe: C program as OPeNDAP client</a>
 
 ## No Warranty
 

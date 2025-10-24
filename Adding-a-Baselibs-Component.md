@@ -81,4 +81,4 @@ The final step is to checkout the new tag and build the Baselibs per usual. My f
 
 If everything works, you can then delete your "before" tag and if all **really** works, rename the `Internal` tag with an official `GMAO-Baselibs` tag.
 
-<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

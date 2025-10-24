@@ -1,6 +1,6 @@
 Here are basic instructions on how to create restart files for Heracles 5.1. **Due to changes in the tiling it is not possible to use restarts from older versions of GEOS-5 without converting them with the `regrid.pl` script.**
 
-**Back to <a href="GEOS-5_Documentation_for_Heracles_5.1" class="wikilink" title="GEOS-5 Documentation for Heracles 5.1">GEOS-5 Documentation for Heracles 5.1</a>**
+**Back to <a href="GEOS-5-Documentation-for-Heracles-5.1" class="wikilink" title="GEOS-5 Documentation for Heracles 5.1">GEOS-5 Documentation for Heracles 5.1</a>**
 
 ## Using the `regrid.pl` Script
 
@@ -369,4 +369,4 @@ In `AGCM.rc`, using `turb_import_rst` as an example, add a "-" to the beginning 
 
 This will have the effect that when the model starts, it will look for that restart file and use it if it finds it, and will otherwise bootstrap the restart file. Running the model for a model day using this modified `AGCM.rc` will produce a full set of restart files, which can be used with the default model configuration.
 
-**Back to <a href="GEOS-5_Documentation_for_Heracles_5.1" class="wikilink" title="GEOS-5 Documentation for Heracles 5.1">GEOS-5 Documentation for Heracles 5.1</a>**
+**Back to <a href="GEOS-5-Documentation-for-Heracles-5.1" class="wikilink" title="GEOS-5 Documentation for Heracles 5.1">GEOS-5 Documentation for Heracles 5.1</a>**

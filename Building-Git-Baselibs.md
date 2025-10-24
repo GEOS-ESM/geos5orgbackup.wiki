@@ -128,4 +128,4 @@ This is optional, but recommended. Many of the Baselibs have the ability to do a
 
 Note that at the moment, many will exit with errors. For example, NetCDF has tests that require internet access and if a check is done on a compute node with no external access, it will fail.
 
-<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

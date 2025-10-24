@@ -1,6 +1,6 @@
 ------------------------------------------------------------------------
 
--- -- -- CATEGORY HANDLER -- -- -- -- This module implements the template in Lua, with a few improvements: all -- -- namespaces and all namespace aliases are supported, and namespace names are detected -- -- automatically for the local wiki. This module requires <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a> and -- -- <a href="Module:Yesno" class="wikilink" title="Module:Yesno">Module:Yesno</a> to be available on the local wiki. It can be configured for different wikis -- -- by altering the values in the "cfg" table. -- -- --
+-- -- -- CATEGORY HANDLER -- -- -- -- This module implements the template in Lua, with a few improvements: all -- -- namespaces and all namespace aliases are supported, and namespace names are detected -- -- automatically for the local wiki. This module requires <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a> and -- -- <a href="Module:Yesno" class="wikilink" title="Module:Yesno">Module:Yesno</a> to be available on the local wiki. It can be configured for different wikis -- -- by altering the values in the "cfg" table. -- -- --
 
 ------------------------------------------------------------------------
 
@@ -20,9 +20,9 @@ local cfg = {}
 
 -- The parameter for data to return in all namespaces. cfg.all = 'all'
 
--- The parameter name for data to return if no data is specified for the namespace that is detected. This -- must be the same as the cfg.other parameter in <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.other = 'other'
+-- The parameter name for data to return if no data is specified for the namespace that is detected. This -- must be the same as the cfg.other parameter in <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.other = 'other'
 
--- The parameter name used to specify a page other than the current page; used for testing and -- demonstration. This must be the same as the cfg.page parameter in <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.page = 'page'
+-- The parameter name used to specify a page other than the current page; used for testing and -- demonstration. This must be the same as the cfg.page parameter in <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.page = 'page'
 
 -- The categorisation blacklist. Pages that match Lua patterns in this list will not be categorised. -- (However, see the explanation of cfg.nocat, cfg.categories and cfg.category2 for some exceptions.) -- If the namespace name has a space in, it must be written with an underscore, e.g. "Wikipedia_talk". -- Other parts of the title can have either underscores or spaces. cfg.blacklist = {
 
@@ -44,7 +44,7 @@ local cfg = {}
 
 }
 
--- This is a table of namespaces to categorise by default. They should be in the format of parameter -- names accepted by <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.defaultNamespaces = {
+-- This is a table of namespaces to categorise by default. They should be in the format of parameter -- names accepted by <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. cfg.defaultNamespaces = {
 
 `   'main',`  
 `   'file',`  
@@ -111,7 +111,7 @@ end
 
 end
 
--- Find whether any namespace parameters have been specified. -- Mappings is the table of parameter mappings taken from -- <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. local function nsParamsExist(mappings, args)
+-- Find whether any namespace parameters have been specified. -- Mappings is the table of parameter mappings taken from -- <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. local function nsParamsExist(mappings, args)
 
 `   if args[cfg.all] or args[cfg.other] then`  
 `       return true`  
@@ -147,10 +147,10 @@ local p = {}
 
 end
 
--- The main structure of the module. Checks whether we need to categorise, -- and then passes the relevant arguments to <a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. function p.\_main(args)
+-- The main structure of the module. Checks whether we need to categorise, -- and then passes the relevant arguments to <a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect">Module:Namespace detect</a>. function p.\_main(args)
 
 `   -- Get the page object and argument mappings from`  
-`   -- `<a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>`, to save us from having to rewrite the`  
+`   -- `<a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>`, to save us from having to rewrite the`  
 `   -- code.`  
 `   local pageObject = nsDetect.getPageObject(args[cfg.page])`  
 `   local mappings = nsDetect.getParamMappings()`  
@@ -162,7 +162,7 @@ end
 `   if not needsBlacklistCheck(args) or not p.matchesBlacklist(pageObject.prefixedText) then`  
 `       if not nsParamsExist(mappings, args) then`  
 `           -- No namespace parameters exist; basic usage. Pass args[1] to`  
-`           -- `<a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>` using the default namespace`  
+`           -- `<a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>` using the default namespace`  
 `           -- parameters, and return the result.`  
 `           local ndargs = {}`  
 `           for _, ndarg in ipairs(cfg.defaultNamespaces) do`  
@@ -182,7 +182,7 @@ end
 `               ret = ret .. all`  
 `           end`  
 `           `  
-`           -- Get the arguments to pass to `<a href="Module:Namespace_detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>`.`  
+`           -- Get the arguments to pass to `<a href="Module:Namespace-detect" class="wikilink" title="Module:Namespace detect"><code>Module:Namespace detect</code></a>`.`  
 `           local ndargs = {}`  
 `           for ns, params in pairs(mappings) do`  
 `               for _, param in ipairs(params) do`  

@@ -16,25 +16,25 @@ For model configuration, please see ![](images/GMAO-OfficeNote-5-V1-22Oct2014.pd
 
 #### Global data
 
-##### <a href="Recipe:_Retrieve_(global)_data_from_HTTPS_server" class="wikilink" title="HTTPS">HTTPS</a>
+##### <a href="Recipe:-Retrieve-(global)-data-from-HTTPS-server" class="wikilink" title="HTTPS">HTTPS</a>
 
 #### Data subsets
 
-##### <a href="Recipe:_Retrieve_data_subsets_using_download_tool" class="wikilink" title="Download tool">Download tool</a>
+##### <a href="Recipe:-Retrieve-data-subsets-using-download-tool" class="wikilink" title="Download tool">Download tool</a>
 
 ## Read downloaded data files
 
-#### <a href="Recipe:_Fortran_program_to_read_data_from_downloaded_file" class="wikilink" title="Fortran program">Fortran program</a>
+#### <a href="Recipe:-Fortran-program-to-read-data-from-downloaded-file" class="wikilink" title="Fortran program">Fortran program</a>
 
-#### <a href="Recipe:_C_program_to_read_data_from_downloaded_file" class="wikilink" title="C program">C program</a>
+#### <a href="Recipe:-C-program-to-read-data-from-downloaded-file" class="wikilink" title="C program">C program</a>
 
-#### <a href="Recipe:_Python_program_to_read_data_from_downloaded_file" class="wikilink" title="Python script">Python script</a>
+#### <a href="Recipe:-Python-program-to-read-data-from-downloaded-file" class="wikilink" title="Python script">Python script</a>
 
-#### <a href="Recipe:_Matlab_program_to_read_data_from_downloaded_file" class="wikilink" title="Matlab script">Matlab script</a>
+#### <a href="Recipe:-Matlab-program-to-read-data-from-downloaded-file" class="wikilink" title="Matlab script">Matlab script</a>
 
-#### <a href="Recipe:_IDL_program_to_read_data_from_downloaded_file" class="wikilink" title="IDL script">IDL script</a>
+#### <a href="Recipe:-IDL-program-to-read-data-from-downloaded-file" class="wikilink" title="IDL script">IDL script</a>
 
-#### <a href="Recipe:_Visualize_downloaded_data_using_Panoply" class="wikilink" title="Panoply">Panoply</a>
+#### <a href="Recipe:-Visualize-downloaded-data-using-Panoply" class="wikilink" title="Panoply">Panoply</a>
 
 ## OPeNDAP access
 
@@ -42,14 +42,14 @@ OPeNDAP is a data server architecture that allows users to use data files that a
 
 [`https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km`](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
 
-##### <a href="Recipe:_Fortran_program_as_OPeNDAP_client" class="wikilink" title="Fortran client">Fortran client</a>
+##### <a href="Recipe:-Fortran-program-as-OPeNDAP-client" class="wikilink" title="Fortran client">Fortran client</a>
 
-##### <a href="Recipe:_C_program_as_OPeNDAP_client" class="wikilink" title="C client">C client</a>
+##### <a href="Recipe:-C-program-as-OPeNDAP-client" class="wikilink" title="C client">C client</a>
 
-##### <a href="Recipe:_Python_program_as_OPeNDAP_client" class="wikilink" title="Python client">Python client</a>
+##### <a href="Recipe:-Python-program-as-OPeNDAP-client" class="wikilink" title="Python client">Python client</a>
 
-##### <a href="Recipe:_Matlab_program_as_OPeNDAP_client" class="wikilink" title="Matlab client">Matlab client</a>
+##### <a href="Recipe:-Matlab-program-as-OPeNDAP-client" class="wikilink" title="Matlab client">Matlab client</a>
 
-##### <a href="Recipe:_IDL_program_as_OPeNDAP_client" class="wikilink" title="IDL client">IDL client</a>
+##### <a href="Recipe:-IDL-program-as-OPeNDAP-client" class="wikilink" title="IDL client">IDL client</a>
 
-##### <a href="Recipe:_Visualize_OPeNDAP_data_using_Panoply" class="wikilink" title="Panoply">Panoply</a>
+##### <a href="Recipe:-Visualize-OPeNDAP-data-using-Panoply" class="wikilink" title="Panoply">Panoply</a>

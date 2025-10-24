@@ -374,4 +374,4 @@ Now, the first time you run `moveplot` it will ask for information about where y
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

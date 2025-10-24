@@ -30,6 +30,6 @@ GEOS GCM can be built, but you will need a variety of programs. An F90 compiler 
 
 ## Boundary Conditions
 
-<a href="Ganymed_4.1_Boundary_Conditions" class="wikilink" title="Boundary conditions">Boundary conditions</a> are available at NCCS, NAS, and on GMAO Desktops (limited to *very* low-res).
+<a href="Ganymed-4.1-Boundary-Conditions" class="wikilink" title="Boundary conditions">Boundary conditions</a> are available at NCCS, NAS, and on GMAO Desktops (limited to *very* low-res).
 
 A minimal, small set of boundary conditions of approximately 300 MB (4-degree resolution or coarser, probably could only run a few model days) have been made and could possibly be distributed if needed. Contact [Matthew Thompson](mailto:matthew.thompson@nasa.gov) for further inquiries.

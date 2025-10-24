@@ -1,6 +1,6 @@
 This page describes the minimum steps required to build and run GEOS-5 Fortuna 2.4 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**
 
 ## How to Obtain GEOS-5 and Compile Source Code
 
@@ -102,4 +102,4 @@ The post-processing script can be found in: `GEOSagcm/src/GMAO_Shared/GEOS_Util/
 
 The contents of the output files (including which variables get saved) may be configured in the *`HOMEDIR`*`/HISTORY.rc` -- a good description of this file may be found at <http://modelingguru.nasa.gov/clearspace/docs/DOC-1190> .
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.4" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.4">GEOS-5 Documentation for Fortuna 2.4</a>**

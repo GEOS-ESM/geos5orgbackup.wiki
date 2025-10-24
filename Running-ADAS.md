@@ -32,7 +32,7 @@ Run `fvsetup` from the bin directory (`g591p8/Linux/bin`) with the following opt
 
 One can, of course, turn on Aerosol Analysis and AOD assimilation here.
 
-A pdf of an example `fvsetup` session is provided here: <a href="Media:Fvsetup_session.pdf" class="wikilink" title="fvsetup_session">fvsetup_session</a>.
+A pdf of an example `fvsetup` session is provided here: <a href="Media:Fvsetup-session.pdf" class="wikilink" title="fvsetup_session">fvsetup_session</a>.
 
 #### FVHOME
 
@@ -72,4 +72,4 @@ Some of these directories (`ana/`, `chem/`, `diag/`, `etc/`, `obs/`, `rs/`) are 
 
 ## Simulating OPS run
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Running_the_Model" class="wikilink" title="Category:Running the Model">Category:Running the Model</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Running-the-Model" class="wikilink" title="Category:Running the Model">Category:Running the Model</a>

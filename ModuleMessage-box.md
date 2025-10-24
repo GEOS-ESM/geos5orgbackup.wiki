@@ -497,7 +497,7 @@ function box:setBoxParameters(cfg, args)
 `   end`
 
 `   -- Convert category tables to strings and pass them through`  
-`   -- `<a href="Module:Category_handler" class="wikilink" title="Module:Category handler"><code>Module:Category handler</code></a>`.`  
+`   -- `<a href="Module:Category-handler" class="wikilink" title="Module:Category handler"><code>Module:Category handler</code></a>`.`  
 `   self.categories = categoryHandler{`  
 `       main = tconcat(self.mainCats or {}),`  
 `       template = tconcat(self.templateCats or {}),`  

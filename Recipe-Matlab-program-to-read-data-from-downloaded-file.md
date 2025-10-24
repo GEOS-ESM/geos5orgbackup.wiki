@@ -1,4 +1,4 @@
-Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
+Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem
 
@@ -6,7 +6,7 @@ We want to read a downloaded data file using Matlab.
 
 ## Solution
 
-For the purpose of this example, we assume that we have already downloaded the file `c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4` from the ftp server. For more information about file naming conventions, and how to download a file from the ftp server, please follow the links in the <a href="#See_Also" class="wikilink" title="#See Also">#See Also</a> section.
+For the purpose of this example, we assume that we have already downloaded the file `c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4` from the ftp server. For more information about file naming conventions, and how to download a file from the ftp server, please follow the links in the <a href="#See-Also" class="wikilink" title="#See Also">#See Also</a> section.
 
 The following code has been tested with Matlab version 2014a.
 
@@ -73,7 +73,7 @@ T = ncread(opdfile, 'T', start, count);
 fprintf('done.\n')
 ```
 
-The modified version of the code is <a href="Media:g5nr_reader_subset_matlab.txt" class="wikilink" title="g5nr_reader_subset.m">g5nr_reader_subset.m</a>.
+The modified version of the code is <a href="Media:g5nr-reader-subset-matlab.txt" class="wikilink" title="g5nr_reader_subset.m">g5nr_reader_subset.m</a>.
 
 Running this modified version
 
@@ -88,8 +88,8 @@ produces the output
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:_Retrieve_(global)_data_from_FTP_server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
-3.  <a href="Recipe:_Fortran_program_as_OPeNDAP_client" class="wikilink" title="Recipe: Fortran program as OPeNDAP client">Recipe: Fortran program as OPeNDAP client</a>
+2.  <a href="Recipe:-Retrieve-(global)-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+3.  <a href="Recipe:-Fortran-program-as-OPeNDAP-client" class="wikilink" title="Recipe: Fortran program as OPeNDAP client">Recipe: Fortran program as OPeNDAP client</a>
 
 ## No Warranty
 

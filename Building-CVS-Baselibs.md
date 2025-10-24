@@ -6,7 +6,7 @@ NOTE: This is now outdated as Baselibs has moved to GitHub.
 
 ### Check out Baselibs
 
-The first step is to check out the tag you want. Tags on CVS are versions of Baselibs 2.x.y, 3.x.y, and 4.x.y. For version 5.x.y, the recommended Baselibs is now hosted on NASA Internal Github and build instructions can be found on <a href="Building_Git_Baselibs" class="wikilink" title="the Building Git Baselibs page">the Building Git Baselibs page</a>.
+The first step is to check out the tag you want. Tags on CVS are versions of Baselibs 2.x.y, 3.x.y, and 4.x.y. For version 5.x.y, the recommended Baselibs is now hosted on NASA Internal Github and build instructions can be found on <a href="Building-Git-Baselibs" class="wikilink" title="the Building Git Baselibs page">the Building Git Baselibs page</a>.
 
 #### Set up the 'bcvs' alias
 
@@ -105,4 +105,4 @@ This is optional, but recommended. Many of the Baselibs have the ability to do a
 
 Note that at the moment, many will exit with errors. For example, NetCDF has tests that require internet access and if a check is done on a compute node with no external access, it will fail.
 
-<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

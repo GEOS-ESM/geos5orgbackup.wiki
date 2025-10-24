@@ -1,4 +1,4 @@
-Back to <a href="G5NR_Data_Access_Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
+Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Access Guide">G5NR Data Access Guide</a>.
 
 ## Problem
 
@@ -91,7 +91,7 @@ and the plot
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:_Python_program_to_read_data_from_downloaded_file" class="wikilink" title="Recipe: Python program to read data from downloaded file">Recipe: Python program to read data from downloaded file</a>
+2.  <a href="Recipe:-Python-program-to-read-data-from-downloaded-file" class="wikilink" title="Recipe: Python program to read data from downloaded file">Recipe: Python program to read data from downloaded file</a>
 
 ## No Warranty
 

@@ -91,7 +91,7 @@ The advantages of CVS/ACL are:
     2.  The custodian groups have 'full access' (a) to the packages on this branch, all other have 'read' and 'tag' (rt) privileges.
     3.  General users modifying files (for which they do NOT have check-in privileges) commit these files on their own private branches.
 
-For uniformity, we suggest following the <a href="CVS_Best_Practices" class="wikilink" title="CVS Best Practices">CVS Best Practices</a>.
+For uniformity, we suggest following the <a href="CVS-Best-Practices" class="wikilink" title="CVS Best Practices">CVS Best Practices</a>.
 
 #### Tag conventions
 

@@ -1,6 +1,6 @@
-This page describes the steps and modifications necessary to build and run the Single Column Model (SCM) under Fortuna 2.5 on discover. It assumes that you have successfully run the model as described in <a href="Fortuna_2.5_Quick_Start" class="wikilink" title="Fortuna 2.5 Quick Start">Fortuna 2.5 Quick Start</a>.
+This page describes the steps and modifications necessary to build and run the Single Column Model (SCM) under Fortuna 2.5 on discover. It assumes that you have successfully run the model as described in <a href="Fortuna-2.5-Quick-Start" class="wikilink" title="Fortuna 2.5 Quick Start">Fortuna 2.5 Quick Start</a>.
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
 
 ## Checking Out and Updating GEOS-5 for SCM
 
@@ -285,4 +285,4 @@ The following is a list of parameters for `progno_cloud` that can be in the `AGC
      42   'MINRHCRIT:',      0.8     minrhcrit      Min Rh in tanh profile
      43   'MAXRHCRIT:',      1.0     maxrhcrit      Max Rh in tanh profile
 
-**Back to <a href="GEOS-5_Documentation_for_Fortuna_2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**
+**Back to <a href="GEOS-5-Documentation-for-Fortuna-2.5" class="wikilink" title="GEOS-5 Documentation for Fortuna 2.5">GEOS-5 Documentation for Fortuna 2.5</a>**

@@ -12,5 +12,5 @@ Something **Bold and *Italic text***
 
 I am going to put a link to
 
-1.  <a href="GEOS-5_ADAS_Radiance_Monitoring" class="wikilink" title="GEOS-5 ADAS Radiance Monitoring">GEOS-5 ADAS Radiance Monitoring</a>
-2.  <a href="My_Random_Scribblings" class="wikilink" title="My Random Scribblings">My Random Scribblings</a>
+1.  <a href="GEOS-5-ADAS-Radiance-Monitoring" class="wikilink" title="GEOS-5 ADAS Radiance Monitoring">GEOS-5 ADAS Radiance Monitoring</a>
+2.  <a href="My-Random-Scribblings" class="wikilink" title="My Random Scribblings">My Random Scribblings</a>

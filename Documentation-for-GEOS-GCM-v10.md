@@ -2,52 +2,52 @@
 
 If you have any issues or questions, please email the GMAO SI Team at siteam_AT_gmao.gsfc.nasa.gov
 
-**Back to <a href="GEOS_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>** ----
+**Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>** ----
 
 # Running GEOS GCM
 
-- <a href="GEOS_GCM_Quick_Start" class="wikilink" title="GEOS GCM Quick Start">GEOS GCM Quick Start</a>: This page describes the minimum steps required to build and run GEOS GCM v10 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
+- <a href="GEOS-GCM-Quick-Start" class="wikilink" title="GEOS GCM Quick Start">GEOS GCM Quick Start</a>: This page describes the minimum steps required to build and run GEOS GCM v10 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
 
 <!-- -->
 
-- <a href="Regridding_Restarts_for_GEOS_GCM" class="wikilink" title="Regridding Restarts for GEOS GCM">Regridding Restarts for GEOS GCM</a>
+- <a href="Regridding-Restarts-for-GEOS-GCM" class="wikilink" title="Regridding Restarts for GEOS GCM">Regridding Restarts for GEOS GCM</a>
 
 <!-- -->
 
-- <a href="Using_the_ExtData_component" class="wikilink" title="Using the ExtData component">Using the ExtData component</a>
+- <a href="Using-the-ExtData-component" class="wikilink" title="Using the ExtData component">Using the ExtData component</a>
 
 <!-- -->
 
-- <a href="Running_a_Suite_of_Forecasts" class="wikilink" title="Running a Suite of Forecasts">Running a Suite of Forecasts</a>
+- <a href="Running-a-Suite-of-Forecasts" class="wikilink" title="Running a Suite of Forecasts">Running a Suite of Forecasts</a>
 
 <!-- -->
 
-- <a href="Setting_up_to_create_an_experiment_page_on_GMAO_Intranet" class="wikilink" title="Setting up to create an experiment page on GMAO Intranet">Setting up to create an experiment page on GMAO Intranet</a>
+- <a href="Setting-up-to-create-an-experiment-page-on-GMAO-Intranet" class="wikilink" title="Setting up to create an experiment page on GMAO Intranet">Setting up to create an experiment page on GMAO Intranet</a>
 
 <!-- -->
 
-- <a href="Using_the_SatSim_Gridded_Component_in_Jason" class="wikilink" title="Using the SatSim Gridded Component in Jason">Using the SatSim Gridded Component in Jason</a>
+- <a href="Using-the-SatSim-Gridded-Component-in-Jason" class="wikilink" title="Using the SatSim Gridded Component in Jason">Using the SatSim Gridded Component in Jason</a>
 
 <!-- -->
 
-- <a href="GEOS_GCM_Single_Column_Model" class="wikilink" title="GEOS GCM Single Column Model">GEOS GCM Single Column Model</a>
+- <a href="GEOS-GCM-Single-Column-Model" class="wikilink" title="GEOS GCM Single Column Model">GEOS GCM Single Column Model</a>
 
 # GEOS GCM Documentation
 
-- <a href="Media:GEOS5_doc.pdf" class="wikilink" title="GEOS 5 Developer&#39;s Guide">GEOS 5 Developer's Guide</a> (pdf)
+- <a href="Media:GEOS5-doc.pdf" class="wikilink" title="GEOS 5 Developer&#39;s Guide">GEOS 5 Developer's Guide</a> (pdf)
 - List of Export/Import/Internal states, generated with `src/Shared/@MAPL/MAPL_Base/mapl_vlist.py`
-  - <a href="Jason_3.0_states_sorted_by_short_name" class="wikilink" title=" Sorted by short name"> Sorted by short name</a>
-  - <a href="Jason_3.0_states_sorted_by_component_name" class="wikilink" title=" Sorted by component name"> Sorted by component name</a>
+  - <a href="Jason-3.0-states-sorted-by-short-name" class="wikilink" title=" Sorted by short name"> Sorted by short name</a>
+  - <a href="Jason-3.0-states-sorted-by-component-name" class="wikilink" title=" Sorted by component name"> Sorted by component name</a>
 
 <!-- -->
 
-- <a href="GEOS-5_Run-Time_Characteristics" class="wikilink" title="GEOS-5 Run-Time Characteristics">GEOS-5 Run-Time Characteristics</a>
+- <a href="GEOS-5-Run-Time-Characteristics" class="wikilink" title="GEOS-5 Run-Time Characteristics">GEOS-5 Run-Time Characteristics</a>
 
 <!-- -->
 
 - Hierarchical structure: Below is a (partially folded) view of the Jason 3.0 hierarchy where each node is a GridComp. Some of the nodes are folded (marked with a circle at the end) for clarity - clicking the composite node reveals the sub-nodes.
 
-<mm><a href="J30_tree.mm" class="wikilink" title="flash|500px|parameters startCollapsedToLevel=4">flash|500px|parameters startCollapsedToLevel=4</a></mm>
+<mm><a href="J30-tree.mm" class="wikilink" title="flash|500px|parameters startCollapsedToLevel=4">flash|500px|parameters startCollapsedToLevel=4</a></mm>
 
 # Changelog
 
@@ -545,4 +545,4 @@ Major changes include: 1. The way the model is build has changed. Manage externa
 
 For previous changes please see the [CHANGELOG.md](https://github.com/GEOS-ESM/GEOSgcm/blob/main/CHANGELOG.md) on the GitHub repository
 
----- **Back to <a href="GEOS_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**
+---- **Back to <a href="GEOS-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS User&#39;s and Developer&#39;s Guides">GEOS User's and Developer's Guides</a>**

@@ -115,4 +115,4 @@ We suggest to use MAPL wrappers:
 
 - If you have issues with converting your code, see any SI team member
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Brown_Bags" class="wikilink" title="Category:Brown Bags">Category:Brown Bags</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Brown-Bags" class="wikilink" title="Category:Brown Bags">Category:Brown Bags</a>

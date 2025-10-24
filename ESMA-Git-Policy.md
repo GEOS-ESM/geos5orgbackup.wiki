@@ -44,4 +44,4 @@ This may not be the ideal place for these issues, but we can collect them here w
   - Git host pushing test request
   - Fast turnaround for first level of tests.
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Git" class="wikilink" title="Category:Git">Category:Git</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:Git" class="wikilink" title="Category:Git">Category:Git</a>

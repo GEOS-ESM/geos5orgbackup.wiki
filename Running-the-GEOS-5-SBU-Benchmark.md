@@ -308,4 +308,4 @@ Finally, submit the job:
 
 `$ sbatch gcm_run.j`
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:CVS" class="wikilink" title="Category:CVS">Category:CVS</a> <a href="Category:Running_the_Model" class="wikilink" title="Category:Running the Model">Category:Running the Model</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:CVS" class="wikilink" title="Category:CVS">Category:CVS</a> <a href="Category:Running-the-Model" class="wikilink" title="Category:Running the Model">Category:Running the Model</a>

@@ -307,4 +307,4 @@ Then convert them to "Joe" style names for his `regrid.pl` script:
 `-rw-r--r-- 1 mathomp4 g0620 400M 2013-05-21 09:05 d_d5_merra_jan98.pchem_internal_rst.20000414_21z.bin`  
 `-rw-r--r-- 1 mathomp4 g0620  27M 2013-05-21 09:05 d_d5_merra_jan98.saltwater_internal_rst.20000414_21z.bin`
 
-<a href="Category:Regridding" class="wikilink" title="Category:Regridding">Category:Regridding</a> <a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:Regridding" class="wikilink" title="Category:Regridding">Category:Regridding</a> <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

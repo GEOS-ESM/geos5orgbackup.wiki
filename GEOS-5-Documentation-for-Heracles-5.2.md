@@ -1,6 +1,6 @@
 \_\_FORCETOC\_\_ This page lists pages with information on setting up and running GEOS-5 Heracles 5.2. Earlier and later versions of GEOS-5 may differ in details that, while minor, will require different steps for building and running, so *caveat utilitor*.
 
-**Back to <a href="GEOS-5_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>** ----
+**Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>** ----
 
 ## ChangeLog Entry
 
@@ -127,50 +127,50 @@ In `src/Applications/GEOSgcm_App/ChangeLog`:
 
 ## Running Heracles 5.2
 
-- <a href="Heracles_5.2_Quick_Start" class="wikilink" title="Heracles 5.2 Quick Start">Heracles 5.2 Quick Start</a>: This page describes the minimum steps required to build and run GEOS-5 Heracles 5.2 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
+- <a href="Heracles-5.2-Quick-Start" class="wikilink" title="Heracles 5.2 Quick Start">Heracles 5.2 Quick Start</a>: This page describes the minimum steps required to build and run GEOS-5 Heracles 5.2 on NCCS discover and NAS pleiades. You should successfully complete the steps in these instructions before doing anything more complicated.
 
 <!-- -->
 
-- <a href="Heracles_5.2_User&#39;s_Guide" class="wikilink" title="Heracles 5.2 User&#39;s Guide">Heracles 5.2 User's Guide</a>
+- <a href="Heracles-5.2-User&#39;s-Guide" class="wikilink" title="Heracles 5.2 User&#39;s Guide">Heracles 5.2 User's Guide</a>
 
 <!-- -->
 
-- <a href="Running_a_Suite_of_Forecasts" class="wikilink" title="Running a Suite of Forecasts">Running a Suite of Forecasts</a>
+- <a href="Running-a-Suite-of-Forecasts" class="wikilink" title="Running a Suite of Forecasts">Running a Suite of Forecasts</a>
 
 <!-- -->
 
-- <a href="Setting_up_to_create_an_experiment_page_on_GMAO_Intranet" class="wikilink" title="Setting up to create an experiment page on GMAO Intranet">Setting up to create an experiment page on GMAO Intranet</a>
+- <a href="Setting-up-to-create-an-experiment-page-on-GMAO-Intranet" class="wikilink" title="Setting up to create an experiment page on GMAO Intranet">Setting up to create an experiment page on GMAO Intranet</a>
 
 <!-- -->
 
-- <a href="Using_the_SatSim_Gridded_Component_in_Heracles" class="wikilink" title="Using the SatSim Gridded Component in Heracles">Using the SatSim Gridded Component in Heracles</a>
+- <a href="Using-the-SatSim-Gridded-Component-in-Heracles" class="wikilink" title="Using the SatSim Gridded Component in Heracles">Using the SatSim Gridded Component in Heracles</a>
 
 <!-- -->
 
-- <a href="Heracles_Single_Column_Model" class="wikilink" title="Heracles Single Column Model">Heracles Single Column Model</a>
+- <a href="Heracles-Single-Column-Model" class="wikilink" title="Heracles Single Column Model">Heracles Single Column Model</a>
 
 ## Heracles 5.2 Documentation
 
-- <a href="Media:GEOS5_doc.pdf" class="wikilink" title="GEOS 5 Developer&#39;s Guide">GEOS 5 Developer's Guide</a> (pdf)
+- <a href="Media:GEOS5-doc.pdf" class="wikilink" title="GEOS 5 Developer&#39;s Guide">GEOS 5 Developer's Guide</a> (pdf)
 
 <!-- -->
 
 - List of Export/Import/Internal states, generated with `src/GMAO_Shared/MAPL_Base/mapl_vlist.py`
-  - <a href="Heracles_5.2_states_sorted_by_short_name" class="wikilink" title=" Sorted by short name"> Sorted by short name</a>
-  - <a href="Heracles_5.2_states_sorted_by_component_name" class="wikilink" title=" Sorted by component name"> Sorted by component name</a>
+  - <a href="Heracles-5.2-states-sorted-by-short-name" class="wikilink" title=" Sorted by short name"> Sorted by short name</a>
+  - <a href="Heracles-5.2-states-sorted-by-component-name" class="wikilink" title=" Sorted by component name"> Sorted by component name</a>
 
 <!-- -->
 
-- <a href="Using_svn_with_the_trac_Repository" class="wikilink" title="Using svn with the trac Repository">Using svn with the trac Repository</a>
+- <a href="Using-svn-with-the-trac-Repository" class="wikilink" title="Using svn with the trac Repository">Using svn with the trac Repository</a>
 
 <!-- -->
 
-- <a href="GEOS-5_Run-Time_Characteristics" class="wikilink" title="GEOS-5 Run-Time Characteristics">GEOS-5 Run-Time Characteristics</a>
+- <a href="GEOS-5-Run-Time-Characteristics" class="wikilink" title="GEOS-5 Run-Time Characteristics">GEOS-5 Run-Time Characteristics</a>
 
 <!-- -->
 
 - Hierarchical structure: Below is a (partially folded) view of the Heracles 5.2 hierarchy where each node is a GridComp. Some of the nodes are folded (marked with a circle at the end) for clarity - clicking the composite node reveals the sub-nodes.
 
-<mm><a href="h52_tree.mm" class="wikilink" title="flash|500px|parameters startCollapsedToLevel=4">flash|500px|parameters startCollapsedToLevel=4</a></mm>
+<mm><a href="h52-tree.mm" class="wikilink" title="flash|500px|parameters startCollapsedToLevel=4">flash|500px|parameters startCollapsedToLevel=4</a></mm>
 
----- **Back to <a href="GEOS-5_User&#39;s_and_Developer&#39;s_Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>**
+---- **Back to <a href="GEOS-5-User&#39;s-and-Developer&#39;s-Guides" class="wikilink" title="GEOS-5 User&#39;s and Developer&#39;s Guides">GEOS-5 User's and Developer's Guides</a>**

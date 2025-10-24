@@ -1,4 +1,4 @@
-The GEOS-5 Forward Processing system routinely assimilates both conventional and remotely-sensed observations. This page is to act as a portal for the radiance monitoring activities and tools. The <a href="Talk:GEOS-5_ADAS_Radiance_Monitoring" class="wikilink" title=" discussion tab"> discussion tab</a> contains ongoing observation system notes.
+The GEOS-5 Forward Processing system routinely assimilates both conventional and remotely-sensed observations. This page is to act as a portal for the radiance monitoring activities and tools. The <a href="Talk:GEOS-5-ADAS-Radiance-Monitoring" class="wikilink" title=" discussion tab"> discussion tab</a> contains ongoing observation system notes.
 
 ## Local Monitoring Links
 
@@ -29,8 +29,8 @@ The GEOS-5 Forward Processing system routinely assimilates both conventional and
 
 ## Obs/Radiance Group Pages
 
-- <a href="MERRA2_Preparations" class="wikilink" title="MERRA2 Preparations">MERRA2 Preparations</a>
-- <a href="MERRA2_InputData" class="wikilink" title="MERRA2_InputData">MERRA2_InputData</a>
-- <a href="MERRA2_Data_Lessons_for_next_REANL" class="wikilink" title="MERRA2 Data Lessons for next REANL">MERRA2 Data Lessons for next REANL</a>
+- <a href="MERRA2-Preparations" class="wikilink" title="MERRA2 Preparations">MERRA2 Preparations</a>
+- <a href="MERRA2-InputData" class="wikilink" title="MERRA2_InputData">MERRA2_InputData</a>
+- <a href="MERRA2-Data-Lessons-for-next-REANL" class="wikilink" title="MERRA2 Data Lessons for next REANL">MERRA2 Data Lessons for next REANL</a>
 - [Blacklists from reanalysis centers (behind GMAO intranet)](https://gmao.gsfc.nasa.gov/intranet/personnel/wmccarty/blacklists/)
-- <a href="Discover/Dali/Dirac_Tidbits_and_Notes" class="wikilink" title="Discover/Dali/Dirac Tidbits and Notes">Discover/Dali/Dirac Tidbits and Notes</a>
+- <a href="Discover/Dali/Dirac-Tidbits-and-Notes" class="wikilink" title="Discover/Dali/Dirac Tidbits and Notes">Discover/Dali/Dirac Tidbits and Notes</a>

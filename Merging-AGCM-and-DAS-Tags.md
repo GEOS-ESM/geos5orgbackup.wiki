@@ -45,4 +45,4 @@ Now, you might need to do a `cvs co -r Model_Tag` on specific directories if not
 
 At this point, if all works, send `Merge_Tag` to DAS maintainers. Once all is done, remove the `Merge_Tag`.
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

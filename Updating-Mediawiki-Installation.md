@@ -51,7 +51,7 @@ Mainly, you want to copy over any directories that are in the old install but no
 
 This one is a bit tricky. There is currently a bug in `extensions/SyntaxHighlight_GeSHi/SyntaxHighlight_GeSHi.class.php` that we need to fix. It's essentially undoing a workaround they say fixes a bug...but the workaround causes a bug for us!
 
-Once you are done with the upgrade, look at, say, <a href="Recipe:_python_program_reads_cubed-sphere_data" class="wikilink" title="Recipe: python program reads cubed-sphere data">Recipe: python program reads cubed-sphere data</a> and make sure the highlighting is there!
+Once you are done with the upgrade, look at, say, <a href="Recipe:-python-program-reads-cubed-sphere-data" class="wikilink" title="Recipe: python program reads cubed-sphere data">Recipe: python program reads cubed-sphere data</a> and make sure the highlighting is there!
 
 ## Update MIME Types
 

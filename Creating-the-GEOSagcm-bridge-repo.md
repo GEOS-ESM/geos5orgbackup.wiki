@@ -1,4 +1,4 @@
-This page will detail the process of making the GEOSagcm bridge repo. To use the bridge repo, visit <a href="Cloning_a_Git_Bridge_Repo" class="wikilink" title=" this page"> this page</a>.
+This page will detail the process of making the GEOSagcm bridge repo. To use the bridge repo, visit <a href="Cloning-a-Git-Bridge-Repo" class="wikilink" title=" this page"> this page</a>.
 
 Following <http://www.gitguys.com/topics/creating-a-shared-repository-users-sharing-the-repository/>
 
@@ -894,4 +894,4 @@ Okay. Now:
 
 Well, it's there I guess. (Note, you probably don't want to checkout a tag like this. Using -b branch_name is better so you don't get into a detached HEAD state as the Note from git said.)
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

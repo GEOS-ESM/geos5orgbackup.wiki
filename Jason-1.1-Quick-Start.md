@@ -1,6 +1,6 @@
 This page describes the minimum steps required to build and run GEOS-5 Jason 1.1 on NCCS discover and NAS pleiades. **You should successfully complete the steps in these instructions before doing anything more complicated. Also, it is helpful to read this page in its entirety before starting.**
 
-**Back to <a href="GEOS-5_Documentation_for_Jason_1.1" class="wikilink" title="GEOS-5 Documentation for Jason 1.1">GEOS-5 Documentation for Jason 1.1</a>**
+**Back to <a href="GEOS-5-Documentation-for-Jason-1.1" class="wikilink" title="GEOS-5 Documentation for Jason 1.1">GEOS-5 Documentation for Jason 1.1</a>**
 
 ## How to Obtain GEOS-5 and Compile Source Code
 
@@ -240,6 +240,6 @@ The contents of the output files (including which variables get saved) may be co
 
 ------------------------------------------------------------------------
 
-**Back to <a href="GEOS-5_Documentation_for_Jason_1.1" class="wikilink" title="GEOS-5 Documentation for Jason 1.1">GEOS-5 Documentation for Jason 1.1</a>**
+**Back to <a href="GEOS-5-Documentation-for-Jason-1.1" class="wikilink" title="GEOS-5 Documentation for Jason 1.1">GEOS-5 Documentation for Jason 1.1</a>**
 
 Contact Matthew Thompson at GMAO with questions and comments

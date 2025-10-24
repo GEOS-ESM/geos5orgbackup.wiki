@@ -77,4 +77,4 @@ The new patch needed is:
         fi ;\
 ```
 
-<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:Baselibs" class="wikilink" title="Category:Baselibs">Category:Baselibs</a> <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

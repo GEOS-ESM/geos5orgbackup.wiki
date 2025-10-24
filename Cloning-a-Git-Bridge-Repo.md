@@ -48,4 +48,4 @@ This shows there are three tags available. If you want to move to an older tag, 
 
 `$ git checkout Ganymed-4_0_p1`
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

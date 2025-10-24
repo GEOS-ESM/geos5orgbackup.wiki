@@ -208,4 +208,4 @@ Once the code builds, if it's not a feature branch, but the latest code, this sh
 
 `svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/tags/Fortuna-2_5_p6`](http://geos5.org/svn/tags/Fortuna-2_5_p6)` -m "geos: Create Fortuna-2_5_p6 tag"`
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:SVN" class="wikilink" title="Category:SVN">Category:SVN</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:SVN" class="wikilink" title="Category:SVN">Category:SVN</a>

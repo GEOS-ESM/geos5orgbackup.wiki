@@ -114,7 +114,7 @@ Next, an '1 step' experiment is run using the **same build**. Since this run is 
 
 #### One day & One step
 
-Repeat the <a href="#BASELINE_run_(one_time_operation)" class="wikilink" title="#BASELINE run (one time operation)">#BASELINE run (one time operation)</a>. Checkout a copy of the UNSTABLE tag (Ganymed-2_0_UNSTABLE at the time of writing), build it, setup a 1day/1step experiment with the same options as for the BASELINE step and run the experiments.
+Repeat the <a href="#BASELINE-run-(one-time-operation)" class="wikilink" title="#BASELINE run (one time operation)">#BASELINE run (one time operation)</a>. Checkout a copy of the UNSTABLE tag (Ganymed-2_0_UNSTABLE at the time of writing), build it, setup a 1day/1step experiment with the same options as for the BASELINE step and run the experiments.
 
 NOTE: Add flag --lt_test (1day run) for layout/transparency tests.
 
@@ -274,7 +274,7 @@ Once the BASELINE version has been created, running the CURRENT version and comp
 
 ## Non-zero diff
 
-In case of non-zero diff between the BASELINE and CURRENT versions and if the difference is explainable (e.g. there has been a science change), step 1 needs to be repeated - in BASELINE HOME_DIR delete directories bld, run and log (do **NOT** delete the file 'info', that way a log of BASELINE checkouts/runs is maintained) and repeat <a href="#BASELINE_run_(one_time_operation)" class="wikilink" title="#BASELINE run (one time operation)">#BASELINE run (one time operation)</a>.
+In case of non-zero diff between the BASELINE and CURRENT versions and if the difference is explainable (e.g. there has been a science change), step 1 needs to be repeated - in BASELINE HOME_DIR delete directories bld, run and log (do **NOT** delete the file 'info', that way a log of BASELINE checkouts/runs is maintained) and repeat <a href="#BASELINE-run-(one-time-operation)" class="wikilink" title="#BASELINE run (one time operation)">#BASELINE run (one time operation)</a>.
 
 ## Other utilities in systest
 
@@ -290,4 +290,4 @@ Cmp_NC4s.py: Compares NetCDF-4 files from two experiment directories. Syntax:
 
 `$ ./Cmp_NC4s.py --bas /path/to/base/run/dir --cur /path/to/cur/run/dir`
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>

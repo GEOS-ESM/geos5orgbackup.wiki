@@ -16,14 +16,14 @@ This is just a scratch place to put notes on obs as they are found in MERRA2.
 <!-- -->
 
 - A shift in RAOB T O-F bias @ 700 hPa was seen to occur in Nov 1991 and seemingly recover in later years. The only real signal to correlate was [SSMI Wind Speeds](https://gmao.gsfc.nasa.gov/intranet/science/gms/d5124_m2_jan91/TERRA_html/obs2html/Y1991/M11/conv/G48/d5124_m2_jan91.pseries.L1.1991110100-1991113018.png) over that month, which showed a reduction in O-F bias. Otherwise, no real obvious signal was seen, but further investigation is necessary. It may be worthwhile to consider this transition as a period of testing in the next reanalysis.
-  - <a href="Media:Large.300_700_raobt_o-f_m2_vs_merra.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.png</a>
-  - <a href="Media:Large.300_700_raobt_o-f_m2_vs_merra.1991-1992.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.1991-1992.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.1991-1992.png</a>
-  - <a href="Media:Large.300_700_raobt_o-f_m2_vs_merra.2004-2008.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.2004-2008.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.2004-2008.png</a>
+  - <a href="Media:Large.300-700-raobt-o-f-m2-vs-merra.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.png</a>
+  - <a href="Media:Large.300-700-raobt-o-f-m2-vs-merra.1991-1992.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.1991-1992.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.1991-1992.png</a>
+  - <a href="Media:Large.300-700-raobt-o-f-m2-vs-merra.2004-2008.png" class="wikilink" title="Media:Large.300_700_raobt_o-f_m2_vs_merra.2004-2008.png">Media:Large.300_700_raobt_o-f_m2_vs_merra.2004-2008.png</a>
 
 <!-- -->
 
 - An issue was seen in the OSTIA SST field for Feb-Mar 2016. Refer to Gary's monitoring slides from 15 Apr 2016.
-  - <a href="Media:gp_15apr2016-slide4.png" class="wikilink" title="Media:gp_15apr2016-slide4.png">Media:gp_15apr2016-slide4.png</a>
+  - <a href="Media:gp-15apr2016-slide4.png" class="wikilink" title="Media:gp_15apr2016-slide4.png">Media:gp_15apr2016-slide4.png</a>
 
 <!-- -->
 
@@ -35,7 +35,7 @@ This is just a scratch place to put notes on obs as they are found in MERRA2.
 
 <!-- -->
 
-- Metop-B AMSU-A/Channel 15 fix in FP system from NCEP (see comments in <a href="Talk:GEOS-5_ADAS_Radiance_Monitoring" class="wikilink" title="Talk:GEOS-5_ADAS_Radiance_Monitoring">Talk:GEOS-5_ADAS_Radiance_Monitoring</a>) may have undesirable affects on MSU, AMSU-A, HIRS, AMSU-B, MHS. Check changes, and be sure that we are not having adverse effects with this.
+- Metop-B AMSU-A/Channel 15 fix in FP system from NCEP (see comments in <a href="Talk:GEOS-5-ADAS-Radiance-Monitoring" class="wikilink" title="Talk:GEOS-5_ADAS_Radiance_Monitoring">Talk:GEOS-5_ADAS_Radiance_Monitoring</a>) may have undesirable affects on MSU, AMSU-A, HIRS, AMSU-B, MHS. Check changes, and be sure that we are not having adverse effects with this.
 
 <!-- -->
 

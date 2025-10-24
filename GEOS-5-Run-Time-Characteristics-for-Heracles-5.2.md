@@ -142,10 +142,10 @@ Results for a **1-day** MERRA2 ADAS run at 72 levels using MERRA2 GOCART aerosol
 
 ## Previous Models
 
-- <a href="GEOS-5_Run-Time_Characteristics_for_Ganymed_1.0" class="wikilink" title="GEOS-5 Run-Time Characteristics for Ganymed 1.0">GEOS-5 Run-Time Characteristics for Ganymed 1.0</a>
-- <a href="GEOS-5_Run-Time_Characteristics_for_Ganymed_4.0" class="wikilink" title="GEOS-5 Run-Time Characteristics for Ganymed 4.0">GEOS-5 Run-Time Characteristics for Ganymed 4.0</a>
+- <a href="GEOS-5-Run-Time-Characteristics-for-Ganymed-1.0" class="wikilink" title="GEOS-5 Run-Time Characteristics for Ganymed 1.0">GEOS-5 Run-Time Characteristics for Ganymed 1.0</a>
+- <a href="GEOS-5-Run-Time-Characteristics-for-Ganymed-4.0" class="wikilink" title="GEOS-5 Run-Time Characteristics for Ganymed 4.0">GEOS-5 Run-Time Characteristics for Ganymed 4.0</a>
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a>
 
 [^1]: Based on Haswells per [this site](https://www.nccs.nasa.gov/services/discover/new_sbu) using the formula: (number of nodes)\*(wall-clock hours)\*(SBU rate)
 

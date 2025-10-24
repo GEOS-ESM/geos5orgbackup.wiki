@@ -2,7 +2,7 @@ This page will detail the transition of GEOS from CVS to Git.
 
 ## Assignments
 
-<a href="git_transition_assignments" class="wikilink" title="git_transition_assignments">git_transition_assignments</a>
+<a href="git-transition-assignments" class="wikilink" title="git_transition_assignments">git_transition_assignments</a>
 
 ## Pre-transition activities
 
@@ -59,7 +59,7 @@ Accepted without discussion:
 
 Nominally this is from Ricardo
 
-<a href="Git_tags_from_CVS" class="wikilink" title="Git_tags_from_CVS">Git_tags_from_CVS</a>
+<a href="Git-tags-from-CVS" class="wikilink" title="Git_tags_from_CVS">Git_tags_from_CVS</a>
 
 ### Create superDAS CVS module
 
@@ -130,15 +130,15 @@ Then proceed to testing
 
 ## Day 1 Core team testing/verification
 
-- Verify that all designated <a href="Git_tags_from_CVS" class="wikilink" title="tags">tags</a> have been captured.
+- Verify that all designated <a href="Git-tags-from-CVS" class="wikilink" title="tags">tags</a> have been captured.
 
 1.  % git clone
 2.  % foreach tag in \$initial_git_tags; do git checkout \$tag; done
 
-- Verify that select <a href="git_sparsetree_modules" class="wikilink" title="CVS modules">CVS modules</a> build with final tag
+- Verify that select <a href="git-sparsetree-modules" class="wikilink" title="CVS modules">CVS modules</a> build with final tag
 
 `  % foreach module in $cvs_modules; do`  
-`  % geos-git clone -m $module `<a href="-r_repo" class="wikilink" title="-r repo"><code>-r repo</code></a>` `<a href="-o_dir-name" class="wikilink" title="-o dir-name"><code>-o dir-name</code></a>  
+`  % geos-git clone -m $module `<a href="-r-repo" class="wikilink" title="-r repo"><code>-r repo</code></a>` `<a href="-o-dir-name" class="wikilink" title="-o dir-name"><code>-o dir-name</code></a>  
 `  % `<build>  
 `  % rm -rf $module`  
 `  % done`
@@ -162,4 +162,4 @@ In the same vein it might be useful to be able to "clone" the existing CVS repo 
 
 Atanas has created a sandbox. (Need details.)
 
-<a href="Category:SI_Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:CVS" class="wikilink" title="Category:CVS">Category:CVS</a> <a href="Category:Git" class="wikilink" title="Category:Git">Category:Git</a>
+<a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:CVS" class="wikilink" title="Category:CVS">Category:CVS</a> <a href="Category:Git" class="wikilink" title="Category:Git">Category:Git</a>

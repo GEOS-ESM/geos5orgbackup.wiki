@@ -28,7 +28,7 @@ local cfg = {} -- Do not edit this line.
 
 -- cfg\['sandbox-notice-image'\] -- The image displayed in the sandbox notice. cfg\['sandbox-notice-image'\] = '<img src="images/Sandbox.png" title="Sandbox.png" width="50" alt="Sandbox.png" />'
 
---\[\[ -- cfg\['sandbox-notice-pagetype-template'\] -- cfg\['sandbox-notice-pagetype-module'\] -- cfg\['sandbox-notice-pagetype-other'\] -- The page type of the sandbox page. The message that is displayed depends on the current subject -- namespace. This message is used in either cfg\['sandbox-notice-blurb'\] or -- cfg\['sandbox-notice-diff-blurb'\]. --\]\] cfg\['sandbox-notice-pagetype-template'\] = '<a href="Wikipedia:Template_test_cases" class="wikilink" title="template sandbox">template sandbox</a> page' cfg\['sandbox-notice-pagetype-module'\] = '<a href="Wikipedia:Template_test_cases" class="wikilink" title="module sandbox">module sandbox</a> page' cfg\['sandbox-notice-pagetype-other'\] = 'sandbox page'
+--\[\[ -- cfg\['sandbox-notice-pagetype-template'\] -- cfg\['sandbox-notice-pagetype-module'\] -- cfg\['sandbox-notice-pagetype-other'\] -- The page type of the sandbox page. The message that is displayed depends on the current subject -- namespace. This message is used in either cfg\['sandbox-notice-blurb'\] or -- cfg\['sandbox-notice-diff-blurb'\]. --\]\] cfg\['sandbox-notice-pagetype-template'\] = '<a href="Wikipedia:Template-test-cases" class="wikilink" title="template sandbox">template sandbox</a> page' cfg\['sandbox-notice-pagetype-module'\] = '<a href="Wikipedia:Template-test-cases" class="wikilink" title="module sandbox">module sandbox</a> page' cfg\['sandbox-notice-pagetype-other'\] = 'sandbox page'
 
 --\[\[ -- cfg\['sandbox-notice-blurb'\] -- cfg\['sandbox-notice-diff-blurb'\] -- cfg\['sandbox-notice-diff-display'\] -- Either cfg\['sandbox-notice-blurb'\] or cfg\['sandbox-notice-diff-blurb'\] is the opening sentence -- of the sandbox notice. The latter has a diff link, but the former does not. \$1 is the page -- type, which is either cfg\['sandbox-notice-pagetype-template'\], -- cfg\['sandbox-notice-pagetype-module'\] or cfg\['sandbox-notice-pagetype-other'\] depending what -- namespace we are in. \$2 is a link to the main template page, and \$3 is a diff link between -- the sandbox and the main template. The display value of the diff link is set by -- cfg\['sandbox-notice-compare-link-display'\]. --\]\] cfg\['sandbox-notice-blurb'\] = 'This is the \$1 for \$2.' cfg\['sandbox-notice-diff-blurb'\] = 'This is the \$1 for \$2 (\$3).' cfg\['sandbox-notice-compare-link-display'\] = 'diff'
 
@@ -68,7 +68,7 @@ local cfg = {} -- Do not edit this line.
 
 ------------------------------------------------------------------------
 
--- cfg\['transcluded-from-blurb'\] -- Notice displayed when the docs are transcluded from another page. \$1 is a wikilink to that page. cfg\['transcluded-from-blurb'\] = 'The above <a href="Wikipedia:Template_documentation" class="wikilink" title="documentation">documentation</a> is <a href="Wikipedia:Transclusion" class="wikilink" title="transcluded">transcluded</a> from \$1.'
+-- cfg\['transcluded-from-blurb'\] -- Notice displayed when the docs are transcluded from another page. \$1 is a wikilink to that page. cfg\['transcluded-from-blurb'\] = 'The above <a href="Wikipedia:Template-documentation" class="wikilink" title="documentation">documentation</a> is <a href="Wikipedia:Transclusion" class="wikilink" title="transcluded">transcluded</a> from \$1.'
 
 --\[\[ -- cfg\['create-module-doc-blurb'\] -- Notice displayed in the module namespace when the documentation subpage does not exist. -- \$1 is a link to create the documentation page with the preload cfg\['module-preload'\] and the -- display cfg\['create-link-display'\]. --\]\] cfg\['create-module-doc-blurb'\] = 'You might want to \$1 a documentation page for this <a href="Wikipedia:Lua" class="wikilink" title="Scribunto module">Scribunto module</a>.'
 
@@ -172,7 +172,7 @@ local cfg = {} -- Do not edit this line.
 
 -- cfg\['print-link-display'\] -- The text to display when linking to the /Print subpage. cfg\['print-link-display'\] = '/Print'
 
--- cfg\['print-blurb'\] -- Text to display if a /Print subpage exists. \$1 is a link to the subpage with a display value of cfg\['print-link-display'\]. cfg\['print-blurb'\] = 'A <a href="Help:Books/for_experts#Improving_the_book_layout" class="wikilink" title="print version">print version</a> of this template exists at \$1.'
+-- cfg\['print-blurb'\] -- Text to display if a /Print subpage exists. \$1 is a link to the subpage with a display value of cfg\['print-link-display'\]. cfg\['print-blurb'\] = 'A <a href="Help:Books/for-experts#Improving-the-book-layout" class="wikilink" title="print version">print version</a> of this template exists at \$1.'
 
 `   .. ' If you make a change to this template, please update the print version as well.'`
 
@@ -216,6 +216,6 @@ local cfg = {} -- Do not edit this line.
 
 -- cfg\['strange-usage-category'\] -- Category to output if cfg\['display-strange-usage-category'\] is set to true and the module is used on a -- /doc subpage or a /testcases subpage. cfg\['strange-usage-category'\] = 'Wikipedia pages with strange ((documentation)) usage'
 
---<a href="----------------------------------------------------------------------------------------------------_--_End_configuration_--_--_Don&#39;t_edit_anything_below_this_line._----------------------------------------------------------------------------------------------------_--" class="wikilink" title="---------------------------------------------------------------------------------------------------- -- End configuration -- -- Don&#39;t edit anything below this line. ---------------------------------------------------------------------------------------------------- --">---------------------------------------------------------------------------------------------------- -- End configuration -- -- Don't edit anything below this line. ---------------------------------------------------------------------------------------------------- --</a>
+--<a href="--------------------------------------------------------------------------------------------------------End-configuration-------Don&#39;t-edit-anything-below-this-line.--------------------------------------------------------------------------------------------------------" class="wikilink" title="---------------------------------------------------------------------------------------------------- -- End configuration -- -- Don&#39;t edit anything below this line. ---------------------------------------------------------------------------------------------------- --">---------------------------------------------------------------------------------------------------- -- End configuration -- -- Don't edit anything below this line. ---------------------------------------------------------------------------------------------------- --</a>
 
 return cfg

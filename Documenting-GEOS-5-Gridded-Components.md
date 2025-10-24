@@ -5,7 +5,7 @@ Steps to update GEOS-5 documentation. As an example, we consider the GridComp FV
 `$ cd $ESMADIR/src/Config`  
 `$ cvs up -r b_pchakrab_G20Udoc protex`
 
-For a guideline to generate documentation using ProTeX, please see <a href="ProTeX_guidelines" class="wikilink" title="ProTeX guidelines">ProTeX guidelines</a>.
+For a guideline to generate documentation using ProTeX, please see <a href="ProTeX-guidelines" class="wikilink" title="ProTeX guidelines">ProTeX guidelines</a>.
 
 ## Modified version of source file
 
