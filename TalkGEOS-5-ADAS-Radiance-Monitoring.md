@@ -658,3 +658,7 @@ The Defense Meteorological Satellite Program (DMSP) will discontinue ingest, pro
 UPDATE 1\*\* An update service advisory will be sent and FNMOC now expects to decommission DMSP processing no later than July 31st. [6](https://www.ospo.noaa.gov/data/messages/2025/06/MSG_20250630_0345.html)
 
 UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has announced plans to continue distribution of Defense Meteorological Satellite Program (DMSP) data beyond July 31, 2025. [7](https://www.ospo.noaa.gov/data/messages/2025/07/MSG_20250730_0015.html)
+
+## Aqua AIRS outage
+
+- **2 February 2026** - Aqua AIRS data back to FP .
