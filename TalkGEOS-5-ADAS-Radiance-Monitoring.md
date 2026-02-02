@@ -627,7 +627,7 @@ As of Friday September 8, 2023, all CrIS SDR and BUFR products are approved for 
 
 - Starting on July 20 at ~06:18 UTC, the geolocation of the NOAA-21 spacecraft entered a degraded state causing the data to be inaccurate and out of mission specifications. Operations was able to recover the NOAA-21 spacecraft to a valid Geolocation state on July 20, 2024. [A bulletin](https://www.ospo.noaa.gov/data/messages/2024/07/MSG_20240720_2002.html) issued 2002UTC stated the Cal/Val temas had confirmed the NOAA-21 Science products are ready for operational use.
 
-## AIRS Aqua outage 26-27 July 2024
+## Aqua AIRS outage 26-27 July 2024
 
 - AIRS data was unavailable in FP from 00z 26 July to its restart at 18z 27 July due to a scheduled calibration test.
 
@@ -659,6 +659,7 @@ UPDATE 1\*\* An update service advisory will be sent and FNMOC now expects to de
 
 UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has announced plans to continue distribution of Defense Meteorological Satellite Program (DMSP) data beyond July 31, 2025. [7](https://www.ospo.noaa.gov/data/messages/2025/07/MSG_20250730_0015.html)
 
-## Aqua AIRS outage
+## Aqua AIRS outage 19-29 January 2026
 
-- **2 February 2026** - Aqua AIRS data back to FP .
+- **2 February 2026** - On January 19, the AIRS Level 1A processing system encountered an error caused by an overflow of an unsigned integer related to time. As a result, the access to all data products has been temporarily suspended (https://airs.jpl.nasa.gov/announcements-archives/).
+
