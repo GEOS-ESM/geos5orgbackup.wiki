@@ -661,5 +661,5 @@ UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has
 
 ## Aqua AIRS outage 19-29 January 2026
 
-- **2 February 2026** - On January 19, the AIRS Level 1A processing system encountered an error caused by an overflow of an unsigned integer related to time. As a result, the access to all data products has been temporarily suspended (https://airs.jpl.nasa.gov/announcements-archives/).
+- **2 February 2026** - On January 19, the AIRS Level 1A processing system encountered an error caused by an overflow of an unsigned integer related to time. As a result, the access to all data products has been temporarily suspended. The AIRS instrument itself has remained fully operational throughout this period and no data loss is anticipated. (https://airs.jpl.nasa.gov/announcements-archives/)
 
