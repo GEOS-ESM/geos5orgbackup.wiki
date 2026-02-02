@@ -1,6 +1,6 @@
 Please add notes to this section, including anything noteworthy to radiance monitoring, using the + sign above. Examples below show the header (i.e. NPP Launched) and the comment below. It is helpful if you include the date in your comment, following the format:
 
-    *'''DD Month Year''' - Now my comments
+*'''DD Month Year''' - Now my comments
 
 so that there is a timestamp beyond the page history.
 
