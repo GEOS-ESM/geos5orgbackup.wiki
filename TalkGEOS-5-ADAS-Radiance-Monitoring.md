@@ -663,5 +663,8 @@ UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has
 
 - **2 February 2026** - On January 19, the AIRS Level 1A processing system encountered an error caused by an overflow of an unsigned integer related to time. As a result, the access to all data products has been temporarily suspended. The AIRS instrument itself has remained fully operational throughout this period and no data loss is anticipated. (https://airs.jpl.nasa.gov/announcements-archives/)
 
+## Metop-b AMSUA Ch9 17-19 February and Mar 21-23 2026
+- Metop-b AMSUA Ch9 showed above threshold noise from Feb 17-19 and Mar 21-23. The data is excluded during the periods.
+
 ## SNPP data outage 9-16 March 2026
 Beginning at approximately 17:45 UTC on March 9, 2026, S-NPP science data became unavailable. NOAA operations recovered the S-NPP spacecraft to a nominal state at 1717Z on March 12, 2026. All S-NPP Science products are meeting mission specifications and ready for operational use, effective 1930Z March 16, 2026. (https://www.ospo.noaa.gov/data/messages/2026/03/MSG_20260316_2126.html)
