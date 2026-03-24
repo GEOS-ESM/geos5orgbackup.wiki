@@ -666,5 +666,10 @@ UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has
 ## Metop-b AMSUA Ch9 17-19 February and Mar 21-23 2026
 - Metop-b AMSUA Ch9 showed above threshold noise from Feb 17-19 and Mar 21-23. The data is excluded during the periods.
 
+## GMI GPM data conversion to V08 4 March 2026
+- The GMI 1C V08 data format changed from HDF5 to netCDF4. The suffix will change to RT-NC.
+- According to GPM_NRT_annouce, on 4 March 2026, at approximately 05:00 UTC (00:00 EST) , the GPM NRT system will be taken down and reconfigured to use the newly approved algorithms for the radar and the radiometers.  All products  will have a data product version of V08A. 
+- IMERG NRT both early and late will remain at V07. It will continue to use V07 algorithms until summer 2026.  It will, however,  use the V08 L2 GPROF precipitation retrieval products as its inputs. To document this change, the IMERG data product version will be changed to V07C (from the current V07B). It will CONTINUE in HDF5 until its V08 algorithm is delivered  in summer 2026. 
+ 
 ## SNPP data outage 9-16 March 2026
 Beginning at approximately 17:45 UTC on March 9, 2026, S-NPP science data became unavailable. NOAA operations recovered the S-NPP spacecraft to a nominal state at 1717Z on March 12, 2026. All S-NPP Science products are meeting mission specifications and ready for operational use, effective 1930Z March 16, 2026. (https://www.ospo.noaa.gov/data/messages/2026/03/MSG_20260316_2126.html)
