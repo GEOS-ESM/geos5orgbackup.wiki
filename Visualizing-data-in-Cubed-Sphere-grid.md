@@ -14,17 +14,17 @@ Users can find a “GridUtils” package in MATLAB ( R2015b and R2016a or above)
 2.  Users should specify the time, level , variable’s name and file name in driver.m. The test data file can be downloaded <a href="Media:TEST7.geosgcm-prog.20000415-0000z.nc4" class="wikilink" title="Media:TEST7.geosgcm_prog.20000415_0000z.nc4">Media:TEST7.geosgcm_prog.20000415_0000z.nc4</a>
 3.  Run with Matlab: % driver
 
-#### <a href="Recipe:-Matlab-program-driver-for-visualization" class="wikilink" title=" driver.m"> driver.m</a>
+#### [ driver.m](Recipe-Matlab-program-driver-for-visualization)
 
-#### <a href="Recipe:-Matlab-program-converts-cubed-sphere-to-latlon" class="wikilink" title=" CSnative.m"> CSnative.m</a>
+#### [ CSnative.m](Recipe-Matlab-program-converts-cubed-sphere-to-latlon)
 
-#### <a href="Recipe:-Matlab-program-fills-the-seam" class="wikilink" title=" extendFace1.m"> extendFace1.m</a>
+#### [ extendFace1.m](Recipe-Matlab-program-fills-the-seam)
 
-#### <a href="Recipe:-Matlab-program-fills-the-seam3" class="wikilink" title=" extendFace3.m"> extendFace3.m</a>
+#### [ extendFace3.m](Recipe-Matlab-program-fills-the-seam3)
 
-#### <a href="Recipe:-Matlab-program-fills-the-seam4" class="wikilink" title=" extendFace4.m"> extendFace4.m</a>
+#### [ extendFace4.m](Recipe-Matlab-program-fills-the-seam4)
 
-#### <a href="Recipe:-Matlab-program-fills-the-seam6" class="wikilink" title=" extendFace6.m"> extendFace6.m</a>
+#### [ extendFace6.m](Recipe-Matlab-program-fills-the-seam6)
 
 ## Python
 
@@ -35,11 +35,11 @@ For the new format of the output, users can use the python codes here to transfo
 3.  To show example 1, \$python example1.py
 4.  To show example 2, \$python example2.py
 
-#### <a href="Recipe:-python-program-reads-cubed-sphere-data" class="wikilink" title=" CSnative.py"> CSnative.py</a>
+#### [ CSnative.py](Recipe-python-program-reads-cubed-sphere-data)
 
-#### <a href="Recipe:-python-program-example1" class="wikilink" title=" example1.py"> example1.py</a>
+#### [ example1.py](Recipe-python-program-example1)
 
-#### <a href="Recipe:-python-program-example2" class="wikilink" title=" example2.py"> example2.py</a>
+#### [ example2.py](Recipe-python-program-example2)
 
 ## IDL
 
@@ -48,15 +48,15 @@ To use IDL codes and the pbs scripts to visualize a large number of GEOS-5 cubed
 1.  Download the codes and save them as cube_to_latlon.pro, winds_cube_to_latlon.pro, convert_latlon.j (pbs script) , idlstart ( environment ) and README.
 2.  The README file explains all the scripts and the steps visualizing the data. Although all the examples and data are on discover, it is not difficult for users to make changes to run the programs on the other systems.
 
-#### <a href="Recipe:-README" class="wikilink" title=" README"> README</a>
+#### [ README](Recipe-README)
 
-#### <a href="Recipe:-environment" class="wikilink" title=" idlstart"> idlstart</a>
+#### [ idlstart](Recipe-environment)
 
-#### <a href="Recipe:-pbs-script" class="wikilink" title=" Ops12KM_R_to_latlon.j"> Ops12KM_R_to_latlon.j</a>
+#### [ Ops12KM_R_to_latlon.j](Recipe-pbs-script)
 
-#### <a href="Recipe:-cube-lat-laon" class="wikilink" title="cube_to_latlon.pro">cube_to_latlon.pro</a>
+#### [cube_to_latlon.pro](Recipe-cube-lat-laon)
 
-#### <a href="Recipe:-winds" class="wikilink" title=" winds_cube_to_latlon.pro"> winds_cube_to_latlon.pro</a>
+#### [ winds_cube_to_latlon.pro](Recipe-winds)
 
 ## GrADS
 

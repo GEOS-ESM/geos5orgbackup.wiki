@@ -68,8 +68,8 @@ resulting in
 
 ## See Also
 
-1.  <a href="Recipe:-File-naming-conventions" class="wikilink" title="Recipe: File naming conventions">Recipe: File naming conventions</a>
-2.  <a href="Recipe:-Retrieve-global-data-from-FTP-server" class="wikilink" title="Recipe: Retrieve (global) data from FTP server">Recipe: Retrieve (global) data from FTP server</a>
+1.  [Recipe: File naming conventions](Recipe-File-naming-conventions)
+2.  [Recipe: Retrieve (global) data from FTP server](Recipe-Retrieve-global-data-from-FTP-server)
 
 ## No Warranty
 

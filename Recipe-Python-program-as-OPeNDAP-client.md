@@ -91,7 +91,7 @@ and the plot
 ## See Also
 
 1.  File Spec: ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf")
-2.  <a href="Recipe:-Python-program-to-read-data-from-downloaded-file" class="wikilink" title="Recipe: Python program to read data from downloaded file">Recipe: Python program to read data from downloaded file</a>
+2.  [Recipe: Python program to read data from downloaded file](Recipe-Python-program-to-read-data-from-downloaded-file)
 
 ## No Warranty
 

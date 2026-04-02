@@ -8,33 +8,33 @@ GEOS-5 files are generated with the Network Common Data Form (NetCDF-4) library,
 
 Each GEOS-5 file contains a **collection** of geophysical quantities that we will refer to as "fields" or "variables" as well as a set of coordinate variables that contain information about the grid coordinates. The variables as well as the complete structure of the file can be quickly listed using common utilities like `ncdump` or `h5dump`.
 
-For more details about File Spec, please see ![](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf_"G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf").
+For more details about File Spec, please see [G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf](images/G5NR-Ganymed-7km_FileSpec-ON6-V1.0.pdf).
 
-For model configuration, please see ![](images/GMAO-OfficeNote-5-V1-22Oct2014.pdf_"GMAO-OfficeNote-5-V1-22Oct2014.pdf").
+For model configuration, please see [GMAO-OfficeNote-5-V1-22Oct2014.pdf](images/GMAO-OfficeNote-5-V1-22Oct2014.pdf).
 
 ## Download data files
 
 #### Global data
 
-##### <a href="Recipe:-Retrieve-global-data-from-HTTPS-server" class="wikilink" title="HTTPS">HTTPS</a>
+##### [HTTPS](Recipe-Retrieve-global-data-from-HTTPS-server)
 
 #### Data subsets
 
-##### <a href="Recipe:-Retrieve-data-subsets-using-download-tool" class="wikilink" title="Download tool">Download tool</a>
+##### [Download tool](Recipe-Retrieve-data-subsets-using-download-tool)
 
 ## Read downloaded data files
 
-#### <a href="Recipe:-Fortran-program-to-read-data-from-downloaded-file" class="wikilink" title="Fortran program">Fortran program</a>
+#### [Fortran program](Recipe-Fortran-program-to-read-data-from-downloaded-file)
 
-#### <a href="Recipe:-C-program-to-read-data-from-downloaded-file" class="wikilink" title="C program">C program</a>
+#### [C program](Recipe-C-program-to-read-data-from-downloaded-file)
 
-#### <a href="Recipe:-Python-program-to-read-data-from-downloaded-file" class="wikilink" title="Python script">Python script</a>
+#### [Python script](Recipe-Python-program-to-read-data-from-downloaded-file)
 
-#### <a href="Recipe:-Matlab-program-to-read-data-from-downloaded-file" class="wikilink" title="Matlab script">Matlab script</a>
+#### [Matlab script](Recipe-Matlab-program-to-read-data-from-downloaded-file)
 
-#### <a href="Recipe:-IDL-program-to-read-data-from-downloaded-file" class="wikilink" title="IDL script">IDL script</a>
+#### [IDL script](Recipe-IDL-program-to-read-data-from-downloaded-file)
 
-#### <a href="Recipe:-Visualize-downloaded-data-using-Panoply" class="wikilink" title="Panoply">Panoply</a>
+#### [Panoply](Recipe-Visualize-downloaded-data-using-Panoply)
 
 ## OPeNDAP access
 
@@ -42,14 +42,14 @@ OPeNDAP is a data server architecture that allows users to use data files that a
 
 [`https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km`](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
 
-##### <a href="Recipe:-Fortran-program-as-OPeNDAP-client" class="wikilink" title="Fortran client">Fortran client</a>
+##### [Fortran client](Recipe-Fortran-program-as-OPeNDAP-client)
 
-##### <a href="Recipe:-C-program-as-OPeNDAP-client" class="wikilink" title="C client">C client</a>
+##### [C client](Recipe-C-program-as-OPeNDAP-client)
 
-##### <a href="Recipe:-Python-program-as-OPeNDAP-client" class="wikilink" title="Python client">Python client</a>
+##### [Python client](Recipe-Python-program-as-OPeNDAP-client)
 
-##### <a href="Recipe:-Matlab-program-as-OPeNDAP-client" class="wikilink" title="Matlab client">Matlab client</a>
+##### [Matlab client](Recipe-Matlab-program-as-OPeNDAP-client)
 
-##### <a href="Recipe:-IDL-program-as-OPeNDAP-client" class="wikilink" title="IDL client">IDL client</a>
+##### [IDL client](Recipe-IDL-program-as-OPeNDAP-client)
 
-##### <a href="Recipe:-Visualize-OPeNDAP-data-using-Panoply" class="wikilink" title="Panoply">Panoply</a>
+##### [Panoply](Recipe-Visualize-OPeNDAP-data-using-Panoply)
