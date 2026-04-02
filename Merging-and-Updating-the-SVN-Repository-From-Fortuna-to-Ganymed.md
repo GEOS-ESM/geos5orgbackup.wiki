@@ -6,7 +6,9 @@ This page will detail information about the SVN repository
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "geos: created Ganymed-1_0_p4 branch"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-1_0_p4 -m "geos: created Ganymed-1_0_p4 branch"
+```
 
 Note that this is just a copy, so that means the Ganymed-1_0_p4 branch isn't actually Ganymed-1_0_p4 yet.
 
@@ -16,7 +18,9 @@ Note that this is just a copy, so that means the Ganymed-1_0_p4 branch isn't act
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-1_0_p4
+```
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -224,7 +228,9 @@ Now make sure the branch can actually be built on discover:
 `cd /path/to/model/directory`  
 `mkdir Ganymed-1_0_p4-SVN `  
 `cd Ganymed-1_0_p4-SVN`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` GEOSagcm`  
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-1_0_p4 GEOSagcm
+```
 `cd GEOSagcm/src`  
 `make install |& tee make.log`
 
@@ -300,7 +306,9 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 72 to revision 77:
 
-`$ svn merge -r 72:77 `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)  
+```
+$ svn merge -r 72:77 http://geos5.org/svn/branches/Ganymed-1_0_p4
+```
 `--- Merging r73 through r77 into '.':`  
 `U    src/g5_modules`  
 `U    src/Config/protex`  
@@ -320,19 +328,27 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 `$ cd /path/to/svn/directory/trunk`  
 `$ svn update`  
 `At revision 78.`  
-`$ svn merge --reintegrate `[http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD](http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD)  
+```
+$ svn merge --reintegrate http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD
+```
 `$ svn commit -m "geos: Merge branches/Ganymed-1_0_p4 into trunk using --reintegrate at revision 78"`
 
 Now restore the branch as said in the [svn redbook](http://svnbook.red-bean.com/en/1.7/svn.branchmerge.basicmerging.html):
 
-`$ svn delete `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "Remove reintegrated branches/Ganymed-1_0_p4"`  
+```
+$ svn delete http://geos5.org/svn/branches/Ganymed-1_0_p4 -m "Remove reintegrated branches/Ganymed-1_0_p4"
+```
 `Committed revision 80.`  
-`$ svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "geos: Recreate branches/Ganymed-1_0_p4 with history from trunk@HEAD"`  
+```
+$ svn copy http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-1_0_p4 -m "geos: Recreate branches/Ganymed-1_0_p4 with history from trunk@HEAD"
+```
 `Committed revision 82.`
 
 ### Create tag
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/tags/Ganymed-1_0_p4](http://geos5.org/svn/tags/Ganymed-1_0_p4)` -m "geos: Create Ganymed-1_0_p4 tag"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/tags/Ganymed-1_0_p4 -m "geos: Create Ganymed-1_0_p4 tag"
+```
 
 ------------------------------------------------------------------------
 

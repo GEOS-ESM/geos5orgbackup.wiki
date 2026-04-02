@@ -6,7 +6,9 @@ This page will detail information about the SVN repository
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-4_0](http://geos5.org/svn/branches/Ganymed-4_0)` -m "geos: created Ganymed-4_0 branch"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-4_0 -m "geos: created Ganymed-4_0 branch"
+```
 
 Note that this is just a copy, so that means the Ganymed-4_0 branch isn't actually Ganymed-4_0 yet.
 
@@ -16,7 +18,9 @@ Note that this is just a copy, so that means the Ganymed-4_0 branch isn't actual
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-4_0](http://geos5.org/svn/branches/Ganymed-4_0)
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-4_0
+```
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -226,7 +230,9 @@ Now make sure the branch can actually be built on discover:
 `cd /path/to/model/directory`  
 `mkdir Ganymed-4_0-SVN `  
 `cd Ganymed-4_0-SVN`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-4_0](http://geos5.org/svn/branches/Ganymed-4_0)` GEOSagcm`  
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-4_0 GEOSagcm
+```
 `cd GEOSagcm/src`  
 `make install |& tee make.log`
 
@@ -272,7 +278,9 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 249 to revision 293 (note, some commits were not on this branch):
 
-`$ svn merge -r249:293 `[http://geos5.org/svn/branches/Ganymed-4_0](http://geos5.org/svn/branches/Ganymed-4_0)  
+```
+$ svn merge -r249:293 http://geos5.org/svn/branches/Ganymed-4_0
+```
 `--- Merging r250 through r293 into '.':`  
 `U    src/g5_modules`  
 `U    src/Config/protex`  
@@ -292,11 +300,15 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 
 Now the trunk and branches/Ganymed-4_0 should be identical.
 
-`$ svn diff `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-4_0](http://geos5.org/svn/branches/Ganymed-4_0)
+```
+$ svn diff http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-4_0
+```
 
 ### Create tag
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/tags/Ganymed-4_0](http://geos5.org/svn/tags/Ganymed-4_0)` -m "geos: Create Ganymed-4_0 tag"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/tags/Ganymed-4_0 -m "geos: Create Ganymed-4_0 tag"
+```
 
 ------------------------------------------------------------------------
 

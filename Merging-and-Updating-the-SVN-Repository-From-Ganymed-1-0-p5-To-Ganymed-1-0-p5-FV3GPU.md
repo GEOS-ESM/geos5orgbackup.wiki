@@ -6,7 +6,9 @@ This page will detail information about the merge and update from Ganymed-1_0_p5
 
 First, `svn copy` the trunk (or another branch) into a new branch. In this case, Ganymed-1_0_p5 was reintegrated into the trunk, so we can go from that:
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU](http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU)` -m "geos: created Ganymed-1_0_p5-FV3GPU branch"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU -m "geos: created Ganymed-1_0_p5-FV3GPU branch"
+```
 
 Note that this is just a copy, so that means the Ganymed-1_0_p5-FV3GPU branch isn't actually Ganymed-1_0_p5-FV3GPU yet, but the trunk.
 
@@ -16,7 +18,9 @@ Note that this is just a copy, so that means the Ganymed-1_0_p5-FV3GPU branch is
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU](http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU)
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-1_0_p5-FV3GPU
+```
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -182,7 +186,9 @@ Now make sure the branch can actually be built on discover:
 `cd /path/to/model/directory`  
 `mkdir Ganymed-1_0_p5-SVN `  
 `cd Ganymed-1_0_p5-SVN`  
-`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p5](http://geos5.org/svn/branches/Ganymed-1_0_p5)` GEOSagcm`  
+```
+svn checkout http://geos5.org/svn/branches/Ganymed-1_0_p5 GEOSagcm
+```
 `cd GEOSagcm/src`  
 `make install |& tee make.log`
 
@@ -224,7 +230,9 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 83 to revision 86:
 
-`$ svn merge -r 83:86 `[http://geos5.org/svn/branches/Ganymed-1_0_p5](http://geos5.org/svn/branches/Ganymed-1_0_p5)  
+```
+$ svn merge -r 83:86 http://geos5.org/svn/branches/Ganymed-1_0_p5
+```
 `--- Merging r84 through r86 into '.':`  
 `U    src/Config/protex`  
 `U    src/Applications/GEOSgcm_App/gcm_run.j`  
@@ -240,11 +248,15 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 
 Now the trunk and branches/Ganymed-1_0_p5 should be identical.
 
-`$ svn diff `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p5](http://geos5.org/svn/branches/Ganymed-1_0_p5)
+```
+$ svn diff http://geos5.org/svn/trunk http://geos5.org/svn/branches/Ganymed-1_0_p5
+```
 
 ### Create tag
 
-`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/tags/Ganymed-1_0_p5](http://geos5.org/svn/tags/Ganymed-1_0_p5)` -m "geos: Create Ganymed-1_0_p5 tag from trunk at r87"`
+```
+svn copy http://geos5.org/svn/trunk http://geos5.org/svn/tags/Ganymed-1_0_p5 -m "geos: Create Ganymed-1_0_p5 tag from trunk at r87"
+```
 
 ------------------------------------------------------------------------
 

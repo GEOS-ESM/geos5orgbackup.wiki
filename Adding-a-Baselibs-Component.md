@@ -34,11 +34,15 @@ and move into the new directory directory:
 
 First, do a dry-run import of the package (note the `-nq`):
 
-`  $ bcvs -nq import -kk -m 'MAT: import CDO 1.5.9 retrieved 2013-JAN-09 from `[https://code.zmaw.de/projects/list_files/cdo](https://code.zmaw.de/projects/list_files/cdo)`' Baselibs/src/cdo ZMAW release-1_5_9`
+```
+$ bcvs -nq import -kk -m 'MAT: import CDO 1.5.9 retrieved 2013-JAN-09 from https://code.zmaw.de/projects/list_files/cdo' Baselibs/src/cdo ZMAW release-1_5_9
+```
 
 If everything looks okay, then actually import the package:
 
-`  $ bcvs import -kk -m 'MAT: import CDO 1.5.9 retrieved 2013-JAN-09 from `[https://code.zmaw.de/projects/list_files/cdo](https://code.zmaw.de/projects/list_files/cdo)`' Baselibs/src/cdo ZMAW release-1_5_9`  
+```
+$ bcvs import -kk -m 'MAT: import CDO 1.5.9 retrieved 2013-JAN-09 from https://code.zmaw.de/projects/list_files/cdo' Baselibs/src/cdo ZMAW release-1_5_9
+```
   
 `N Baselibs/src/cdo/cdo.spec.in`  
 `N Baselibs/src/cdo/NEWS`  

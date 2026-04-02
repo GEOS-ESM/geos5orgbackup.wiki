@@ -30,11 +30,15 @@ and move into the new directory directory:
 
 First, do a dry-run import of the package (note the `-nq`):
 
-`  $ bcvs -nq import -kk -m "MAT: Import netCDF-C 4.3.2 retrieved 2014-JUN-10 from `[https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2](https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2)`" Baselibs/src/netcdf Unidata release-4_3_2`
+```
+$ bcvs -nq import -kk -m "MAT: Import netCDF-C 4.3.2 retrieved 2014-JUN-10 from https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2" Baselibs/src/netcdf Unidata release-4_3_2
+```
 
 If everything looks okay, then actually import the package:
 
-`  $ bcvs -q import -kk -m "MAT: Import netCDF-C 4.3.2 retrieved 2014-JUN-10 from `[https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2](https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2)`" Baselibs/src/netcdf Unidata release-4_3_2`  
+```
+$ bcvs -q import -kk -m "MAT: Import netCDF-C 4.3.2 retrieved 2014-JUN-10 from https://github.com/Unidata/netcdf-c/releases/tag/v4.3.2" Baselibs/src/netcdf Unidata release-4_3_2
+```
 `  `  
 `  `<snip>  
 `  `  

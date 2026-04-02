@@ -12,7 +12,9 @@ The GEOS GCM can be found here:
 
 You can then clone with
 
-`git clone `[https://github.com/GEOS-ESM/GEOSgcm](https://github.com/GEOS-ESM/GEOSgcm)
+```
+git clone https://github.com/GEOS-ESM/GEOSgcm
+```
 
 but note that GEOS GCM is what we call a "fixture" that is quite lightweight and you'll see the source tree is mainly empty. In order to get the rest of GEOS, you need to use a utility called [checkout_externals](https://github.com/ESMCI/manage_externals). Once you have that installed, you run:
 

@@ -6,7 +6,9 @@ This page will detail information about the updating SVN repository for Heracles
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/branches/Heracles-4_3](https://geos5.org/svn/branches/Heracles-4_3)` -m "geos: created Heracles-4_3 branch"`
+```
+svn copy https://geos5.org/svn/trunk https://geos5.org/svn/branches/Heracles-4_3 -m "geos: created Heracles-4_3 branch"
+```
 
 Note that this is just a copy, so that means the Heracles-4_3 branch isn't actually Heracles-4_3 yet.
 
@@ -16,7 +18,9 @@ Note that this is just a copy, so that means the Heracles-4_3 branch isn't actua
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[https://geos5.org/svn/branches/Heracles-4_3](https://geos5.org/svn/branches/Heracles-4_3)
+```
+svn checkout https://geos5.org/svn/branches/Heracles-4_3
+```
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -141,7 +145,9 @@ Now make sure the branch can actually be built on discover:
 `$ cd /path/to/model/directory`  
 `$ mkdir Heracles-4_3-SVN `  
 `$ cd Heracles-4_3-SVN`  
-`$ svn checkout `[https://geos5.org/svn/branches/Heracles-4_3](https://geos5.org/svn/branches/Heracles-4_3)` GEOSagcm`  
+```
+$ svn checkout https://geos5.org/svn/branches/Heracles-4_3 GEOSagcm
+```
 `$ cd GEOSagcm/src`  
 `$ make install |& tee make.log`
 
@@ -180,7 +186,9 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 249 to revision 293 (note, some commits were not on this branch):
 
-`$ svn merge -r367:369 `[https://geos5.org/svn/branches/Heracles-4_3](https://geos5.org/svn/branches/Heracles-4_3)  
+```
+$ svn merge -r367:369 https://geos5.org/svn/branches/Heracles-4_3
+```
 `--- Merging r368 through r369 into '.':`  
 `U    src/g5_modules`  
 `U    src/Config/protex`  
@@ -204,11 +212,15 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 
 Now the trunk and branches/Heracles-4_3 should be identical.
 
-`$ svn diff `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/branches/Heracles-4_3](https://geos5.org/svn/branches/Heracles-4_3)
+```
+$ svn diff https://geos5.org/svn/trunk https://geos5.org/svn/branches/Heracles-4_3
+```
 
 ### Create tag
 
-`svn copy `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/tags/Heracles-4_3](https://geos5.org/svn/tags/Heracles-4_3)` -m "geos: Create Heracles-4_3 tag"`
+```
+svn copy https://geos5.org/svn/trunk https://geos5.org/svn/tags/Heracles-4_3 -m "geos: Create Heracles-4_3 tag"
+```
 
 ------------------------------------------------------------------------
 

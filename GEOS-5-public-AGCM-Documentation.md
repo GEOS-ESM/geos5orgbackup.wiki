@@ -12,6 +12,8 @@ In order to access the SVN repository as a developer, you need to be approved by
 
 Once approved by Matt, you will be able to checkout the source code with the following command:
 
-` svn --username `<myusername>` checkout `[http://geos5.org/svn/branches/2.2p1/](http://geos5.org/svn/branches/2.2p1/)` GEOSagcm`
+```
+svn --username <myusername> checkout http://geos5.org/svn/branches/2.2p1/ GEOSagcm
+```
 
 You can create tickets through the trac system and contribute to the code.

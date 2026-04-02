@@ -16,7 +16,9 @@ The base url for the download tool for G5NR data is
 
 To download a subset of the collection inst01hr_3d_T_Cv, from the above url, one can follow links \[0.5000_deg → inst → Download (for the appropriate collection)\] to the collection's download page at
 
-[https://portal.nccs.nasa.gov/cgi-lats4d/webform.cgi?&i=OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv](https://portal.nccs.nasa.gov/cgi-lats4d/webform.cgi?&i=OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv)`. `
+```
+https://portal.nccs.nasa.gov/cgi-lats4d/webform.cgi?&i=OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv.
+```
 
 Here one can select
 
