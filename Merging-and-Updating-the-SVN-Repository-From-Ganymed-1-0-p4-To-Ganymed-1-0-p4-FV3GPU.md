@@ -6,7 +6,7 @@ This page will detail information about the SVN repository
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU`](http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU)` -m "geos: created Ganymed-1_0_p4-FV3GPU branch"`
+`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU](http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU)` -m "geos: created Ganymed-1_0_p4-FV3GPU branch"`
 
 Note that this is just a copy, so that means the Ganymed-1_0_p4-FV3GPU branch isn't actually Ganymed-1_0_p4-FV3GPU yet.
 
@@ -16,7 +16,7 @@ Note that this is just a copy, so that means the Ganymed-1_0_p4-FV3GPU branch is
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[`http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU`](http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU)
+`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU](http://geos5.org/svn/branches/Ganymed-1_0_p4-FV3GPU)
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -210,7 +210,7 @@ Now make sure the branch can actually be built on discover:
 `cd /path/to/checkout/directory`  
 `mkdir Ganymed-1_0_p4-SVN `  
 `cd Ganymed-1_0_p4-SVN`  
-`svn checkout `[`http://geos5.org/svn/branches/Ganymed-1_0_p4`](http://geos5.org/svn/branches/Ganymed-1_0_p4)` GEOSagcm`  
+`svn checkout `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` GEOSagcm`  
 `cd GEOSagcm/src`  
 `make install |& tee make.log`
 
@@ -233,7 +233,7 @@ When you do a test build, you might find there are lots of files that appear wit
 Then, on the src/ directory do:
 
 `cd /path/to/checkout/directory/Fortuna-2_5_p6/GEOSagcm`  
-`svn propset -R `[`svn:ignore`](svn:ignore)` -F ~/ignore-from-svn.txt src`  
+`svn propset -R `[svn:ignore](svn:ignore)` -F ~/ignore-from-svn.txt src`  
 `svn commit`
 
 This *might not be needed* if svn is keeping properties correctly.
@@ -286,7 +286,7 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 72 to revision 77:
 
-`$ svn merge -r 72:77 `[`http://geos5.org/svn/branches/Ganymed-1_0_p4`](http://geos5.org/svn/branches/Ganymed-1_0_p4)  
+`$ svn merge -r 72:77 `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)  
 `--- Merging r73 through r77 into '.':`  
 `U    src/g5_modules`  
 `U    src/Config/protex`  
@@ -303,21 +303,21 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 
 ### Merge branch to trunk using reintegrate
 
-`$ svn merge --reintegrate `[`http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD`](http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD)  
+`$ svn merge --reintegrate `[http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD](http://geos5.org/svn/branches/Ganymed-1_0_p4@HEAD)  
 `$ svn commit -m "geos: Merge branches/Ganymed-1_0_p4 into trunk using --reintegrate at revision 78"`
 
 Now restore the branch as said in the [svn redbook](http://svnbook.red-bean.com/en/1.7/svn.branchmerge.basicmerging.html):
 
-`$ svn delete `[`http://geos5.org/svn/branches/Ganymed-1_0_p4`](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "Remove branches/Ganymed-1_0_p4, reintegrated with trunk at r79"`  
+`$ svn delete `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "Remove branches/Ganymed-1_0_p4, reintegrated with trunk at r79"`  
 ` `  
 `Committed revision 80.`  
-`$ svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/branches/Ganymed-1_0_p4`](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "geos: Recreate branches/Ganymed-1_0_p4 from trunk@HEAD"`  
+`$ svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Ganymed-1_0_p4](http://geos5.org/svn/branches/Ganymed-1_0_p4)` -m "geos: Recreate branches/Ganymed-1_0_p4 from trunk@HEAD"`  
 ` `  
 `Committed revision 82.`
 
 ### Create tag
 
-`svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/tags/Ganymed-1_0_p4`](http://geos5.org/svn/tags/Ganymed-1_0_p4)` -m "geos: Create Ganymed-1_0_p4 tag"`
+`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/tags/Ganymed-1_0_p4](http://geos5.org/svn/tags/Ganymed-1_0_p4)` -m "geos: Create Ganymed-1_0_p4 tag"`
 
 ------------------------------------------------------------------------
 

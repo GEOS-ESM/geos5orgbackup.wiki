@@ -547,13 +547,13 @@ If you need `cp();` do not use:
 
 use:
 
-`use `[`File::Copy`](images/:Copy)` "cp";`
+`use `[File::Copy](images/:Copy)` "cp";`
 
 #### mv
 
 For `mv();` use:
 
-`use `[`File::Copy`](images/:Copy)` "mv";`
+`use `[File::Copy](images/:Copy)` "mv";`
 
 #### rcp rsh...
 

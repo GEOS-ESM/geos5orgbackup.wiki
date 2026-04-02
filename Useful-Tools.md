@@ -402,7 +402,7 @@ Often, you want to do multiple operations on a file. You could, say, do a **seln
 `$ cdo sinfon onlyOX.only1.5.only1999.nc4`  
 `  File format: netCDF4`  
 `   -1 : Institut Source   Ttype    Levels Num  Gridsize Num Dtype : Parameter name`  
-`    1 : unknown  `[`http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5`](http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5)` instant       1   1        91   1  F32  : OX         `  
+`    1 : unknown  `[http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5](http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5)` instant       1   1        91   1  F32  : OX         `  
 `  Grid coordinates :`  
 `    1 : lonlat       > size      : dim = 91  nx = 0  ny = 91`  
 `                       lat       : first = -1.57079637  last = 1.57079625  inc = 0.0349065065  radians`  
@@ -433,7 +433,7 @@ So, doing the above operator in one step:
 `$ cdo sinfon onlyOX-1.5-1999.nc4`  
 `  File format: netCDF4`  
 `   -1 : Institut Source   Ttype    Levels Num  Gridsize Num Dtype : Parameter name`  
-`    1 : unknown  `[`http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5`](http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5)` instant       1   1        91   1  F32  : OX         `  
+`    1 : unknown  `[http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5](http://geos5.org/wiki/index.php?title=GEOS-5_Configuration_for_AR5)` instant       1   1        91   1  F32  : OX         `  
 `  Grid coordinates :`  
 `    1 : lonlat       > size      : dim = 91  nx = 0  ny = 91`  
 `                       lat       : first = -1.57079637  last = 1.57079625  inc = 0.0349065065  radians`  
@@ -484,7 +484,7 @@ The main website for ack can be found [here](http://beyondgrep.com/).
 
 If you'd like to try ack out, you can run:
 
-` curl `[`http://beyondgrep.com/ack-2.04-single-file`](http://beyondgrep.com/ack-2.04-single-file)` > ~/bin/ack && chmod 0755 !#:3`
+` curl `[http://beyondgrep.com/ack-2.04-single-file](http://beyondgrep.com/ack-2.04-single-file)` > ~/bin/ack && chmod 0755 !#:3`
 
 and it will install ack for you in your local bin directory.
 

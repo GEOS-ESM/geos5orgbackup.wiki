@@ -21,7 +21,7 @@ Then, gzip them for space saving.
 A la the Mediawiki manual:
 
 `$ cd /home/geos/geos5.org`  
-`$ wget `[`https://releases.wikimedia.org/mediawiki/1.29/mediawiki-1.29.0.tar.gz`](https://releases.wikimedia.org/mediawiki/1.29/mediawiki-1.29.0.tar.gz)  
+`$ wget `[https://releases.wikimedia.org/mediawiki/1.29/mediawiki-1.29.0.tar.gz](https://releases.wikimedia.org/mediawiki/1.29/mediawiki-1.29.0.tar.gz)  
 `$ tar -xvzf mediawiki-1.29.0.tar.gz `  
 `$ rm mediawiki-1.29.0.tar.gz`
 

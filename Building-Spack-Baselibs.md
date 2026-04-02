@@ -1,6 +1,6 @@
 ## Get Spack
 
-`$ git clone `[`https://github.com/spack/spack.git`](https://github.com/spack/spack.git)  
+`$ git clone `[https://github.com/spack/spack.git](https://github.com/spack/spack.git)  
 `$ cd spack`  
 `$ git checkout features/use-module-interface`
 

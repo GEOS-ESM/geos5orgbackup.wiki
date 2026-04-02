@@ -48,7 +48,7 @@ where `-b v10.17.0` refers to a release tag of GEOS GCM. Information on the vari
 
 GEOS can also be cloned via https with:
 
-` git clone -b v10.17.0 `[`https://github.com/GEOS-ESM/GEOSgcm.git`](https://github.com/GEOS-ESM/GEOSgcm.git)
+` git clone -b v10.17.0 `[https://github.com/GEOS-ESM/GEOSgcm.git](https://github.com/GEOS-ESM/GEOSgcm.git)
 
 ## Building GEOS
 

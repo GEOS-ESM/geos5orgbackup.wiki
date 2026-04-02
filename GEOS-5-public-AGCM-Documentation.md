@@ -6,12 +6,12 @@ The commands below assume that you have a svn client installed on your machine. 
 
 The first thing you need to do is to register in the GEOS5 trac system using the following link:
 
-[`http://geos5.org/trac`](http://geos5.org/trac)
+[http://geos5.org/trac](http://geos5.org/trac)
 
 In order to access the SVN repository as a developer, you need to be approved by the GEOS5 AGCM maintainer. Write to Matt at the following email address: matthew.thompson@nasa.gov
 
 Once approved by Matt, you will be able to checkout the source code with the following command:
 
-` svn --username `<myusername>` checkout `[`http://geos5.org/svn/branches/2.2p1/`](http://geos5.org/svn/branches/2.2p1/)` GEOSagcm`
+` svn --username `<myusername>` checkout `[http://geos5.org/svn/branches/2.2p1/](http://geos5.org/svn/branches/2.2p1/)` GEOSagcm`
 
 You can create tickets through the trac system and contribute to the code.

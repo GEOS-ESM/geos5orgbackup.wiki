@@ -7,7 +7,7 @@
 - 0.5 degree resolution
 - Emission data downloaded from:
 
-[`ftp://ftp-ipcc.fz-juelich.de/pub/emissions/gridded_netcdf/tarfiles/`](ftp://ftp-ipcc.fz-juelich.de/pub/emissions/gridded_netcdf/tarfiles/)
+[ftp://ftp-ipcc.fz-juelich.de/pub/emissions/gridded_netcdf/tarfiles/](ftp://ftp-ipcc.fz-juelich.de/pub/emissions/gridded_netcdf/tarfiles/)
 
 and processed for GOCART
 

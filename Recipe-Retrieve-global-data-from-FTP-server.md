@@ -12,7 +12,7 @@ We want to access G5NR data by downloading files from the `ftp` server using eit
 
 The base url for G5NR data is
 
-[`ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/`](ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/)
+[ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/](ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/)
 
 At this location, the data is organized by resolution (0.5000_deg/0.0625_deg), type (const/inst/tavg/tdav), collection name, year, month and day as follows:
 
@@ -30,7 +30,7 @@ At this location, the data is organized by resolution (0.5000_deg/0.0625_deg), t
 
 A web browser can be used to browse directories, read and retrieve files. To retrieve the collection `inst01hr_3d_T_Cv` for the day 2006-09-18, one needs to point to
 
-[`ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18`](ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18)`.`
+[ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18](ftp://G5NR@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18)`.`
 
 At this location, a file may be downloaded by simply clicking on the file name.
 
@@ -38,13 +38,13 @@ At this location, a file may be downloaded by simply clicking on the file name.
 
 The command line tool `wget` can be used to retrieve the same files as
 
-`wget `[`ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/`](ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/)`*`
+`wget `[ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/](ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/)`*`
 
 The `*` at the end would retrieve all (24) files for the given day.
 
 To download a file for a specific time, say 0900z, we can use
 
-`wget `[`ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4`](ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4)
+`wget `[ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4](ftp://G5NR:@ftp.nccs.nasa.gov/Ganymed/7km/c1440_NR/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4)
 
 ## Discussion
 

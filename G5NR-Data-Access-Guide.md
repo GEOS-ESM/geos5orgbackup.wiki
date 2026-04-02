@@ -40,7 +40,7 @@ For model configuration, please see [GMAO-OfficeNote-5-V1-22Oct2014.pdf](images/
 
 OPeNDAP is a data server architecture that allows users to use data files that are stored on remote computers with their favorite analysis and visualization tools. Opening an OPeNDAP file is as easy replacing the file name in the client software by an OPeNDAP URL. All G5NR collections that are provided by https/download-tool are also available on the OPeNDAP server
 
-[`https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km`](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
+[https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
 
 ##### [Fortran client](Recipe-Fortran-program-as-OPeNDAP-client)
 

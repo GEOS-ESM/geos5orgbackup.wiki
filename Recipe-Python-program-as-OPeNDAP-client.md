@@ -4,7 +4,7 @@ Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Acces
 
 By accessing the collection `inst01hr_3d_T_Cv` via the OPeNDAP server
 
-[`https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km`](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
+[https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km](https://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
 
 we want to read the surface temperature data inside the box bound by latitudes 25<sup>o</sup>N, 50<sup>o</sup>N and longitudes -130<sup>o</sup>W, -65<sup>o</sup>W for 2006/Sep/18, 9z, compute its min/max and plot the temperature data.
 

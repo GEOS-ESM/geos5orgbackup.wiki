@@ -4,7 +4,7 @@ Back to <a href="G5NR-Data-Access-Guide" class="wikilink" title="G5NR Data Acces
 
 By accessing the collection `inst01hr_3d_T_Cv` via the OPeNDAP server
 
-[`http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km`](http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
+[http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km](http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km)
 
 we want to read the surface temperature data inside the box bound by latitudes 25<sup>o</sup>N, 50<sup>o</sup>N and longitudes -130<sup>o</sup>W, -65<sup>o</sup>W for 2006/Sep/18, 9z, compute its min/max and plot the data at the surface.
 
@@ -14,7 +14,7 @@ The following code has been tested with R version 3.1.2.
 
 The metadata for the collection `inst01hr_3d_T_Cv` is available at
 
-[`http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv.info`](http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv.info)
+[http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv.info](http://opendap.nccs.nasa.gov/dods/OSSE/G5NR/Ganymed/7km/0.5000_deg/inst/inst01hr_3d_T_Cv.info)
 
 #### Code
 

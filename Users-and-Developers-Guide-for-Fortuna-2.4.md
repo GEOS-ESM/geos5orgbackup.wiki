@@ -80,5 +80,5 @@ Running the model executable will then produce a list of exports, their gridded 
 `     |/www/html/extranet/collab/model/exp/EXPID/CLIM|`
 
 `     where EXPID is your particular experiment ID.`  
-`  5. *Browse `[`http://gmao.gsfc.nasa.gov/extranet/`](http://gmao.gsfc.nasa.gov/extranet/)`* to confirm that your`  
+`  5. *Browse `[http://gmao.gsfc.nasa.gov/extranet/](http://gmao.gsfc.nasa.gov/extranet/)`* to confirm that your`  
 `     experiment images can be accessed via GMAO's extranet.`

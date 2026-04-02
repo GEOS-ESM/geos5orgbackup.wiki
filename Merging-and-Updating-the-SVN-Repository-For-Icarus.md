@@ -6,7 +6,7 @@ This page will detail information about the updating SVN repository for Icarus
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[`https://geos5.org/svn/trunk`](https://geos5.org/svn/trunk)` `[`https://geos5.org/svn/branches/Icarus-2_0`](https://geos5.org/svn/branches/Icarus-2_0)` -m "geos: created Icarus-2_0 branch"`
+`svn copy `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/branches/Icarus-2_0](https://geos5.org/svn/branches/Icarus-2_0)` -m "geos: created Icarus-2_0 branch"`
 
 Note that this is just a copy, so that means the Icarus-2_0 branch isn't actually Icarus-2_0 yet.
 
@@ -16,7 +16,7 @@ Note that this is just a copy, so that means the Icarus-2_0 branch isn't actuall
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[`https://geos5.org/svn/branches/Icarus-2_0`](https://geos5.org/svn/branches/Icarus-2_0)
+`svn checkout `[https://geos5.org/svn/branches/Icarus-2_0](https://geos5.org/svn/branches/Icarus-2_0)
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -129,7 +129,7 @@ Now make sure the branch can actually be built on discover:
 `$ cd /path/to/model/directory`  
 `$ mkdir Icarus-2_0-SVN `  
 `$ cd Icarus-2_0-SVN`  
-`$ svn checkout `[`https://geos5.org/svn/branches/Icarus-2_0`](https://geos5.org/svn/branches/Icarus-2_0)` GEOSagcm`  
+`$ svn checkout `[https://geos5.org/svn/branches/Icarus-2_0](https://geos5.org/svn/branches/Icarus-2_0)` GEOSagcm`  
 `$ cd GEOSagcm/src`  
 `$ make install |& tee make.log`
 
@@ -164,7 +164,7 @@ Note the value of the revision that was on trunk when we branched. Now we need t
 
 So, we have to merge from revision 249 to revision 293 (note, some commits were not on this branch):
 
-`$ svn merge -r414:415 `[`https://geos5.org/svn/branches/Icarus-2_0`](https://geos5.org/svn/branches/Icarus-2_0)  
+`$ svn merge -r414:415 `[https://geos5.org/svn/branches/Icarus-2_0](https://geos5.org/svn/branches/Icarus-2_0)  
 `--- Merging r415 into '.':`  
 `U    src/GEOSgcs_GridComp/GEOSgcm_GridComp/GEOSmkiau_GridComp/GEOS_mkiauGridComp.F90`  
 `U    src/GEOSgcs_GridComp/GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/GEOS_PhysicsGridComp.F90`  
@@ -191,11 +191,11 @@ Now we need to commit with a **VERY SPECIFIC MESSAGE** so that if there are any 
 
 Now the trunk and branches/Icarus-2_0 should be identical.
 
-`$ svn diff `[`https://geos5.org/svn/trunk`](https://geos5.org/svn/trunk)` `[`https://geos5.org/svn/branches/Icarus-2_0`](https://geos5.org/svn/branches/Icarus-2_0)
+`$ svn diff `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/branches/Icarus-2_0](https://geos5.org/svn/branches/Icarus-2_0)
 
 ### Create tag
 
-`svn copy `[`https://geos5.org/svn/trunk`](https://geos5.org/svn/trunk)` `[`https://geos5.org/svn/tags/Icarus-2_0`](https://geos5.org/svn/tags/Icarus-2_0)` -m "geos: Create Icarus-2_0 tag"`
+`svn copy `[https://geos5.org/svn/trunk](https://geos5.org/svn/trunk)` `[https://geos5.org/svn/tags/Icarus-2_0](https://geos5.org/svn/tags/Icarus-2_0)` -m "geos: Create Icarus-2_0 tag"`
 
 ------------------------------------------------------------------------
 

@@ -10,7 +10,7 @@ For the purpose of this example, we assume that we have already downloaded the f
 
 Panoply (v 4.0.5) is a cross-platform application that plots geo-gridded and other arrays from NetCDF, HDF, GRIB, and other datasets. For more information, please see
 
-[`https://www.giss.nasa.gov/tools/panoply/`](https://www.giss.nasa.gov/tools/panoply/)
+[https://www.giss.nasa.gov/tools/panoply/](https://www.giss.nasa.gov/tools/panoply/)
 
 Once `panoply` is installed, it can be launched from the command line via
 

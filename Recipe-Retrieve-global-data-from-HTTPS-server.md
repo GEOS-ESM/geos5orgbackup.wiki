@@ -8,7 +8,7 @@ We want to access G5NR data by downloading files from the `https` server using e
 
 The base url for G5NR data is
 
-[`https://g5nr.nccs.nasa.gov/data/`](https://g5nr.nccs.nasa.gov/data/)
+[https://g5nr.nccs.nasa.gov/data/](https://g5nr.nccs.nasa.gov/data/)
 
 At this location, the data is organized by resolution (0.5000_deg/0.0625_deg), type (const/inst/tavg/tdav), collection name, year, month and day as follows:
 
@@ -26,7 +26,7 @@ For a discussion about the available resolutions, types and collections, please 
 
 A web browser can be used to browse directories, read and retrieve files. To retrieve the collection `inst01hr_3d_T_Cv` for the day 2006-09-18, one needs to point to
 
-[`https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18`](https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18)`.`
+[https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18](https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18)`.`
 
 At this location, a file may be downloaded by simply clicking on the file name.
 
@@ -34,7 +34,7 @@ At this location, a file may be downloaded by simply clicking on the file name.
 
 The command line tool `wget` can be used to retrieve the same files. To download a file for a specific time, say 0900z, we can use
 
-`wget `[`https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4`](https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4)
+`wget `[https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4](https://g5nr.nccs.nasa.gov/data/DATA/0.5000_deg/inst/inst01hr_3d_T_Cv/Y2006/M09/D18/c1440_NR.inst01hr_3d_T_Cv.20060918_0900z.nc4)
 
 ## Discussion
 

@@ -6,7 +6,7 @@ This page will detail information about the SVN repository
 
 First, `svn copy` the trunk (or another branch) into a new branch:
 
-`svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/branches/Fortuna-2_5_p6`](http://geos5.org/svn/branches/Fortuna-2_5_p6)` -m "geos: created Fortuna-2_5_p6 branch"`
+`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/branches/Fortuna-2_5_p6](http://geos5.org/svn/branches/Fortuna-2_5_p6)` -m "geos: created Fortuna-2_5_p6 branch"`
 
 Note that this is just a copy, so that means the Fortuna-2_5_p6 branch isn't actually Fortuna-2_5_p6 yet.
 
@@ -16,7 +16,7 @@ Note that this is just a copy, so that means the Fortuna-2_5_p6 branch isn't act
 `ls`  
 `branches/ tags/ trunk/`  
 `cd branches/`  
-`svn checkout `[`http://geos5.org/svn/branches/Fortuna-2_5_p6`](http://geos5.org/svn/branches/Fortuna-2_5_p6)
+`svn checkout `[http://geos5.org/svn/branches/Fortuna-2_5_p6](http://geos5.org/svn/branches/Fortuna-2_5_p6)
 
 #### Copy new branch to a SAVE directory (optional)
 
@@ -170,7 +170,7 @@ Now make sure the branch can actually be built on discover:
 `cd /path/to/checkout/directory`  
 `mkdir Fortuna-2_5_p6-SVN `  
 `cd Fortuna-2_5_p6-SVN`  
-`svn checkout `[`http://geos5.org/svn/branches/Fortuna-2_5_p6`](http://geos5.org/svn/branches/Fortuna-2_5_p6)` GEOSagcm`  
+`svn checkout `[http://geos5.org/svn/branches/Fortuna-2_5_p6](http://geos5.org/svn/branches/Fortuna-2_5_p6)` GEOSagcm`  
 `cd GEOSagcm/src`  
 `make install |& tee make.log`
 
@@ -193,7 +193,7 @@ When you do a test build, you'll find there are lots of files that appear with a
 Then, on the src/ directory do:
 
 `cd /path/to/checkout/directory/Fortuna-2_5_p6/GEOSagcm`  
-`svn propset -R `[`svn:ignore`](svn:ignore)` -F ~/ignore-from-svn.txt src`  
+`svn propset -R `[svn:ignore](svn:ignore)` -F ~/ignore-from-svn.txt src`  
 `svn commit`
 
 ### Merge latest code to trunk (if not a feature branch)
@@ -202,10 +202,10 @@ Once the code builds, if it's not a feature branch, but the latest code, this sh
 
 `cd /path/to/svn/directory/trunk`  
 `svn update`  
-`svn merge --reintegrate `[`http://geos5.org/svn/branches/Fortuna-2_5_p6@HEAD`](http://geos5.org/svn/branches/Fortuna-2_5_p6@HEAD)
+`svn merge --reintegrate `[http://geos5.org/svn/branches/Fortuna-2_5_p6@HEAD](http://geos5.org/svn/branches/Fortuna-2_5_p6@HEAD)
 
 ### Create tag
 
-`svn copy `[`http://geos5.org/svn/trunk`](http://geos5.org/svn/trunk)` `[`http://geos5.org/svn/tags/Fortuna-2_5_p6`](http://geos5.org/svn/tags/Fortuna-2_5_p6)` -m "geos: Create Fortuna-2_5_p6 tag"`
+`svn copy `[http://geos5.org/svn/trunk](http://geos5.org/svn/trunk)` `[http://geos5.org/svn/tags/Fortuna-2_5_p6](http://geos5.org/svn/tags/Fortuna-2_5_p6)` -m "geos: Create Fortuna-2_5_p6 tag"`
 
 <a href="Category:SI-Team" class="wikilink" title="Category:SI Team">Category:SI Team</a> <a href="Category:SVN" class="wikilink" title="Category:SVN">Category:SVN</a>
