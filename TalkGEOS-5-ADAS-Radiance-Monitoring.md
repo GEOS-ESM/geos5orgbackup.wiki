@@ -672,7 +672,7 @@ UPDATE 2\*\* The Fleet Numerical Meteorology and Oceanography Center (FNMOC) has
 - IMERG NRT both early and late will remain at V07. It will continue to use V07 algorithms until summer 2026.  It will, however,  use the V08 L2 GPROF precipitation retrieval products as its inputs. To document this change, the IMERG data product version will be changed to V07C (from the current V07B). It will CONTINUE in HDF5 until its V08 algorithm is delivered  in summer 2026. 
  
 ## SNPP data outage 9-16 March 2026
-Beginning at approximately 17:45 UTC on March 9, 2026, S-NPP science data became unavailable. NOAA operations recovered the S-NPP spacecraft to a nominal state at 1717Z on March 12, 2026. All S-NPP Science products are meeting mission specifications and ready for operational use, effective 1930Z March 16, 2026. [OSPO message] (https://www.ospo.noaa.gov/data/messages/2026/03/MSG_20260316_2126.html)
+Beginning at approximately 17:45 UTC on March 9, 2026, S-NPP science data became unavailable. NOAA operations recovered the S-NPP spacecraft to a nominal state at 1717Z on March 12, 2026. All S-NPP Science products are meeting mission specifications and ready for operational use, effective 1930Z March 16, 2026. [OSPO message](https://www.ospo.noaa.gov/data/messages/2026/03/MSG_20260316_2126.html)
 
 ## AMSR2 GCOM-W1 decommissioning 2 September 2026
-The AMSR2 instrument on GCOM-W1 was decommissioned on September 2, 2026. No AMSR2 data is available starting at 00z on September 2. Transition to the AMSR3 instrument on GOSAT-GW is underway. [OSPO message] (https://www.ospo.noaa.gov/data/messages/2026/09/MSG_20260901_1510.html)
+The AMSR2 instrument on GCOM-W1 was decommissioned on September 2, 2026. No AMSR2 data is available starting at 00z on September 2. Transition to the AMSR3 instrument on GOSAT-GW is underway. [OSPO message](https://www.ospo.noaa.gov/data/messages/2026/09/MSG_20260901_1510.html)
