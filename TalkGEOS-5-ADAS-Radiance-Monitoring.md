@@ -676,3 +676,6 @@ Beginning at approximately 17:45 UTC on March 9, 2026, S-NPP science data became
 
 ## AMSR2 GCOM-W1 decommissioning 2 September 2026
 The AMSR2 instrument on GCOM-W1 was decommissioned on September 2, 2026. No AMSR2 data is available starting at 00z on September 2. Transition to the AMSR3 instrument on GOSAT-GW is underway. [OSPO message](https://www.ospo.noaa.gov/data/messages/2026/09/MSG_20260901_1510.html)
+
+## SNPP decommissioning 2 November 2026
+The Suomi National Polar-orbiting Partnership (S-NPP) data will cease on November 2, 2026. The satellite is decommissioned after 15 years of collecting observations. [OSPO message](https://ospo.noaa.gov/data/messages/2026/10/MSG_20261030_1401.html) [Deorbit info](https://www.nesdis.noaa.gov/news/noaa-deorbit-the-suomi-npp-satellite-after-more-15-years-service) The SNPP data in GEOS-FP was turned off on  Oct. 6.
